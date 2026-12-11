@@ -1,0 +1,3000 @@
+poll,season,week,release,game,both_ranked,human_right,model_right
+AP poll,2016,1,AP poll 2016 wk1,400869341,False,1,1
+AP poll,2016,1,AP poll 2016 wk1,400868977,False,1,0
+AP poll,2016,1,AP poll 2016 wk1,400869094,False,1,1
+AP poll,2016,1,AP poll 2016 wk1,400869507,True,0,0
+AP poll,2016,1,AP poll 2016 wk1,400869260,False,1,1
+AP poll,2016,1,AP poll 2016 wk1,400869180,False,1,1
+AP poll,2016,1,AP poll 2016 wk1,400869097,False,1,1
+AP poll,2016,1,AP poll 2016 wk1,400868978,False,0,0
+AP poll,2016,1,AP poll 2016 wk1,400868974,False,0,1
+AP poll,2016,1,AP poll 2016 wk1,400869262,False,1,1
+AP poll,2016,1,AP poll 2016 wk1,400868972,True,1,1
+AP poll,2016,1,AP poll 2016 wk1,400868957,False,1,1
+AP poll,2016,1,AP poll 2016 wk1,400868969,True,1,1
+AP poll,2016,1,AP poll 2016 wk1,400868971,False,1,1
+AP poll,2016,1,AP poll 2016 wk1,400868946,False,0,0
+AP poll,2016,1,AP poll 2016 wk1,400868979,True,1,1
+AP poll,2016,2,AP poll 2016 wk2,400869429,False,1,1
+AP poll,2016,2,AP poll 2016 wk2,400869270,False,0,0
+AP poll,2016,2,AP poll 2016 wk2,400869510,False,1,1
+AP poll,2016,2,AP poll 2016 wk2,400869430,False,1,1
+AP poll,2016,2,AP poll 2016 wk2,400868980,False,1,1
+AP poll,2016,2,AP poll 2016 wk2,400868877,False,1,1
+AP poll,2016,2,AP poll 2016 wk2,400869516,False,1,1
+AP poll,2016,2,AP poll 2016 wk2,400869268,False,1,1
+AP poll,2016,2,AP poll 2016 wk2,400868947,False,1,1
+AP poll,2016,2,AP poll 2016 wk2,400869719,False,1,1
+AP poll,2016,2,AP poll 2016 wk2,400869612,False,1,1
+AP poll,2016,2,AP poll 2016 wk2,400869357,False,1,1
+AP poll,2016,2,AP poll 2016 wk2,400868981,False,0,0
+AP poll,2016,2,AP poll 2016 wk2,400868888,False,1,1
+AP poll,2016,2,AP poll 2016 wk2,400868989,False,1,1
+AP poll,2016,2,AP poll 2016 wk2,400869104,False,1,1
+AP poll,2016,3,AP poll 2016 wk3,400869517,False,1,1
+AP poll,2016,3,AP poll 2016 wk3,400869361,False,1,1
+AP poll,2016,3,AP poll 2016 wk3,400869720,False,1,0
+AP poll,2016,3,AP poll 2016 wk3,400869440,True,0,0
+AP poll,2016,3,AP poll 2016 wk3,400869657,False,1,1
+AP poll,2016,3,AP poll 2016 wk3,400869000,False,1,1
+AP poll,2016,3,AP poll 2016 wk3,400869111,False,1,1
+AP poll,2016,3,AP poll 2016 wk3,400868997,True,1,1
+AP poll,2016,3,AP poll 2016 wk3,400869113,False,0,0
+AP poll,2016,3,AP poll 2016 wk3,400868993,False,1,1
+AP poll,2016,3,AP poll 2016 wk3,400868996,False,1,0
+AP poll,2016,3,AP poll 2016 wk3,400869613,True,1,1
+AP poll,2016,3,AP poll 2016 wk3,400868994,False,1,1
+AP poll,2016,3,AP poll 2016 wk3,400868948,True,1,1
+AP poll,2016,3,AP poll 2016 wk3,400868998,False,1,1
+AP poll,2016,3,AP poll 2016 wk3,400868992,False,1,1
+AP poll,2016,3,AP poll 2016 wk3,400869110,False,1,1
+AP poll,2016,3,AP poll 2016 wk3,400869117,False,0,0
+AP poll,2016,4,AP poll 2016 wk4,400869446,False,1,1
+AP poll,2016,4,AP poll 2016 wk4,400869118,False,1,1
+AP poll,2016,4,AP poll 2016 wk4,400869002,False,1,1
+AP poll,2016,4,AP poll 2016 wk4,400869448,False,1,1
+AP poll,2016,4,AP poll 2016 wk4,400869659,True,0,0
+AP poll,2016,4,AP poll 2016 wk4,400869005,True,0,0
+AP poll,2016,4,AP poll 2016 wk4,400869658,False,1,1
+AP poll,2016,4,AP poll 2016 wk4,400869007,True,1,0
+AP poll,2016,4,AP poll 2016 wk4,400869003,False,0,0
+AP poll,2016,4,AP poll 2016 wk4,400869525,False,1,1
+AP poll,2016,4,AP poll 2016 wk4,400869660,False,1,1
+AP poll,2016,4,AP poll 2016 wk4,400868878,False,1,1
+AP poll,2016,4,AP poll 2016 wk4,400869366,False,1,1
+AP poll,2016,4,AP poll 2016 wk4,400869121,False,1,1
+AP poll,2016,4,AP poll 2016 wk4,400869008,True,1,0
+AP poll,2016,4,AP poll 2016 wk4,400869119,False,1,1
+AP poll,2016,5,AP poll 2016 wk5,400869527,False,1,1
+AP poll,2016,5,AP poll 2016 wk5,400869124,True,0,0
+AP poll,2016,5,AP poll 2016 wk5,400869620,False,0,1
+AP poll,2016,5,AP poll 2016 wk5,400869635,False,1,1
+AP poll,2016,5,AP poll 2016 wk5,400869721,False,1,1
+AP poll,2016,5,AP poll 2016 wk5,400869017,False,1,1
+AP poll,2016,5,AP poll 2016 wk5,400868879,False,1,1
+AP poll,2016,5,AP poll 2016 wk5,400869013,True,1,0
+AP poll,2016,5,AP poll 2016 wk5,400869664,True,1,0
+AP poll,2016,5,AP poll 2016 wk5,400869665,False,1,1
+AP poll,2016,5,AP poll 2016 wk5,400869455,False,0,0
+AP poll,2016,5,AP poll 2016 wk5,400869016,False,1,1
+AP poll,2016,5,AP poll 2016 wk5,400869614,False,0,1
+AP poll,2016,5,AP poll 2016 wk5,400869128,False,0,0
+AP poll,2016,5,AP poll 2016 wk5,400869010,False,1,1
+AP poll,2016,5,AP poll 2016 wk5,400869015,False,1,1
+AP poll,2016,5,AP poll 2016 wk5,400869212,False,0,0
+AP poll,2016,5,AP poll 2016 wk5,400869453,True,0,1
+AP poll,2016,5,AP poll 2016 wk5,400869661,False,0,0
+AP poll,2016,5,AP poll 2016 wk5,400869207,False,1,1
+AP poll,2016,6,AP poll 2016 wk6,400869457,False,1,1
+AP poll,2016,6,AP poll 2016 wk6,400869214,False,1,1
+AP poll,2016,6,AP poll 2016 wk6,400869615,False,1,1
+AP poll,2016,6,AP poll 2016 wk6,400869536,False,0,0
+AP poll,2016,6,AP poll 2016 wk6,400869459,True,0,0
+AP poll,2016,6,AP poll 2016 wk6,400869643,False,1,1
+AP poll,2016,6,AP poll 2016 wk6,400869023,True,1,0
+AP poll,2016,6,AP poll 2016 wk6,400869132,False,0,1
+AP poll,2016,6,AP poll 2016 wk6,400869636,False,1,1
+AP poll,2016,6,AP poll 2016 wk6,400869018,True,1,1
+AP poll,2016,6,AP poll 2016 wk6,400869133,False,1,1
+AP poll,2016,6,AP poll 2016 wk6,400869722,True,0,1
+AP poll,2016,6,AP poll 2016 wk6,400869130,False,1,1
+AP poll,2016,6,AP poll 2016 wk6,400869135,False,0,0
+AP poll,2016,7,AP poll 2016 wk7,400869462,False,1,1
+AP poll,2016,7,AP poll 2016 wk7,400869608,False,1,1
+AP poll,2016,7,AP poll 2016 wk7,400869627,False,1,1
+AP poll,2016,7,AP poll 2016 wk7,400869723,False,0,0
+AP poll,2016,7,AP poll 2016 wk7,400869028,True,1,1
+AP poll,2016,7,AP poll 2016 wk7,400869670,False,1,1
+AP poll,2016,7,AP poll 2016 wk7,400869463,False,1,1
+AP poll,2016,7,AP poll 2016 wk7,400869310,False,1,1
+AP poll,2016,7,AP poll 2016 wk7,400868880,False,1,1
+AP poll,2016,7,AP poll 2016 wk7,400869466,False,0,0
+AP poll,2016,7,AP poll 2016 wk7,400869025,False,1,1
+AP poll,2016,7,AP poll 2016 wk7,400869139,False,1,1
+AP poll,2016,7,AP poll 2016 wk7,400869541,False,1,1
+AP poll,2016,7,AP poll 2016 wk7,400869024,True,0,0
+AP poll,2016,7,AP poll 2016 wk7,400869644,True,1,1
+AP poll,2016,7,AP poll 2016 wk7,400869220,False,1,1
+AP poll,2016,8,AP poll 2016 wk8,400869224,False,1,0
+AP poll,2016,8,AP poll 2016 wk8,400869469,False,1,1
+AP poll,2016,8,AP poll 2016 wk8,400869674,False,1,1
+AP poll,2016,8,AP poll 2016 wk8,400869470,False,1,1
+AP poll,2016,8,AP poll 2016 wk8,400869677,False,1,1
+AP poll,2016,8,AP poll 2016 wk8,400869676,False,1,1
+AP poll,2016,8,AP poll 2016 wk8,400869029,True,1,1
+AP poll,2016,8,AP poll 2016 wk8,400869628,False,1,1
+AP poll,2016,8,AP poll 2016 wk8,400869546,False,1,1
+AP poll,2016,8,AP poll 2016 wk8,400869314,False,1,1
+AP poll,2016,8,AP poll 2016 wk8,400869142,False,1,1
+AP poll,2016,8,AP poll 2016 wk8,400869030,True,0,1
+AP poll,2016,8,AP poll 2016 wk8,400869144,False,1,1
+AP poll,2016,8,AP poll 2016 wk8,400869545,False,0,0
+AP poll,2016,8,AP poll 2016 wk8,400869645,False,0,0
+AP poll,2016,8,AP poll 2016 wk8,400869616,False,1,1
+AP poll,2016,8,AP poll 2016 wk8,400869032,True,0,0
+AP poll,2016,9,AP poll 2016 wk9,400869471,False,1,0
+AP poll,2016,9,AP poll 2016 wk9,400869548,False,0,0
+AP poll,2016,9,AP poll 2016 wk9,400869621,False,0,0
+AP poll,2016,9,AP poll 2016 wk9,400869475,False,1,1
+AP poll,2016,9,AP poll 2016 wk9,400869681,False,1,1
+AP poll,2016,9,AP poll 2016 wk9,400869682,False,1,1
+AP poll,2016,9,AP poll 2016 wk9,400869148,True,1,1
+AP poll,2016,9,AP poll 2016 wk9,400868881,False,0,0
+AP poll,2016,9,AP poll 2016 wk9,400869035,False,1,1
+AP poll,2016,9,AP poll 2016 wk9,400869646,False,1,1
+AP poll,2016,9,AP poll 2016 wk9,400869601,False,1,1
+AP poll,2016,9,AP poll 2016 wk9,400869683,True,0,1
+AP poll,2016,9,AP poll 2016 wk9,400869036,False,1,1
+AP poll,2016,9,AP poll 2016 wk9,400869039,False,0,0
+AP poll,2016,9,AP poll 2016 wk9,400869040,False,1,1
+AP poll,2016,9,AP poll 2016 wk9,400869473,True,1,1
+AP poll,2016,10,AP poll 2016 wk10,400869321,False,1,1
+AP poll,2016,10,AP poll 2016 wk10,400869593,False,1,1
+AP poll,2016,10,AP poll 2016 wk10,400869150,False,1,0
+AP poll,2016,10,AP poll 2016 wk10,400869236,False,1,1
+AP poll,2016,10,AP poll 2016 wk10,400869042,False,1,1
+AP poll,2016,10,AP poll 2016 wk10,400869476,False,1,1
+AP poll,2016,10,AP poll 2016 wk10,400869046,False,0,0
+AP poll,2016,10,AP poll 2016 wk10,400869687,False,1,1
+AP poll,2016,10,AP poll 2016 wk10,400869480,False,1,1
+AP poll,2016,10,AP poll 2016 wk10,400869610,False,1,1
+AP poll,2016,10,AP poll 2016 wk10,400868882,False,0,0
+AP poll,2016,10,AP poll 2016 wk10,400869477,False,1,1
+AP poll,2016,10,AP poll 2016 wk10,400869685,False,1,1
+AP poll,2016,10,AP poll 2016 wk10,400869041,False,0,0
+AP poll,2016,10,AP poll 2016 wk10,400869478,False,1,1
+AP poll,2016,10,AP poll 2016 wk10,400869151,False,1,1
+AP poll,2016,10,AP poll 2016 wk10,400869479,False,1,1
+AP poll,2016,10,AP poll 2016 wk10,400869602,False,1,1
+AP poll,2016,10,AP poll 2016 wk10,400869688,False,1,0
+AP poll,2016,10,AP poll 2016 wk10,400869647,True,1,1
+AP poll,2016,10,AP poll 2016 wk10,400869044,True,1,1
+AP poll,2016,10,AP poll 2016 wk10,400869154,False,1,1
+AP poll,2016,11,AP poll 2016 wk11,400869326,False,1,1
+AP poll,2016,11,AP poll 2016 wk11,400869483,False,0,0
+AP poll,2016,11,AP poll 2016 wk11,400869155,False,1,1
+AP poll,2016,11,AP poll 2016 wk11,400869484,False,1,1
+AP poll,2016,11,AP poll 2016 wk11,400869631,False,1,1
+AP poll,2016,11,AP poll 2016 wk11,400868883,True,1,1
+AP poll,2016,11,AP poll 2016 wk11,400869049,False,1,1
+AP poll,2016,11,AP poll 2016 wk11,400869051,False,1,1
+AP poll,2016,11,AP poll 2016 wk11,400869689,False,1,1
+AP poll,2016,11,AP poll 2016 wk11,400869052,False,0,0
+AP poll,2016,11,AP poll 2016 wk11,400869693,False,1,1
+AP poll,2016,11,AP poll 2016 wk11,400869486,False,0,0
+AP poll,2016,11,AP poll 2016 wk11,400869622,False,1,1
+AP poll,2016,11,AP poll 2016 wk11,400869485,False,0,0
+AP poll,2016,11,AP poll 2016 wk11,400869648,False,1,1
+AP poll,2016,11,AP poll 2016 wk11,400869242,False,1,1
+AP poll,2016,11,AP poll 2016 wk11,400869487,False,1,1
+AP poll,2016,11,AP poll 2016 wk11,400869050,False,1,1
+AP poll,2016,11,AP poll 2016 wk11,400869691,False,1,0
+AP poll,2016,11,AP poll 2016 wk11,400869157,False,0,0
+AP poll,2016,11,AP poll 2016 wk11,400869055,False,0,1
+AP poll,2016,11,AP poll 2016 wk11,400869690,False,0,0
+AP poll,2016,11,AP poll 2016 wk11,400869156,False,1,1
+AP poll,2016,11,AP poll 2016 wk11,400869160,False,1,1
+AP poll,2016,12,AP poll 2016 wk12,400869562,False,0,0
+AP poll,2016,12,AP poll 2016 wk12,400869246,False,1,1
+AP poll,2016,12,AP poll 2016 wk12,400869065,False,1,1
+AP poll,2016,12,AP poll 2016 wk12,400869697,False,1,1
+AP poll,2016,12,AP poll 2016 wk12,400869623,False,1,1
+AP poll,2016,12,AP poll 2016 wk12,400869649,False,1,1
+AP poll,2016,12,AP poll 2016 wk12,400869698,False,1,1
+AP poll,2016,12,AP poll 2016 wk12,400922862,True,0,0
+AP poll,2016,12,AP poll 2016 wk12,400869165,False,0,0
+AP poll,2016,12,AP poll 2016 wk12,400869695,False,1,1
+AP poll,2016,12,AP poll 2016 wk12,400869334,False,1,1
+AP poll,2016,12,AP poll 2016 wk12,400869493,False,1,1
+AP poll,2016,12,AP poll 2016 wk12,400869250,False,0,0
+AP poll,2016,12,AP poll 2016 wk12,400869491,False,1,1
+AP poll,2016,12,AP poll 2016 wk12,400869162,False,1,1
+AP poll,2016,12,AP poll 2016 wk12,400869641,False,1,1
+AP poll,2016,12,AP poll 2016 wk12,400869617,True,1,1
+AP poll,2016,12,AP poll 2016 wk12,400869163,False,1,1
+AP poll,2016,13,AP poll 2016 wk13,400869067,True,0,1
+AP poll,2016,13,AP poll 2016 wk13,400869568,False,0,0
+AP poll,2016,13,AP poll 2016 wk13,400869699,False,0,0
+AP poll,2016,13,AP poll 2016 wk13,400869252,False,0,0
+AP poll,2016,13,AP poll 2016 wk13,400869168,True,1,1
+AP poll,2016,13,AP poll 2016 wk13,400869340,False,1,1
+AP poll,2016,13,AP poll 2016 wk13,400869071,False,0,0
+AP poll,2016,13,AP poll 2016 wk13,400869650,True,1,1
+AP poll,2016,13,AP poll 2016 wk13,400868956,False,1,1
+AP poll,2016,13,AP poll 2016 wk13,400869702,False,1,1
+AP poll,2016,13,AP poll 2016 wk13,400869703,False,1,1
+AP poll,2016,13,AP poll 2016 wk13,400869596,False,1,1
+AP poll,2016,13,AP poll 2016 wk13,400869068,True,1,1
+AP poll,2016,13,AP poll 2016 wk13,400869170,True,1,1
+AP poll,2016,13,AP poll 2016 wk13,400869074,False,1,1
+AP poll,2016,13,AP poll 2016 wk13,400869075,False,0,0
+AP poll,2016,13,AP poll 2016 wk13,400869069,True,0,1
+AP poll,2016,14,AP poll 2016 wk14,400926941,False,1,1
+AP poll,2016,14,AP poll 2016 wk14,400926942,True,1,1
+AP poll,2016,14,AP poll 2016 wk14,400926947,False,0,0
+AP poll,2016,14,AP poll 2016 wk14,400869618,True,1,1
+AP poll,2016,14,AP poll 2016 wk14,400868886,False,1,1
+AP poll,2016,14,AP poll 2016 wk14,400926943,True,1,1
+AP poll,2016,14,AP poll 2016 wk14,400926944,True,1,1
+AP poll,2016,14,AP poll 2016 wk14,400926946,True,0,0
+AP poll,2017,1,AP poll 2017 wk1,400935257,False,1,1
+AP poll,2017,1,AP poll 2017 wk1,400934493,False,1,1
+AP poll,2017,1,AP poll 2017 wk1,400935229,False,1,1
+AP poll,2017,1,AP poll 2017 wk1,400935250,False,1,1
+AP poll,2017,1,AP poll 2017 wk1,400935231,False,1,1
+AP poll,2017,1,AP poll 2017 wk1,400937447,False,1,1
+AP poll,2017,1,AP poll 2017 wk1,400934495,False,0,0
+AP poll,2017,1,AP poll 2017 wk1,400935237,False,1,1
+AP poll,2017,1,AP poll 2017 wk1,400933830,True,1,1
+AP poll,2017,1,AP poll 2017 wk1,400934492,False,1,1
+AP poll,2017,1,AP poll 2017 wk1,400935252,False,1,1
+AP poll,2017,1,AP poll 2017 wk1,400933831,False,1,0
+AP poll,2017,1,AP poll 2017 wk1,400935238,False,1,1
+AP poll,2017,1,AP poll 2017 wk1,400933829,False,1,1
+AP poll,2017,1,AP poll 2017 wk1,400933827,True,1,1
+AP poll,2017,1,AP poll 2017 wk1,400933833,False,1,1
+AP poll,2017,1,AP poll 2017 wk1,400934497,True,1,0
+AP poll,2017,1,AP poll 2017 wk1,400933840,False,1,1
+AP poll,2017,2,AP poll 2017 wk2,400934503,False,1,1
+AP poll,2017,2,AP poll 2017 wk2,400935348,False,1,1
+AP poll,2017,2,AP poll 2017 wk2,400937456,False,1,1
+AP poll,2017,2,AP poll 2017 wk2,400934501,False,1,1
+AP poll,2017,2,AP poll 2017 wk2,400935243,False,1,1
+AP poll,2017,2,AP poll 2017 wk2,400933841,False,1,1
+AP poll,2017,2,AP poll 2017 wk2,400935245,False,1,1
+AP poll,2017,2,AP poll 2017 wk2,400933842,False,1,1
+AP poll,2017,2,AP poll 2017 wk2,400933843,True,1,1
+AP poll,2017,2,AP poll 2017 wk2,400933845,True,1,1
+AP poll,2017,2,AP poll 2017 wk2,400934502,True,0,0
+AP poll,2017,2,AP poll 2017 wk2,400935260,True,1,1
+AP poll,2017,2,AP poll 2017 wk2,400935267,False,1,0
+AP poll,2017,3,AP poll 2017 wk3,400941799,False,1,1
+AP poll,2017,3,AP poll 2017 wk3,400935270,False,0,1
+AP poll,2017,3,AP poll 2017 wk3,400935352,False,1,1
+AP poll,2017,3,AP poll 2017 wk3,400934509,False,1,1
+AP poll,2017,3,AP poll 2017 wk3,400934510,False,1,1
+AP poll,2017,3,AP poll 2017 wk3,400935349,False,1,1
+AP poll,2017,3,AP poll 2017 wk3,400937468,False,1,1
+AP poll,2017,3,AP poll 2017 wk3,400933856,True,0,0
+AP poll,2017,3,AP poll 2017 wk3,400934563,False,1,1
+AP poll,2017,3,AP poll 2017 wk3,400935274,False,1,1
+AP poll,2017,3,AP poll 2017 wk3,400933854,False,1,1
+AP poll,2017,3,AP poll 2017 wk3,400933859,False,0,0
+AP poll,2017,3,AP poll 2017 wk3,400933863,False,0,0
+AP poll,2017,3,AP poll 2017 wk3,400935356,False,1,1
+AP poll,2017,3,AP poll 2017 wk3,400937461,True,1,1
+AP poll,2017,3,AP poll 2017 wk3,400934511,False,1,1
+AP poll,2017,3,AP poll 2017 wk3,400935275,False,1,1
+AP poll,2017,3,AP poll 2017 wk3,400935276,False,0,0
+AP poll,2017,4,AP poll 2017 wk4,400941803,False,1,0
+AP poll,2017,4,AP poll 2017 wk4,400935277,False,1,1
+AP poll,2017,4,AP poll 2017 wk4,400937472,False,0,0
+AP poll,2017,4,AP poll 2017 wk4,400937474,False,1,1
+AP poll,2017,4,AP poll 2017 wk4,400935363,False,1,1
+AP poll,2017,4,AP poll 2017 wk4,400937477,False,1,1
+AP poll,2017,4,AP poll 2017 wk4,400935279,False,1,1
+AP poll,2017,4,AP poll 2017 wk4,400937470,False,1,1
+AP poll,2017,4,AP poll 2017 wk4,400934516,True,0,0
+AP poll,2017,4,AP poll 2017 wk4,400937475,False,1,0
+AP poll,2017,4,AP poll 2017 wk4,400933871,False,1,1
+AP poll,2017,4,AP poll 2017 wk4,400935364,False,1,1
+AP poll,2017,4,AP poll 2017 wk4,400935283,False,1,1
+AP poll,2017,4,AP poll 2017 wk4,400934515,False,1,1
+AP poll,2017,4,AP poll 2017 wk4,400933867,False,1,1
+AP poll,2017,4,AP poll 2017 wk4,400933865,True,1,0
+AP poll,2017,4,AP poll 2017 wk4,400945259,False,1,1
+AP poll,2017,4,AP poll 2017 wk4,400933866,False,1,1
+AP poll,2017,4,AP poll 2017 wk4,400933868,False,1,1
+AP poll,2017,4,AP poll 2017 wk4,400935360,False,1,1
+AP poll,2017,4,AP poll 2017 wk4,400935281,False,1,1
+AP poll,2017,4,AP poll 2017 wk4,400935278,False,0,0
+AP poll,2017,5,AP poll 2017 wk5,400937479,False,1,1
+AP poll,2017,5,AP poll 2017 wk5,400935284,True,0,0
+AP poll,2017,5,AP poll 2017 wk5,400933875,False,1,1
+AP poll,2017,5,AP poll 2017 wk5,400935370,False,1,1
+AP poll,2017,5,AP poll 2017 wk5,400941810,False,1,1
+AP poll,2017,5,AP poll 2017 wk5,400933878,False,1,1
+AP poll,2017,5,AP poll 2017 wk5,400935368,False,1,1
+AP poll,2017,5,AP poll 2017 wk5,400934576,False,1,1
+AP poll,2017,5,AP poll 2017 wk5,400933874,True,1,1
+AP poll,2017,5,AP poll 2017 wk5,400933877,False,0,0
+AP poll,2017,5,AP poll 2017 wk5,400935369,False,1,1
+AP poll,2017,5,AP poll 2017 wk5,400934520,False,1,1
+AP poll,2017,5,AP poll 2017 wk5,400935288,False,1,1
+AP poll,2017,5,AP poll 2017 wk5,400937481,True,1,1
+AP poll,2017,5,AP poll 2017 wk5,400933872,False,1,1
+AP poll,2017,5,AP poll 2017 wk5,400944987,False,1,1
+AP poll,2017,6,AP poll 2017 wk6,400937487,True,0,0
+AP poll,2017,6,AP poll 2017 wk6,400933885,False,1,1
+AP poll,2017,6,AP poll 2017 wk6,400933880,False,1,1
+AP poll,2017,6,AP poll 2017 wk6,400934523,False,0,0
+AP poll,2017,6,AP poll 2017 wk6,400937489,False,1,1
+AP poll,2017,6,AP poll 2017 wk6,400935374,False,1,1
+AP poll,2017,6,AP poll 2017 wk6,400934577,False,1,1
+AP poll,2017,6,AP poll 2017 wk6,400981507,False,1,0
+AP poll,2017,6,AP poll 2017 wk6,400934522,True,1,1
+AP poll,2017,6,AP poll 2017 wk6,400933882,False,0,1
+AP poll,2017,6,AP poll 2017 wk6,400935290,False,1,1
+AP poll,2017,6,AP poll 2017 wk6,400935375,False,1,1
+AP poll,2017,6,AP poll 2017 wk6,400933884,False,1,1
+AP poll,2017,6,AP poll 2017 wk6,400937488,False,1,1
+AP poll,2017,6,AP poll 2017 wk6,400935372,False,0,0
+AP poll,2017,6,AP poll 2017 wk6,400941816,False,1,1
+AP poll,2017,6,AP poll 2017 wk6,400935373,False,1,1
+AP poll,2017,6,AP poll 2017 wk6,400935292,False,1,1
+AP poll,2017,6,AP poll 2017 wk6,400935291,False,0,1
+AP poll,2017,6,AP poll 2017 wk6,400935293,False,1,1
+AP poll,2017,6,AP poll 2017 wk6,400945271,False,1,1
+AP poll,2017,7,AP poll 2017 wk7,400937493,False,0,0
+AP poll,2017,7,AP poll 2017 wk7,400935294,False,0,0
+AP poll,2017,7,AP poll 2017 wk7,400935379,False,1,1
+AP poll,2017,7,AP poll 2017 wk7,400937497,False,1,1
+AP poll,2017,7,AP poll 2017 wk7,400934529,False,0,1
+AP poll,2017,7,AP poll 2017 wk7,400934530,False,1,1
+AP poll,2017,7,AP poll 2017 wk7,400935382,False,1,1
+AP poll,2017,7,AP poll 2017 wk7,400981508,False,1,1
+AP poll,2017,7,AP poll 2017 wk7,400934526,False,1,1
+AP poll,2017,7,AP poll 2017 wk7,400934528,False,1,1
+AP poll,2017,7,AP poll 2017 wk7,400933889,False,0,1
+AP poll,2017,7,AP poll 2017 wk7,400941823,False,0,0
+AP poll,2017,7,AP poll 2017 wk7,400941820,False,1,1
+AP poll,2017,7,AP poll 2017 wk7,400933886,False,1,1
+AP poll,2017,7,AP poll 2017 wk7,400935381,False,1,1
+AP poll,2017,7,AP poll 2017 wk7,400933888,False,1,1
+AP poll,2017,7,AP poll 2017 wk7,400941832,False,1,1
+AP poll,2017,7,AP poll 2017 wk7,400935380,False,1,1
+AP poll,2017,7,AP poll 2017 wk7,400935297,False,1,1
+AP poll,2017,7,AP poll 2017 wk7,400945273,False,0,1
+AP poll,2017,7,AP poll 2017 wk7,400935296,False,0,0
+AP poll,2017,7,AP poll 2017 wk7,400935299,False,1,1
+AP poll,2017,8,AP poll 2017 wk8,400941824,False,1,0
+AP poll,2017,8,AP poll 2017 wk8,400934535,False,1,1
+AP poll,2017,8,AP poll 2017 wk8,400935388,False,1,1
+AP poll,2017,8,AP poll 2017 wk8,400933893,False,1,1
+AP poll,2017,8,AP poll 2017 wk8,400935383,False,1,1
+AP poll,2017,8,AP poll 2017 wk8,400937502,False,1,1
+AP poll,2017,8,AP poll 2017 wk8,400941825,False,1,1
+AP poll,2017,8,AP poll 2017 wk8,400937503,False,1,1
+AP poll,2017,8,AP poll 2017 wk8,400934534,False,1,1
+AP poll,2017,8,AP poll 2017 wk8,400941829,False,1,1
+AP poll,2017,8,AP poll 2017 wk8,400933895,False,1,1
+AP poll,2017,8,AP poll 2017 wk8,400933894,False,1,1
+AP poll,2017,8,AP poll 2017 wk8,400934578,True,0,0
+AP poll,2017,8,AP poll 2017 wk8,400935386,True,1,1
+AP poll,2017,8,AP poll 2017 wk8,400934533,False,1,1
+AP poll,2017,8,AP poll 2017 wk8,400934532,False,1,1
+AP poll,2017,8,AP poll 2017 wk8,400935303,False,1,1
+AP poll,2017,9,AP poll 2017 wk9,400935304,False,1,1
+AP poll,2017,9,AP poll 2017 wk9,400941830,False,1,1
+AP poll,2017,9,AP poll 2017 wk9,400937508,False,1,1
+AP poll,2017,9,AP poll 2017 wk9,400935390,False,1,1
+AP poll,2017,9,AP poll 2017 wk9,400934537,True,1,1
+AP poll,2017,9,AP poll 2017 wk9,400934540,True,0,0
+AP poll,2017,9,AP poll 2017 wk9,400933898,False,1,1
+AP poll,2017,9,AP poll 2017 wk9,400935307,False,1,1
+AP poll,2017,9,AP poll 2017 wk9,400935394,True,0,1
+AP poll,2017,9,AP poll 2017 wk9,400935389,False,0,0
+AP poll,2017,9,AP poll 2017 wk9,400934579,True,1,1
+AP poll,2017,9,AP poll 2017 wk9,400941839,False,0,0
+AP poll,2017,9,AP poll 2017 wk9,400937506,False,1,1
+AP poll,2017,9,AP poll 2017 wk9,400934539,False,1,1
+AP poll,2017,9,AP poll 2017 wk9,400937505,False,1,1
+AP poll,2017,9,AP poll 2017 wk9,400935305,False,0,0
+AP poll,2017,9,AP poll 2017 wk9,400935306,False,1,1
+AP poll,2017,10,AP poll 2017 wk10,400941835,False,1,1
+AP poll,2017,10,AP poll 2017 wk10,400933908,False,1,1
+AP poll,2017,10,AP poll 2017 wk10,400935396,False,1,1
+AP poll,2017,10,AP poll 2017 wk10,400933911,False,1,1
+AP poll,2017,10,AP poll 2017 wk10,400935399,True,0,0
+AP poll,2017,10,AP poll 2017 wk10,400934580,False,1,1
+AP poll,2017,10,AP poll 2017 wk10,400935397,False,0,0
+AP poll,2017,10,AP poll 2017 wk10,400935315,True,0,0
+AP poll,2017,10,AP poll 2017 wk10,400937510,True,1,1
+AP poll,2017,10,AP poll 2017 wk10,400933906,False,1,1
+AP poll,2017,10,AP poll 2017 wk10,400934542,False,0,1
+AP poll,2017,10,AP poll 2017 wk10,400934544,True,1,1
+AP poll,2017,10,AP poll 2017 wk10,400941836,False,1,1
+AP poll,2017,10,AP poll 2017 wk10,400934545,False,1,1
+AP poll,2017,10,AP poll 2017 wk10,400933904,True,1,1
+AP poll,2017,10,AP poll 2017 wk10,400937513,True,1,0
+AP poll,2017,10,AP poll 2017 wk10,400935313,False,1,1
+AP poll,2017,10,AP poll 2017 wk10,400935311,True,1,1
+AP poll,2017,11,AP poll 2017 wk11,400935316,False,0,0
+AP poll,2017,11,AP poll 2017 wk11,400935407,True,1,1
+AP poll,2017,11,AP poll 2017 wk11,400935408,False,1,1
+AP poll,2017,11,AP poll 2017 wk11,400934548,True,1,1
+AP poll,2017,11,AP poll 2017 wk11,400941842,False,1,1
+AP poll,2017,11,AP poll 2017 wk11,400937517,False,0,0
+AP poll,2017,11,AP poll 2017 wk11,400935404,False,1,1
+AP poll,2017,11,AP poll 2017 wk11,400935409,True,1,1
+AP poll,2017,11,AP poll 2017 wk11,400937516,False,1,1
+AP poll,2017,11,AP poll 2017 wk11,400934547,False,1,1
+AP poll,2017,11,AP poll 2017 wk11,400933913,True,0,0
+AP poll,2017,11,AP poll 2017 wk11,400935319,False,1,1
+AP poll,2017,11,AP poll 2017 wk11,400935320,False,1,1
+AP poll,2017,11,AP poll 2017 wk11,400933916,True,1,1
+AP poll,2017,11,AP poll 2017 wk11,400934581,True,0,1
+AP poll,2017,11,AP poll 2017 wk11,400934550,True,1,1
+AP poll,2017,12,AP poll 2017 wk12,400941848,False,1,1
+AP poll,2017,12,AP poll 2017 wk12,400941847,False,1,1
+AP poll,2017,12,AP poll 2017 wk12,400935416,True,1,1
+AP poll,2017,12,AP poll 2017 wk12,400941844,False,1,1
+AP poll,2017,12,AP poll 2017 wk12,400934554,False,0,0
+AP poll,2017,12,AP poll 2017 wk12,400937525,False,1,1
+AP poll,2017,12,AP poll 2017 wk12,400933922,False,1,1
+AP poll,2017,12,AP poll 2017 wk12,400934555,False,1,1
+AP poll,2017,12,AP poll 2017 wk12,400933923,False,1,1
+AP poll,2017,12,AP poll 2017 wk12,400934552,False,0,0
+AP poll,2017,12,AP poll 2017 wk12,400935414,False,1,1
+AP poll,2017,12,AP poll 2017 wk12,400934582,False,1,1
+AP poll,2017,12,AP poll 2017 wk12,400934553,False,1,1
+AP poll,2017,12,AP poll 2017 wk12,400933925,False,1,1
+AP poll,2017,12,AP poll 2017 wk12,400935415,False,1,1
+AP poll,2017,12,AP poll 2017 wk12,400935412,False,1,1
+AP poll,2017,12,AP poll 2017 wk12,400933928,False,1,1
+AP poll,2017,12,AP poll 2017 wk12,400937527,False,0,0
+AP poll,2017,12,AP poll 2017 wk12,400935325,False,1,1
+AP poll,2017,12,AP poll 2017 wk12,400935323,False,1,1
+AP poll,2017,12,AP poll 2017 wk12,400935324,False,1,1
+AP poll,2017,13,AP poll 2017 wk13,400933930,False,0,0
+AP poll,2017,13,AP poll 2017 wk13,400934556,False,1,1
+AP poll,2017,13,AP poll 2017 wk13,400937529,False,0,0
+AP poll,2017,13,AP poll 2017 wk13,400941849,True,1,0
+AP poll,2017,13,AP poll 2017 wk13,400937530,False,1,1
+AP poll,2017,13,AP poll 2017 wk13,400941852,False,1,1
+AP poll,2017,13,AP poll 2017 wk13,400935420,False,1,1
+AP poll,2017,13,AP poll 2017 wk13,400934559,False,1,1
+AP poll,2017,13,AP poll 2017 wk13,400933934,False,1,1
+AP poll,2017,13,AP poll 2017 wk13,400945307,False,0,0
+AP poll,2017,13,AP poll 2017 wk13,400935419,False,1,1
+AP poll,2017,13,AP poll 2017 wk13,400935421,False,1,1
+AP poll,2017,13,AP poll 2017 wk13,400933932,True,0,0
+AP poll,2017,13,AP poll 2017 wk13,400934560,False,1,1
+AP poll,2017,13,AP poll 2017 wk13,400935423,False,1,1
+AP poll,2017,13,AP poll 2017 wk13,400935418,False,1,1
+AP poll,2017,13,AP poll 2017 wk13,400933937,False,1,1
+AP poll,2017,13,AP poll 2017 wk13,400933936,False,1,1
+AP poll,2017,13,AP poll 2017 wk13,400934583,True,0,0
+AP poll,2017,13,AP poll 2017 wk13,400935330,True,0,1
+AP poll,2017,14,AP poll 2017 wk14,400955149,True,1,1
+AP poll,2017,14,AP poll 2017 wk14,400955151,True,1,1
+AP poll,2017,14,AP poll 2017 wk14,400955157,True,1,1
+AP poll,2017,14,AP poll 2017 wk14,400955153,True,0,0
+AP poll,2017,14,AP poll 2017 wk14,400955154,False,0,1
+AP poll,2017,14,AP poll 2017 wk14,400955156,True,0,1
+AP poll,2017,14,AP poll 2017 wk14,400955155,True,1,1
+AP poll,2018,1,AP poll 2018 wk1,401019470,False,1,1
+AP poll,2018,1,AP poll 2018 wk1,401012880,False,1,1
+AP poll,2018,1,AP poll 2018 wk1,401013354,False,1,1
+AP poll,2018,1,AP poll 2018 wk1,401022512,False,1,1
+AP poll,2018,1,AP poll 2018 wk1,401013065,False,1,1
+AP poll,2018,1,AP poll 2018 wk1,401012872,False,0,0
+AP poll,2018,1,AP poll 2018 wk1,401012682,False,1,1
+AP poll,2018,1,AP poll 2018 wk1,401013349,False,1,1
+AP poll,2018,1,AP poll 2018 wk1,401012257,False,1,1
+AP poll,2018,1,AP poll 2018 wk1,401012248,True,0,0
+AP poll,2018,1,AP poll 2018 wk1,401012678,False,1,1
+AP poll,2018,1,AP poll 2018 wk1,401021656,False,1,1
+AP poll,2018,1,AP poll 2018 wk1,401012888,True,1,1
+AP poll,2018,1,AP poll 2018 wk1,401012246,False,1,1
+AP poll,2018,1,AP poll 2018 wk1,401012681,False,1,1
+AP poll,2018,1,AP poll 2018 wk1,401013095,True,0,1
+AP poll,2018,1,AP poll 2018 wk1,401013096,True,0,1
+AP poll,2018,2,AP poll 2018 wk2,401019477,False,1,1
+AP poll,2018,2,AP poll 2018 wk2,401012266,False,1,1
+AP poll,2018,2,AP poll 2018 wk2,401012889,False,1,1
+AP poll,2018,2,AP poll 2018 wk2,401013355,False,1,1
+AP poll,2018,2,AP poll 2018 wk2,401012728,False,1,1
+AP poll,2018,2,AP poll 2018 wk2,401012268,True,1,1
+AP poll,2018,2,AP poll 2018 wk2,401012260,False,1,1
+AP poll,2018,2,AP poll 2018 wk2,401012821,False,1,1
+AP poll,2018,2,AP poll 2018 wk2,401013377,False,1,1
+AP poll,2018,2,AP poll 2018 wk2,401012270,False,1,1
+AP poll,2018,2,AP poll 2018 wk2,401012263,False,0,0
+AP poll,2018,2,AP poll 2018 wk2,401013105,False,1,1
+AP poll,2018,2,AP poll 2018 wk2,401012736,True,1,0
+AP poll,2018,2,AP poll 2018 wk2,401019483,False,1,1
+AP poll,2018,2,AP poll 2018 wk2,401012727,False,0,0
+AP poll,2018,3,AP poll 2018 wk3,401013114,False,1,0
+AP poll,2018,3,AP poll 2018 wk3,401012275,False,1,1
+AP poll,2018,3,AP poll 2018 wk3,401013039,False,1,1
+AP poll,2018,3,AP poll 2018 wk3,401013110,False,1,1
+AP poll,2018,3,AP poll 2018 wk3,401013350,False,1,1
+AP poll,2018,3,AP poll 2018 wk3,401012283,False,1,1
+AP poll,2018,3,AP poll 2018 wk3,401013491,True,0,1
+AP poll,2018,3,AP poll 2018 wk3,401013356,False,0,0
+AP poll,2018,3,AP poll 2018 wk3,401012890,False,1,1
+AP poll,2018,3,AP poll 2018 wk3,401012273,True,0,0
+AP poll,2018,3,AP poll 2018 wk3,401012743,False,1,1
+AP poll,2018,3,AP poll 2018 wk3,401012277,False,1,1
+AP poll,2018,3,AP poll 2018 wk3,401012278,False,1,1
+AP poll,2018,3,AP poll 2018 wk3,401012739,False,0,0
+AP poll,2018,3,AP poll 2018 wk3,401013074,True,1,1
+AP poll,2018,3,AP poll 2018 wk3,401012742,False,1,1
+AP poll,2018,3,AP poll 2018 wk3,401012738,False,0,1
+AP poll,2018,4,AP poll 2018 wk4,401019490,False,1,1
+AP poll,2018,4,AP poll 2018 wk4,401012807,False,1,1
+AP poll,2018,4,AP poll 2018 wk4,401013119,False,0,0
+AP poll,2018,4,AP poll 2018 wk4,401013129,False,1,1
+AP poll,2018,4,AP poll 2018 wk4,401012289,False,1,1
+AP poll,2018,4,AP poll 2018 wk4,401012891,False,1,1
+AP poll,2018,4,AP poll 2018 wk4,401013128,False,0,0
+AP poll,2018,4,AP poll 2018 wk4,401013120,False,1,1
+AP poll,2018,4,AP poll 2018 wk4,401013059,False,1,1
+AP poll,2018,4,AP poll 2018 wk4,401012284,True,1,1
+AP poll,2018,4,AP poll 2018 wk4,401013346,False,1,1
+AP poll,2018,4,AP poll 2018 wk4,401013124,False,1,1
+AP poll,2018,4,AP poll 2018 wk4,401013075,False,0,0
+AP poll,2018,4,AP poll 2018 wk4,401012286,False,0,0
+AP poll,2018,4,AP poll 2018 wk4,401012287,False,1,1
+AP poll,2018,4,AP poll 2018 wk4,401013324,False,0,0
+AP poll,2018,4,AP poll 2018 wk4,401013066,False,1,1
+AP poll,2018,4,AP poll 2018 wk4,401012854,False,1,1
+AP poll,2018,4,AP poll 2018 wk4,401012285,False,1,1
+AP poll,2018,4,AP poll 2018 wk4,401012749,True,1,1
+AP poll,2018,4,AP poll 2018 wk4,401012865,False,1,1
+AP poll,2018,4,AP poll 2018 wk4,401012751,False,1,1
+AP poll,2018,5,AP poll 2018 wk5,401013466,False,1,1
+AP poll,2018,5,AP poll 2018 wk5,401013325,True,1,1
+AP poll,2018,5,AP poll 2018 wk5,401012292,False,1,1
+AP poll,2018,5,AP poll 2018 wk5,401013131,False,1,1
+AP poll,2018,5,AP poll 2018 wk5,401012881,False,1,1
+AP poll,2018,5,AP poll 2018 wk5,401013030,False,1,1
+AP poll,2018,5,AP poll 2018 wk5,401013060,False,1,1
+AP poll,2018,5,AP poll 2018 wk5,401012295,False,1,1
+AP poll,2018,5,AP poll 2018 wk5,401013136,False,1,1
+AP poll,2018,5,AP poll 2018 wk5,401012294,False,1,1
+AP poll,2018,5,AP poll 2018 wk5,401012892,False,1,1
+AP poll,2018,5,AP poll 2018 wk5,401012298,False,0,0
+AP poll,2018,5,AP poll 2018 wk5,401013132,False,0,1
+AP poll,2018,5,AP poll 2018 wk5,401013347,True,1,1
+AP poll,2018,5,AP poll 2018 wk5,401012296,False,1,0
+AP poll,2018,5,AP poll 2018 wk5,401012758,True,0,1
+AP poll,2018,5,AP poll 2018 wk5,401012755,True,1,1
+AP poll,2018,5,AP poll 2018 wk5,401012297,False,1,1
+AP poll,2018,5,AP poll 2018 wk5,401012757,True,1,1
+AP poll,2018,6,AP poll 2018 wk6,401013051,False,1,1
+AP poll,2018,6,AP poll 2018 wk6,401013067,True,0,0
+AP poll,2018,6,AP poll 2018 wk6,401012882,False,0,0
+AP poll,2018,6,AP poll 2018 wk6,401012876,False,1,1
+AP poll,2018,6,AP poll 2018 wk6,401012300,False,1,1
+AP poll,2018,6,AP poll 2018 wk6,401013139,False,1,1
+AP poll,2018,6,AP poll 2018 wk6,401013042,False,0,0
+AP poll,2018,6,AP poll 2018 wk6,401013140,False,1,1
+AP poll,2018,6,AP poll 2018 wk6,401012301,True,0,0
+AP poll,2018,6,AP poll 2018 wk6,401013141,False,1,1
+AP poll,2018,6,AP poll 2018 wk6,401012855,False,1,1
+AP poll,2018,6,AP poll 2018 wk6,401012761,False,1,0
+AP poll,2018,6,AP poll 2018 wk6,401012306,False,0,1
+AP poll,2018,6,AP poll 2018 wk6,401019500,False,1,1
+AP poll,2018,6,AP poll 2018 wk6,401012304,False,0,0
+AP poll,2018,6,AP poll 2018 wk6,401013339,False,1,1
+AP poll,2018,6,AP poll 2018 wk6,401012760,False,1,1
+AP poll,2018,6,AP poll 2018 wk6,401012302,False,1,1
+AP poll,2018,6,AP poll 2018 wk6,401013143,True,1,1
+AP poll,2018,6,AP poll 2018 wk6,401012763,False,0,0
+AP poll,2018,7,AP poll 2018 wk7,401019505,False,1,1
+AP poll,2018,7,AP poll 2018 wk7,401013331,False,1,1
+AP poll,2018,7,AP poll 2018 wk7,401012309,False,0,0
+AP poll,2018,7,AP poll 2018 wk7,401012312,False,1,1
+AP poll,2018,7,AP poll 2018 wk7,401013148,False,1,1
+AP poll,2018,7,AP poll 2018 wk7,401013032,False,1,1
+AP poll,2018,7,AP poll 2018 wk7,401012883,False,0,0
+AP poll,2018,7,AP poll 2018 wk7,401019506,False,1,1
+AP poll,2018,7,AP poll 2018 wk7,401012311,False,1,1
+AP poll,2018,7,AP poll 2018 wk7,401012766,True,0,0
+AP poll,2018,7,AP poll 2018 wk7,401012310,True,0,0
+AP poll,2018,7,AP poll 2018 wk7,401012307,False,1,1
+AP poll,2018,7,AP poll 2018 wk7,401013043,False,0,0
+AP poll,2018,7,AP poll 2018 wk7,401013146,False,0,0
+AP poll,2018,7,AP poll 2018 wk7,401012893,True,1,0
+AP poll,2018,7,AP poll 2018 wk7,401012765,False,0,1
+AP poll,2018,8,AP poll 2018 wk8,401012867,False,1,1
+AP poll,2018,8,AP poll 2018 wk8,401012810,False,1,1
+AP poll,2018,8,AP poll 2018 wk8,401013068,False,1,1
+AP poll,2018,8,AP poll 2018 wk8,401019510,False,0,1
+AP poll,2018,8,AP poll 2018 wk8,401012884,True,1,1
+AP poll,2018,8,AP poll 2018 wk8,401012318,False,1,1
+AP poll,2018,8,AP poll 2018 wk8,401013149,True,1,1
+AP poll,2018,8,AP poll 2018 wk8,401012857,False,1,1
+AP poll,2018,8,AP poll 2018 wk8,401012772,False,1,1
+AP poll,2018,8,AP poll 2018 wk8,401019511,False,1,1
+AP poll,2018,8,AP poll 2018 wk8,401012315,True,1,1
+AP poll,2018,8,AP poll 2018 wk8,401019509,False,1,1
+AP poll,2018,8,AP poll 2018 wk8,401012314,False,1,1
+AP poll,2018,8,AP poll 2018 wk8,401012773,True,0,1
+AP poll,2018,8,AP poll 2018 wk8,401013348,False,0,0
+AP poll,2018,9,AP poll 2018 wk9,401013033,False,1,1
+AP poll,2018,9,AP poll 2018 wk9,401021680,False,0,0
+AP poll,2018,9,AP poll 2018 wk9,401012774,False,1,1
+AP poll,2018,9,AP poll 2018 wk9,401013344,False,0,0
+AP poll,2018,9,AP poll 2018 wk9,401013155,False,1,1
+AP poll,2018,9,AP poll 2018 wk9,401019515,False,0,0
+AP poll,2018,9,AP poll 2018 wk9,401013062,False,1,1
+AP poll,2018,9,AP poll 2018 wk9,401012320,True,1,1
+AP poll,2018,9,AP poll 2018 wk9,401012868,True,1,1
+AP poll,2018,9,AP poll 2018 wk9,401012322,False,1,0
+AP poll,2018,9,AP poll 2018 wk9,401012778,False,0,0
+AP poll,2018,9,AP poll 2018 wk9,401013159,False,0,0
+AP poll,2018,9,AP poll 2018 wk9,401012779,True,1,1
+AP poll,2018,9,AP poll 2018 wk9,401012321,False,0,1
+AP poll,2018,9,AP poll 2018 wk9,401013320,False,0,0
+AP poll,2018,9,AP poll 2018 wk9,401013189,False,1,1
+AP poll,2018,9,AP poll 2018 wk9,401012775,False,0,0
+AP poll,2018,10,AP poll 2018 wk10,401019517,False,1,1
+AP poll,2018,10,AP poll 2018 wk10,401013160,False,0,0
+AP poll,2018,10,AP poll 2018 wk10,401013162,False,1,1
+AP poll,2018,10,AP poll 2018 wk10,401013166,False,1,1
+AP poll,2018,10,AP poll 2018 wk10,401013341,False,1,1
+AP poll,2018,10,AP poll 2018 wk10,401012324,False,0,1
+AP poll,2018,10,AP poll 2018 wk10,401012869,False,0,0
+AP poll,2018,10,AP poll 2018 wk10,401013188,True,1,0
+AP poll,2018,10,AP poll 2018 wk10,401012326,True,1,1
+AP poll,2018,10,AP poll 2018 wk10,401013161,False,1,0
+AP poll,2018,10,AP poll 2018 wk10,401012894,True,1,1
+AP poll,2018,10,AP poll 2018 wk10,401012325,False,0,0
+AP poll,2018,10,AP poll 2018 wk10,401012781,False,0,0
+AP poll,2018,10,AP poll 2018 wk10,401019522,False,0,0
+AP poll,2018,10,AP poll 2018 wk10,401013345,False,1,1
+AP poll,2018,10,AP poll 2018 wk10,401012329,False,1,1
+AP poll,2018,10,AP poll 2018 wk10,401013069,False,1,1
+AP poll,2018,10,AP poll 2018 wk10,401012327,True,1,1
+AP poll,2018,10,AP poll 2018 wk10,401022553,False,1,1
+AP poll,2018,10,AP poll 2018 wk10,401012785,False,1,1
+AP poll,2018,10,AP poll 2018 wk10,401022551,False,1,1
+AP poll,2018,11,AP poll 2018 wk11,401013167,False,0,0
+AP poll,2018,11,AP poll 2018 wk11,401013168,False,1,1
+AP poll,2018,11,AP poll 2018 wk11,401022556,False,0,1
+AP poll,2018,11,AP poll 2018 wk11,401013077,False,1,1
+AP poll,2018,11,AP poll 2018 wk11,401012886,True,1,1
+AP poll,2018,11,AP poll 2018 wk11,401012333,False,1,1
+AP poll,2018,11,AP poll 2018 wk11,401013351,False,1,0
+AP poll,2018,11,AP poll 2018 wk11,401019523,False,1,1
+AP poll,2018,11,AP poll 2018 wk11,401012848,False,1,1
+AP poll,2018,11,AP poll 2018 wk11,401012331,True,1,1
+AP poll,2018,11,AP poll 2018 wk11,401012336,False,0,0
+AP poll,2018,11,AP poll 2018 wk11,401013070,False,1,1
+AP poll,2018,11,AP poll 2018 wk11,401012788,False,1,1
+AP poll,2018,11,AP poll 2018 wk11,401013035,False,1,1
+AP poll,2018,11,AP poll 2018 wk11,401022557,False,1,1
+AP poll,2018,11,AP poll 2018 wk11,401012334,False,1,1
+AP poll,2018,11,AP poll 2018 wk11,401013321,False,1,1
+AP poll,2018,11,AP poll 2018 wk11,401012332,False,1,1
+AP poll,2018,11,AP poll 2018 wk11,401013171,False,1,1
+AP poll,2018,11,AP poll 2018 wk11,401013169,True,1,1
+AP poll,2018,12,AP poll 2018 wk12,401022560,False,1,1
+AP poll,2018,12,AP poll 2018 wk12,401012344,False,1,1
+AP poll,2018,12,AP poll 2018 wk12,401012849,False,1,1
+AP poll,2018,12,AP poll 2018 wk12,401012878,False,1,1
+AP poll,2018,12,AP poll 2018 wk12,401012342,False,1,1
+AP poll,2018,12,AP poll 2018 wk12,401013334,False,1,1
+AP poll,2018,12,AP poll 2018 wk12,401012792,False,1,1
+AP poll,2018,12,AP poll 2018 wk12,401022561,False,1,1
+AP poll,2018,12,AP poll 2018 wk12,401013182,True,1,1
+AP poll,2018,12,AP poll 2018 wk12,401013175,False,0,0
+AP poll,2018,12,AP poll 2018 wk12,401013327,False,0,0
+AP poll,2018,12,AP poll 2018 wk12,401012860,False,1,1
+AP poll,2018,12,AP poll 2018 wk12,401012341,False,1,1
+AP poll,2018,12,AP poll 2018 wk12,401012794,False,1,1
+AP poll,2018,12,AP poll 2018 wk12,401013176,False,1,1
+AP poll,2018,12,AP poll 2018 wk12,401013055,False,1,1
+AP poll,2018,12,AP poll 2018 wk12,401012343,False,1,1
+AP poll,2018,12,AP poll 2018 wk12,401019531,True,1,1
+AP poll,2018,12,AP poll 2018 wk12,401013046,True,1,0
+AP poll,2018,12,AP poll 2018 wk12,401012795,False,1,1
+AP poll,2018,13,AP poll 2018 wk13,401012349,False,1,1
+AP poll,2018,13,AP poll 2018 wk13,401013056,False,1,1
+AP poll,2018,13,AP poll 2018 wk13,401019535,False,1,1
+AP poll,2018,13,AP poll 2018 wk13,401013071,True,1,1
+AP poll,2018,13,AP poll 2018 wk13,401012798,True,0,0
+AP poll,2018,13,AP poll 2018 wk13,401012895,True,0,0
+AP poll,2018,13,AP poll 2018 wk13,401013184,False,1,0
+AP poll,2018,13,AP poll 2018 wk13,401012351,False,1,1
+AP poll,2018,13,AP poll 2018 wk13,401012352,False,1,1
+AP poll,2018,13,AP poll 2018 wk13,401012815,False,1,1
+AP poll,2018,13,AP poll 2018 wk13,401013186,False,0,1
+AP poll,2018,13,AP poll 2018 wk13,401012879,False,1,1
+AP poll,2018,13,AP poll 2018 wk13,401012350,False,1,1
+AP poll,2018,13,AP poll 2018 wk13,401013047,False,1,1
+AP poll,2018,13,AP poll 2018 wk13,401012353,False,1,1
+AP poll,2018,13,AP poll 2018 wk13,401012355,False,1,1
+AP poll,2018,13,AP poll 2018 wk13,401012356,False,0,0
+AP poll,2018,13,AP poll 2018 wk13,401012800,False,1,1
+AP poll,2018,13,AP poll 2018 wk13,401012802,False,1,1
+AP poll,2018,13,AP poll 2018 wk13,401022566,True,0,1
+AP poll,2018,14,AP poll 2018 wk14,401056704,True,1,1
+AP poll,2018,14,AP poll 2018 wk14,401056698,True,1,1
+AP poll,2018,14,AP poll 2018 wk14,401056699,False,1,1
+AP poll,2018,14,AP poll 2018 wk14,401056705,True,1,1
+AP poll,2018,14,AP poll 2018 wk14,401056700,True,0,0
+AP poll,2018,14,AP poll 2018 wk14,401056697,False,1,1
+AP poll,2018,14,AP poll 2018 wk14,401056702,True,1,1
+AP poll,2018,15,AP poll 2018 wk15,401013376,False,1,1
+AP poll,2019,1,AP poll 2019 wk1,401110723,False,1,1
+AP poll,2019,1,AP poll 2019 wk1,401111653,False,1,1
+AP poll,2019,1,AP poll 2019 wk1,401110731,False,1,1
+AP poll,2019,1,AP poll 2019 wk1,401114223,False,1,1
+AP poll,2019,1,AP poll 2019 wk1,401112212,False,1,1
+AP poll,2019,1,AP poll 2019 wk1,401117856,False,1,1
+AP poll,2019,1,AP poll 2019 wk1,401112238,False,1,1
+AP poll,2019,1,AP poll 2019 wk1,401110720,False,1,1
+AP poll,2019,1,AP poll 2019 wk1,401112245,False,1,1
+AP poll,2019,1,AP poll 2019 wk1,401112434,False,1,1
+AP poll,2019,1,AP poll 2019 wk1,401110732,False,1,1
+AP poll,2019,1,AP poll 2019 wk1,401112191,False,1,1
+AP poll,2019,1,AP poll 2019 wk1,401110725,False,1,1
+AP poll,2019,1,AP poll 2019 wk1,401110722,True,0,1
+AP poll,2019,1,AP poll 2019 wk1,401112222,False,1,1
+AP poll,2019,1,AP poll 2019 wk1,401112135,False,1,1
+AP poll,2019,1,AP poll 2019 wk1,401114228,False,1,1
+AP poll,2019,1,AP poll 2019 wk1,401112114,False,1,1
+AP poll,2019,1,AP poll 2019 wk1,401112436,False,1,1
+AP poll,2019,2,AP poll 2019 wk2,401114251,False,1,1
+AP poll,2019,2,AP poll 2019 wk2,401112192,False,1,1
+AP poll,2019,2,AP poll 2019 wk2,401112223,False,1,1
+AP poll,2019,2,AP poll 2019 wk2,401112202,False,0,0
+AP poll,2019,2,AP poll 2019 wk2,401112252,False,1,1
+AP poll,2019,2,AP poll 2019 wk2,401114224,False,1,1
+AP poll,2019,2,AP poll 2019 wk2,401112268,False,1,1
+AP poll,2019,2,AP poll 2019 wk2,401112239,False,0,0
+AP poll,2019,2,AP poll 2019 wk2,401110784,True,1,1
+AP poll,2019,2,AP poll 2019 wk2,401110773,False,1,1
+AP poll,2019,2,AP poll 2019 wk2,401114249,False,1,1
+AP poll,2019,2,AP poll 2019 wk2,401110778,True,1,1
+AP poll,2019,2,AP poll 2019 wk2,401112213,False,1,1
+AP poll,2019,2,AP poll 2019 wk2,401114193,False,1,1
+AP poll,2019,2,AP poll 2019 wk2,401110774,False,1,1
+AP poll,2019,2,AP poll 2019 wk2,401112258,False,1,1
+AP poll,2019,2,AP poll 2019 wk2,401114175,False,0,0
+AP poll,2019,2,AP poll 2019 wk2,401114207,False,0,0
+AP poll,2019,3,AP poll 2019 wk3,401114230,False,1,1
+AP poll,2019,3,AP poll 2019 wk3,401110788,False,1,1
+AP poll,2019,3,AP poll 2019 wk3,401112259,False,1,1
+AP poll,2019,3,AP poll 2019 wk3,401112203,False,0,1
+AP poll,2019,3,AP poll 2019 wk3,401112159,False,1,1
+AP poll,2019,3,AP poll 2019 wk3,401114336,False,1,1
+AP poll,2019,3,AP poll 2019 wk3,401114208,False,1,1
+AP poll,2019,3,AP poll 2019 wk3,401110794,False,1,1
+AP poll,2019,3,AP poll 2019 wk3,401114219,False,0,0
+AP poll,2019,3,AP poll 2019 wk3,401112214,False,0,0
+AP poll,2019,3,AP poll 2019 wk3,401112086,False,1,1
+AP poll,2019,3,AP poll 2019 wk3,401110787,False,1,1
+AP poll,2019,3,AP poll 2019 wk3,401110789,False,1,1
+AP poll,2019,3,AP poll 2019 wk3,401114234,False,1,1
+AP poll,2019,3,AP poll 2019 wk3,401112451,False,1,1
+AP poll,2019,3,AP poll 2019 wk3,401112449,False,1,1
+AP poll,2019,3,AP poll 2019 wk3,401112116,False,1,1
+AP poll,2019,3,AP poll 2019 wk3,401112136,False,1,1
+AP poll,2019,4,AP poll 2019 wk4,401114220,False,0,0
+AP poll,2019,4,AP poll 2019 wk4,401117506,False,1,1
+AP poll,2019,4,AP poll 2019 wk4,401110801,False,1,1
+AP poll,2019,4,AP poll 2019 wk4,401110797,False,1,1
+AP poll,2019,4,AP poll 2019 wk4,401112224,True,0,0
+AP poll,2019,4,AP poll 2019 wk4,401110805,False,1,1
+AP poll,2019,4,AP poll 2019 wk4,401110799,False,1,1
+AP poll,2019,4,AP poll 2019 wk4,401112131,False,0,0
+AP poll,2019,4,AP poll 2019 wk4,401110804,True,1,1
+AP poll,2019,4,AP poll 2019 wk4,401112461,False,0,0
+AP poll,2019,4,AP poll 2019 wk4,401112253,False,1,1
+AP poll,2019,4,AP poll 2019 wk4,401114235,False,1,1
+AP poll,2019,4,AP poll 2019 wk4,401112463,False,1,1
+AP poll,2019,4,AP poll 2019 wk4,401114195,False,1,0
+AP poll,2019,4,AP poll 2019 wk4,401112456,False,1,1
+AP poll,2019,4,AP poll 2019 wk4,401112125,False,1,1
+AP poll,2019,4,AP poll 2019 wk4,401110800,True,1,1
+AP poll,2019,4,AP poll 2019 wk4,401114155,False,0,0
+AP poll,2019,4,AP poll 2019 wk4,401114215,False,0,0
+AP poll,2019,5,AP poll 2019 wk5,401112204,False,1,1
+AP poll,2019,5,AP poll 2019 wk5,401114156,False,0,1
+AP poll,2019,5,AP poll 2019 wk5,401112117,False,1,1
+AP poll,2019,5,AP poll 2019 wk5,401112193,False,1,1
+AP poll,2019,5,AP poll 2019 wk5,401112247,False,1,1
+AP poll,2019,5,AP poll 2019 wk5,401112225,False,1,1
+AP poll,2019,5,AP poll 2019 wk5,401110807,False,1,1
+AP poll,2019,5,AP poll 2019 wk5,401112467,False,1,1
+AP poll,2019,5,AP poll 2019 wk5,401112472,True,1,1
+AP poll,2019,5,AP poll 2019 wk5,401112161,False,1,1
+AP poll,2019,5,AP poll 2019 wk5,401114221,True,1,1
+AP poll,2019,5,AP poll 2019 wk5,401110806,False,1,1
+AP poll,2019,5,AP poll 2019 wk5,401110808,False,1,1
+AP poll,2019,5,AP poll 2019 wk5,401112108,False,0,1
+AP poll,2019,5,AP poll 2019 wk5,401117872,False,1,1
+AP poll,2019,5,AP poll 2019 wk5,401112241,False,1,1
+AP poll,2019,5,AP poll 2019 wk5,401114226,False,1,0
+AP poll,2019,6,AP poll 2019 wk6,401117875,False,0,0
+AP poll,2019,6,AP poll 2019 wk6,401112194,True,0,1
+AP poll,2019,6,AP poll 2019 wk6,401112269,False,1,1
+AP poll,2019,6,AP poll 2019 wk6,401110813,False,1,1
+AP poll,2019,6,AP poll 2019 wk6,401112101,False,1,1
+AP poll,2019,6,AP poll 2019 wk6,401112260,False,1,1
+AP poll,2019,6,AP poll 2019 wk6,401112126,False,0,0
+AP poll,2019,6,AP poll 2019 wk6,401114337,False,1,1
+AP poll,2019,6,AP poll 2019 wk6,401110812,True,0,0
+AP poll,2019,6,AP poll 2019 wk6,401112137,False,1,1
+AP poll,2019,6,AP poll 2019 wk6,401110816,False,1,1
+AP poll,2019,6,AP poll 2019 wk6,401117878,False,1,1
+AP poll,2019,6,AP poll 2019 wk6,401112216,True,1,1
+AP poll,2019,6,AP poll 2019 wk6,401114177,False,1,1
+AP poll,2019,6,AP poll 2019 wk6,401114209,False,0,0
+AP poll,2019,6,AP poll 2019 wk6,401117517,False,1,1
+AP poll,2019,7,AP poll 2019 wk7,401112478,False,0,0
+AP poll,2019,7,AP poll 2019 wk7,401114186,False,1,1
+AP poll,2019,7,AP poll 2019 wk7,401112118,True,1,1
+AP poll,2019,7,AP poll 2019 wk7,401117881,False,0,0
+AP poll,2019,7,AP poll 2019 wk7,401110817,False,0,0
+AP poll,2019,7,AP poll 2019 wk7,401112150,False,1,1
+AP poll,2019,7,AP poll 2019 wk7,401112217,False,1,1
+AP poll,2019,7,AP poll 2019 wk7,401114157,False,1,0
+AP poll,2019,7,AP poll 2019 wk7,401110822,True,1,1
+AP poll,2019,7,AP poll 2019 wk7,401112479,False,1,1
+AP poll,2019,7,AP poll 2019 wk7,401117879,False,1,1
+AP poll,2019,7,AP poll 2019 wk7,401112078,False,1,1
+AP poll,2019,7,AP poll 2019 wk7,401114222,False,1,1
+AP poll,2019,7,AP poll 2019 wk7,401112195,True,1,1
+AP poll,2019,7,AP poll 2019 wk7,401112481,False,0,0
+AP poll,2019,7,AP poll 2019 wk7,401110819,True,1,1
+AP poll,2019,7,AP poll 2019 wk7,401114204,False,1,1
+AP poll,2019,7,AP poll 2019 wk7,401117521,False,1,1
+AP poll,2019,8,AP poll 2019 wk8,401112248,False,1,1
+AP poll,2019,8,AP poll 2019 wk8,401112485,False,1,1
+AP poll,2019,8,AP poll 2019 wk8,401110825,False,1,1
+AP poll,2019,8,AP poll 2019 wk8,401112151,False,0,0
+AP poll,2019,8,AP poll 2019 wk8,401110829,False,1,1
+AP poll,2019,8,AP poll 2019 wk8,401112196,False,1,1
+AP poll,2019,8,AP poll 2019 wk8,401112119,False,1,1
+AP poll,2019,8,AP poll 2019 wk8,401121955,False,1,1
+AP poll,2019,8,AP poll 2019 wk8,401110828,False,1,1
+AP poll,2019,8,AP poll 2019 wk8,401117887,False,1,0
+AP poll,2019,8,AP poll 2019 wk8,401117885,False,1,1
+AP poll,2019,8,AP poll 2019 wk8,401112234,False,1,1
+AP poll,2019,8,AP poll 2019 wk8,401114196,True,1,0
+AP poll,2019,8,AP poll 2019 wk8,401110830,False,0,0
+AP poll,2019,8,AP poll 2019 wk8,401112079,False,1,0
+AP poll,2019,8,AP poll 2019 wk8,401110826,False,1,1
+AP poll,2019,8,AP poll 2019 wk8,401114158,True,1,1
+AP poll,2019,8,AP poll 2019 wk8,401112102,False,1,1
+AP poll,2019,8,AP poll 2019 wk8,401112226,True,1,1
+AP poll,2019,8,AP poll 2019 wk8,401110824,False,1,1
+AP poll,2019,8,AP poll 2019 wk8,401117215,False,0,0
+AP poll,2019,9,AP poll 2019 wk9,401117889,False,1,1
+AP poll,2019,9,AP poll 2019 wk9,401112110,False,0,0
+AP poll,2019,9,AP poll 2019 wk9,401112254,True,1,1
+AP poll,2019,9,AP poll 2019 wk9,401112197,False,1,1
+AP poll,2019,9,AP poll 2019 wk9,401121957,False,1,1
+AP poll,2019,9,AP poll 2019 wk9,401112132,False,0,0
+AP poll,2019,9,AP poll 2019 wk9,401110833,True,1,1
+AP poll,2019,9,AP poll 2019 wk9,401112207,False,1,1
+AP poll,2019,9,AP poll 2019 wk9,401112091,False,0,0
+AP poll,2019,9,AP poll 2019 wk9,401112218,False,1,1
+AP poll,2019,9,AP poll 2019 wk9,401110831,False,1,1
+AP poll,2019,9,AP poll 2019 wk9,401114159,False,0,0
+AP poll,2019,9,AP poll 2019 wk9,401112490,False,1,1
+AP poll,2019,9,AP poll 2019 wk9,401112227,True,0,0
+AP poll,2019,9,AP poll 2019 wk9,401114179,False,1,1
+AP poll,2019,9,AP poll 2019 wk9,401114197,False,1,1
+AP poll,2019,10,AP poll 2019 wk10,401112080,False,1,1
+AP poll,2019,10,AP poll 2019 wk10,401121960,False,0,0
+AP poll,2019,10,AP poll 2019 wk10,401112500,False,1,1
+AP poll,2019,10,AP poll 2019 wk10,401112208,False,1,1
+AP poll,2019,10,AP poll 2019 wk10,401112501,False,1,1
+AP poll,2019,10,AP poll 2019 wk10,401110838,True,0,1
+AP poll,2019,10,AP poll 2019 wk10,401112104,False,1,1
+AP poll,2019,10,AP poll 2019 wk10,401114227,False,1,1
+AP poll,2019,10,AP poll 2019 wk10,401110837,False,1,1
+AP poll,2019,10,AP poll 2019 wk10,401117896,False,1,1
+AP poll,2019,10,AP poll 2019 wk10,401117897,True,0,0
+AP poll,2019,10,AP poll 2019 wk10,401114198,False,1,1
+AP poll,2019,10,AP poll 2019 wk10,401117535,False,1,1
+AP poll,2019,11,AP poll 2019 wk11,401110844,False,1,1
+AP poll,2019,11,AP poll 2019 wk11,401112209,False,1,1
+AP poll,2019,11,AP poll 2019 wk11,401112081,False,1,1
+AP poll,2019,11,AP poll 2019 wk11,401117902,False,1,1
+AP poll,2019,11,AP poll 2019 wk11,401112235,True,0,0
+AP poll,2019,11,AP poll 2019 wk11,401112111,False,0,1
+AP poll,2019,11,AP poll 2019 wk11,401117901,False,1,1
+AP poll,2019,11,AP poll 2019 wk11,401112506,False,0,0
+AP poll,2019,11,AP poll 2019 wk11,401110842,True,1,0
+AP poll,2019,11,AP poll 2019 wk11,401112198,True,1,1
+AP poll,2019,11,AP poll 2019 wk11,401110845,False,1,1
+AP poll,2019,11,AP poll 2019 wk11,401111654,False,1,1
+AP poll,2019,11,AP poll 2019 wk11,401112503,False,1,1
+AP poll,2019,11,AP poll 2019 wk11,401112092,False,1,1
+AP poll,2019,11,AP poll 2019 wk11,401117541,False,1,1
+AP poll,2019,11,AP poll 2019 wk11,401117542,False,0,0
+AP poll,2019,12,AP poll 2019 wk12,401110852,False,1,1
+AP poll,2019,12,AP poll 2019 wk12,401112244,False,1,1
+AP poll,2019,12,AP poll 2019 wk12,401112105,False,1,1
+AP poll,2019,12,AP poll 2019 wk12,401112166,True,1,1
+AP poll,2019,12,AP poll 2019 wk12,401112219,False,1,1
+AP poll,2019,12,AP poll 2019 wk12,401110851,False,1,1
+AP poll,2019,12,AP poll 2019 wk12,401114338,True,1,1
+AP poll,2019,12,AP poll 2019 wk12,401117904,False,1,1
+AP poll,2019,12,AP poll 2019 wk12,401110849,True,1,1
+AP poll,2019,12,AP poll 2019 wk12,401112093,False,0,0
+AP poll,2019,12,AP poll 2019 wk12,401112255,False,1,1
+AP poll,2019,12,AP poll 2019 wk12,401112508,False,1,1
+AP poll,2019,12,AP poll 2019 wk12,401112199,True,0,0
+AP poll,2019,12,AP poll 2019 wk12,401117903,False,1,1
+AP poll,2019,12,AP poll 2019 wk12,401110850,False,1,1
+AP poll,2019,12,AP poll 2019 wk12,401112082,True,1,1
+AP poll,2019,12,AP poll 2019 wk12,401114216,False,1,1
+AP poll,2019,12,AP poll 2019 wk12,401117545,False,1,1
+AP poll,2019,12,AP poll 2019 wk12,401114172,False,1,1
+AP poll,2019,13,AP poll 2019 wk13,401112128,False,1,1
+AP poll,2019,13,AP poll 2019 wk13,401112236,False,1,1
+AP poll,2019,13,AP poll 2019 wk13,401112155,False,1,1
+AP poll,2019,13,AP poll 2019 wk13,401112256,True,1,1
+AP poll,2019,13,AP poll 2019 wk13,401112514,False,1,1
+AP poll,2019,13,AP poll 2019 wk13,401121973,False,1,1
+AP poll,2019,13,AP poll 2019 wk13,401112083,False,1,1
+AP poll,2019,13,AP poll 2019 wk13,401112167,False,1,1
+AP poll,2019,13,AP poll 2019 wk13,401110857,True,1,1
+AP poll,2019,13,AP poll 2019 wk13,401112519,False,1,0
+AP poll,2019,13,AP poll 2019 wk13,401117911,False,0,0
+AP poll,2019,13,AP poll 2019 wk13,401112263,False,1,1
+AP poll,2019,13,AP poll 2019 wk13,401117909,False,1,1
+AP poll,2019,13,AP poll 2019 wk13,401117907,False,1,1
+AP poll,2019,13,AP poll 2019 wk13,401110859,False,1,1
+AP poll,2019,13,AP poll 2019 wk13,401114162,False,0,0
+AP poll,2019,13,AP poll 2019 wk13,401112120,False,1,1
+AP poll,2019,13,AP poll 2019 wk13,401114173,False,1,1
+AP poll,2019,13,AP poll 2019 wk13,401117549,False,1,1
+AP poll,2019,14,AP poll 2019 wk14,401112521,False,0,0
+AP poll,2019,14,AP poll 2019 wk14,401112200,False,1,1
+AP poll,2019,14,AP poll 2019 wk14,401117554,False,1,1
+AP poll,2019,14,AP poll 2019 wk14,401117913,True,1,1
+AP poll,2019,14,AP poll 2019 wk14,401121978,False,1,1
+AP poll,2019,14,AP poll 2019 wk14,401110870,False,1,1
+AP poll,2019,14,AP poll 2019 wk14,401112228,True,1,1
+AP poll,2019,14,AP poll 2019 wk14,401110867,False,1,1
+AP poll,2019,14,AP poll 2019 wk14,401112237,True,0,1
+AP poll,2019,14,AP poll 2019 wk14,401110865,True,0,0
+AP poll,2019,14,AP poll 2019 wk14,401112261,False,1,1
+AP poll,2019,14,AP poll 2019 wk14,401112084,False,1,1
+AP poll,2019,14,AP poll 2019 wk14,401114212,False,1,1
+AP poll,2019,14,AP poll 2019 wk14,401114199,False,1,1
+AP poll,2019,14,AP poll 2019 wk14,401110869,False,1,1
+AP poll,2019,14,AP poll 2019 wk14,401117916,False,1,1
+AP poll,2019,14,AP poll 2019 wk14,401114192,False,1,1
+AP poll,2019,14,AP poll 2019 wk14,401110866,False,1,1
+AP poll,2019,14,AP poll 2019 wk14,401112121,True,1,1
+AP poll,2019,15,AP poll 2019 wk15,401132973,True,0,0
+AP poll,2019,15,AP poll 2019 wk15,401132984,False,1,1
+AP poll,2019,15,AP poll 2019 wk15,401132974,True,1,1
+AP poll,2019,15,AP poll 2019 wk15,401132976,True,1,1
+AP poll,2019,15,AP poll 2019 wk15,401132979,False,1,1
+AP poll,2019,15,AP poll 2019 wk15,401132981,True,1,1
+AP poll,2019,15,AP poll 2019 wk15,401132975,True,1,1
+AP poll,2019,15,AP poll 2019 wk15,401132983,True,1,1
+AP poll,2019,15,AP poll 2019 wk15,401114335,False,1,1
+AP poll,2021,1,AP poll 2021 wk1,401282789,False,1,1
+AP poll,2021,1,AP poll 2021 wk1,401309937,False,0,1
+AP poll,2021,1,AP poll 2021 wk1,401287894,False,1,1
+AP poll,2021,1,AP poll 2021 wk1,401282815,True,0,0
+AP poll,2021,1,AP poll 2021 wk1,401309838,False,1,1
+AP poll,2021,1,AP poll 2021 wk1,401300996,False,1,1
+AP poll,2021,1,AP poll 2021 wk1,401282723,True,0,1
+AP poll,2021,1,AP poll 2021 wk1,401281942,True,1,1
+AP poll,2021,1,AP poll 2021 wk1,401287892,True,1,1
+AP poll,2021,1,AP poll 2021 wk1,401309842,False,1,1
+AP poll,2021,1,AP poll 2021 wk1,401281945,False,1,1
+AP poll,2021,1,AP poll 2021 wk1,401281946,True,0,0
+AP poll,2021,1,AP poll 2021 wk1,401282053,False,1,1
+AP poll,2021,1,AP poll 2021 wk1,401281948,False,0,0
+AP poll,2021,1,AP poll 2021 wk1,401282614,False,1,1
+AP poll,2021,2,AP poll 2021 wk2,401287896,False,1,1
+AP poll,2021,2,AP poll 2021 wk2,401282809,True,0,0
+AP poll,2021,2,AP poll 2021 wk2,401282059,False,1,1
+AP poll,2021,2,AP poll 2021 wk2,401282186,False,1,1
+AP poll,2021,2,AP poll 2021 wk2,401282705,False,1,1
+AP poll,2021,2,AP poll 2021 wk2,401282060,False,1,1
+AP poll,2021,2,AP poll 2021 wk2,401282067,False,1,1
+AP poll,2021,2,AP poll 2021 wk2,401282816,False,1,1
+AP poll,2021,2,AP poll 2021 wk2,401282754,True,0,1
+AP poll,2021,2,AP poll 2021 wk2,401282057,False,0,0
+AP poll,2021,2,AP poll 2021 wk2,401282620,False,1,0
+AP poll,2021,2,AP poll 2021 wk2,401282825,False,1,1
+AP poll,2021,2,AP poll 2021 wk2,401282621,False,1,1
+AP poll,2021,2,AP poll 2021 wk2,401309848,False,0,0
+AP poll,2021,2,AP poll 2021 wk2,401309847,False,1,1
+AP poll,2021,2,AP poll 2021 wk2,401309843,False,0,0
+AP poll,2021,3,AP poll 2021 wk3,401282629,False,0,1
+AP poll,2021,3,AP poll 2021 wk3,401282798,False,1,1
+AP poll,2021,3,AP poll 2021 wk3,401282725,False,1,1
+AP poll,2021,3,AP poll 2021 wk3,401282774,False,1,1
+AP poll,2021,3,AP poll 2021 wk3,401282079,False,1,1
+AP poll,2021,3,AP poll 2021 wk3,401282636,False,0,0
+AP poll,2021,3,AP poll 2021 wk3,401309552,False,1,0
+AP poll,2021,3,AP poll 2021 wk3,401282706,False,1,1
+AP poll,2021,3,AP poll 2021 wk3,401282627,False,1,1
+AP poll,2021,3,AP poll 2021 wk3,401282810,False,1,1
+AP poll,2021,3,AP poll 2021 wk3,401282755,False,1,1
+AP poll,2021,3,AP poll 2021 wk3,401282071,True,1,1
+AP poll,2021,3,AP poll 2021 wk3,401282069,False,1,0
+AP poll,2021,3,AP poll 2021 wk3,401282072,False,1,1
+AP poll,2021,3,AP poll 2021 wk3,401282631,False,1,0
+AP poll,2021,3,AP poll 2021 wk3,401282070,True,1,0
+AP poll,2021,3,AP poll 2021 wk3,401282075,False,1,1
+AP poll,2021,3,AP poll 2021 wk3,401309854,True,0,0
+AP poll,2021,3,AP poll 2021 wk3,401287906,False,1,1
+AP poll,2021,3,AP poll 2021 wk3,401309855,False,0,0
+AP poll,2021,4,AP poll 2021 wk4,401310707,False,1,1
+AP poll,2021,4,AP poll 2021 wk4,401282088,False,1,1
+AP poll,2021,4,AP poll 2021 wk4,401282707,True,1,1
+AP poll,2021,4,AP poll 2021 wk4,401286301,False,1,1
+AP poll,2021,4,AP poll 2021 wk4,401282082,True,0,0
+AP poll,2021,4,AP poll 2021 wk4,401282643,False,0,0
+AP poll,2021,4,AP poll 2021 wk4,401287907,False,0,1
+AP poll,2021,4,AP poll 2021 wk4,401282756,False,1,1
+AP poll,2021,4,AP poll 2021 wk4,401282775,False,1,1
+AP poll,2021,4,AP poll 2021 wk4,401282083,False,1,1
+AP poll,2021,4,AP poll 2021 wk4,401309858,False,1,0
+AP poll,2021,4,AP poll 2021 wk4,401282084,False,1,1
+AP poll,2021,4,AP poll 2021 wk4,401282784,False,1,1
+AP poll,2021,4,AP poll 2021 wk4,401287909,False,0,0
+AP poll,2021,4,AP poll 2021 wk4,401282811,False,1,1
+AP poll,2021,4,AP poll 2021 wk4,401282081,False,1,1
+AP poll,2021,4,AP poll 2021 wk4,401282641,False,0,0
+AP poll,2021,4,AP poll 2021 wk4,401287908,False,1,1
+AP poll,2021,4,AP poll 2021 wk4,401301009,False,1,1
+AP poll,2021,4,AP poll 2021 wk4,401309859,False,1,1
+AP poll,2021,5,AP poll 2021 wk5,401282759,False,1,1
+AP poll,2021,5,AP poll 2021 wk5,401309912,False,1,1
+AP poll,2021,5,AP poll 2021 wk5,401282090,True,1,1
+AP poll,2021,5,AP poll 2021 wk5,401282776,False,1,1
+AP poll,2021,5,AP poll 2021 wk5,401282651,False,1,1
+AP poll,2021,5,AP poll 2021 wk5,401309614,False,1,1
+AP poll,2021,5,AP poll 2021 wk5,401282708,True,1,0
+AP poll,2021,5,AP poll 2021 wk5,401309864,False,0,0
+AP poll,2021,5,AP poll 2021 wk5,401282089,True,1,1
+AP poll,2021,5,AP poll 2021 wk5,401287913,False,1,1
+AP poll,2021,5,AP poll 2021 wk5,401282813,False,1,1
+AP poll,2021,5,AP poll 2021 wk5,401282220,False,1,1
+AP poll,2021,5,AP poll 2021 wk5,401282091,False,0,0
+AP poll,2021,5,AP poll 2021 wk5,401287914,True,1,0
+AP poll,2021,5,AP poll 2021 wk5,401282095,False,0,0
+AP poll,2021,5,AP poll 2021 wk5,401282223,False,1,1
+AP poll,2021,5,AP poll 2021 wk5,401282647,False,1,1
+AP poll,2021,5,AP poll 2021 wk5,401282729,False,1,1
+AP poll,2021,5,AP poll 2021 wk5,401282092,False,1,0
+AP poll,2021,5,AP poll 2021 wk5,401309866,False,0,1
+AP poll,2021,5,AP poll 2021 wk5,401310712,False,0,0
+AP poll,2021,6,AP poll 2021 wk6,401309616,False,1,1
+AP poll,2021,6,AP poll 2021 wk6,401301018,False,1,1
+AP poll,2021,6,AP poll 2021 wk6,401309868,False,1,1
+AP poll,2021,6,AP poll 2021 wk6,401282769,False,1,1
+AP poll,2021,6,AP poll 2021 wk6,401282100,True,0,1
+AP poll,2021,6,AP poll 2021 wk6,401282098,False,1,1
+AP poll,2021,6,AP poll 2021 wk6,401287918,True,1,1
+AP poll,2021,6,AP poll 2021 wk6,401282788,False,1,1
+AP poll,2021,6,AP poll 2021 wk6,401282655,False,1,1
+AP poll,2021,6,AP poll 2021 wk6,401282097,True,1,1
+AP poll,2021,6,AP poll 2021 wk6,401301021,False,1,1
+AP poll,2021,6,AP poll 2021 wk6,401309913,False,0,0
+AP poll,2021,6,AP poll 2021 wk6,401282758,True,1,0
+AP poll,2021,6,AP poll 2021 wk6,401282778,False,1,1
+AP poll,2021,6,AP poll 2021 wk6,401282099,False,1,0
+AP poll,2021,6,AP poll 2021 wk6,401282656,False,1,1
+AP poll,2021,6,AP poll 2021 wk6,401282103,False,0,0
+AP poll,2021,6,AP poll 2021 wk6,401310716,False,1,1
+AP poll,2021,7,AP poll 2021 wk7,401310723,False,1,1
+AP poll,2021,7,AP poll 2021 wk7,401309872,False,1,1
+AP poll,2021,7,AP poll 2021 wk7,401282104,False,0,1
+AP poll,2021,7,AP poll 2021 wk7,401282731,False,1,1
+AP poll,2021,7,AP poll 2021 wk7,401301023,False,1,1
+AP poll,2021,7,AP poll 2021 wk7,401287924,True,1,1
+AP poll,2021,7,AP poll 2021 wk7,401282106,False,0,1
+AP poll,2021,7,AP poll 2021 wk7,401282108,False,1,1
+AP poll,2021,7,AP poll 2021 wk7,401287920,False,0,1
+AP poll,2021,7,AP poll 2021 wk7,401282105,True,1,1
+AP poll,2021,7,AP poll 2021 wk7,401282760,False,0,0
+AP poll,2021,7,AP poll 2021 wk7,401282107,False,1,1
+AP poll,2021,7,AP poll 2021 wk7,401282110,False,1,0
+AP poll,2021,7,AP poll 2021 wk7,401282658,False,1,0
+AP poll,2021,7,AP poll 2021 wk7,401287923,False,1,1
+AP poll,2021,7,AP poll 2021 wk7,401309876,False,0,1
+AP poll,2021,8,AP poll 2021 wk8,401309623,False,0,1
+AP poll,2021,8,AP poll 2021 wk8,401301025,False,1,1
+AP poll,2021,8,AP poll 2021 wk8,401301027,False,1,1
+AP poll,2021,8,AP poll 2021 wk8,401282779,False,1,1
+AP poll,2021,8,AP poll 2021 wk8,401282717,False,0,0
+AP poll,2021,8,AP poll 2021 wk8,401287926,False,1,1
+AP poll,2021,8,AP poll 2021 wk8,401282662,False,1,1
+AP poll,2021,8,AP poll 2021 wk8,401282821,False,0,1
+AP poll,2021,8,AP poll 2021 wk8,401282666,False,1,0
+AP poll,2021,8,AP poll 2021 wk8,401309879,False,1,1
+AP poll,2021,8,AP poll 2021 wk8,401282113,False,1,0
+AP poll,2021,8,AP poll 2021 wk8,401287925,False,0,0
+AP poll,2021,8,AP poll 2021 wk8,401310724,False,1,0
+AP poll,2021,8,AP poll 2021 wk8,401282111,False,1,1
+AP poll,2021,8,AP poll 2021 wk8,401282237,False,1,1
+AP poll,2021,8,AP poll 2021 wk8,401282709,False,1,1
+AP poll,2021,8,AP poll 2021 wk8,401282114,False,1,1
+AP poll,2021,8,AP poll 2021 wk8,401282730,False,1,1
+AP poll,2021,8,AP poll 2021 wk8,401282665,False,0,0
+AP poll,2021,9,AP poll 2021 wk9,401309627,False,1,1
+AP poll,2021,9,AP poll 2021 wk9,401282777,True,0,0
+AP poll,2021,9,AP poll 2021 wk9,401287929,False,1,1
+AP poll,2021,9,AP poll 2021 wk9,401282763,False,0,1
+AP poll,2021,9,AP poll 2021 wk9,401282674,False,0,0
+AP poll,2021,9,AP poll 2021 wk9,401301032,False,1,1
+AP poll,2021,9,AP poll 2021 wk9,401287933,False,0,0
+AP poll,2021,9,AP poll 2021 wk9,401309884,False,1,1
+AP poll,2021,9,AP poll 2021 wk9,401287931,False,1,1
+AP poll,2021,9,AP poll 2021 wk9,401282117,False,1,1
+AP poll,2021,9,AP poll 2021 wk9,401282676,False,1,1
+AP poll,2021,9,AP poll 2021 wk9,401301034,False,0,0
+AP poll,2021,9,AP poll 2021 wk9,401287932,False,1,1
+AP poll,2021,9,AP poll 2021 wk9,401282116,True,0,1
+AP poll,2021,9,AP poll 2021 wk9,401282118,False,0,0
+AP poll,2021,9,AP poll 2021 wk9,401282814,True,1,1
+AP poll,2021,9,AP poll 2021 wk9,401282673,False,1,1
+AP poll,2021,9,AP poll 2021 wk9,401282669,False,1,1
+AP poll,2021,9,AP poll 2021 wk9,401310733,False,0,0
+AP poll,2021,10,AP poll 2021 wk10,401309632,False,1,1
+AP poll,2021,10,AP poll 2021 wk10,401301039,False,0,0
+AP poll,2021,10,AP poll 2021 wk10,401282682,False,0,0
+AP poll,2021,10,AP poll 2021 wk10,401282122,False,1,1
+AP poll,2021,10,AP poll 2021 wk10,401282799,False,1,1
+AP poll,2021,10,AP poll 2021 wk10,401282124,False,1,1
+AP poll,2021,10,AP poll 2021 wk10,401282710,False,1,1
+AP poll,2021,10,AP poll 2021 wk10,401282787,False,0,0
+AP poll,2021,10,AP poll 2021 wk10,401287937,False,1,1
+AP poll,2021,10,AP poll 2021 wk10,401282768,False,1,1
+AP poll,2021,10,AP poll 2021 wk10,401282126,True,0,0
+AP poll,2021,10,AP poll 2021 wk10,401287936,False,0,0
+AP poll,2021,10,AP poll 2021 wk10,401301037,False,1,1
+AP poll,2021,10,AP poll 2021 wk10,401309634,False,1,1
+AP poll,2021,10,AP poll 2021 wk10,401282120,False,1,1
+AP poll,2021,10,AP poll 2021 wk10,401310735,False,0,1
+AP poll,2021,10,AP poll 2021 wk10,401282123,False,0,0
+AP poll,2021,10,AP poll 2021 wk10,401282757,False,1,1
+AP poll,2021,10,AP poll 2021 wk10,401282727,False,1,1
+AP poll,2021,10,AP poll 2021 wk10,401309890,False,1,1
+AP poll,2021,10,AP poll 2021 wk10,401301038,False,1,1
+AP poll,2021,10,AP poll 2021 wk10,401282253,False,1,1
+AP poll,2021,11,AP poll 2021 wk11,401282683,False,1,1
+AP poll,2021,11,AP poll 2021 wk11,401301040,False,1,1
+AP poll,2021,11,AP poll 2021 wk11,401282780,True,1,1
+AP poll,2021,11,AP poll 2021 wk11,401282127,False,1,1
+AP poll,2021,11,AP poll 2021 wk11,401287938,True,0,0
+AP poll,2021,11,AP poll 2021 wk11,401301043,False,1,1
+AP poll,2021,11,AP poll 2021 wk11,401282128,False,0,0
+AP poll,2021,11,AP poll 2021 wk11,401282806,False,1,1
+AP poll,2021,11,AP poll 2021 wk11,401309639,False,0,0
+AP poll,2021,11,AP poll 2021 wk11,401282762,False,1,1
+AP poll,2021,11,AP poll 2021 wk11,401282812,False,1,1
+AP poll,2021,11,AP poll 2021 wk11,401282260,False,1,1
+AP poll,2021,11,AP poll 2021 wk11,401309641,False,1,1
+AP poll,2021,11,AP poll 2021 wk11,401282133,False,1,1
+AP poll,2021,11,AP poll 2021 wk11,401282771,False,1,1
+AP poll,2021,11,AP poll 2021 wk11,401282131,True,0,0
+AP poll,2021,11,AP poll 2021 wk11,401282690,True,1,0
+AP poll,2021,11,AP poll 2021 wk11,401282688,False,1,1
+AP poll,2021,11,AP poll 2021 wk11,401287940,False,1,1
+AP poll,2021,11,AP poll 2021 wk11,401309895,False,1,1
+AP poll,2021,12,AP poll 2021 wk12,401301045,False,1,1
+AP poll,2021,12,AP poll 2021 wk12,401310751,False,1,1
+AP poll,2021,12,AP poll 2021 wk12,401287944,False,1,1
+AP poll,2021,12,AP poll 2021 wk12,401282786,True,1,1
+AP poll,2021,12,AP poll 2021 wk12,401282693,False,0,1
+AP poll,2021,12,AP poll 2021 wk12,401282721,False,1,1
+AP poll,2021,12,AP poll 2021 wk12,401282697,False,1,1
+AP poll,2021,12,AP poll 2021 wk12,401282770,False,1,1
+AP poll,2021,12,AP poll 2021 wk12,401282698,False,1,1
+AP poll,2021,12,AP poll 2021 wk12,401282267,False,1,0
+AP poll,2021,12,AP poll 2021 wk12,401301046,False,1,1
+AP poll,2021,12,AP poll 2021 wk12,401282135,True,1,1
+AP poll,2021,12,AP poll 2021 wk12,401282803,False,1,1
+AP poll,2021,12,AP poll 2021 wk12,401282695,False,1,1
+AP poll,2021,12,AP poll 2021 wk12,401309645,False,1,1
+AP poll,2021,12,AP poll 2021 wk12,401286298,False,1,1
+AP poll,2021,12,AP poll 2021 wk12,401287943,False,1,1
+AP poll,2021,12,AP poll 2021 wk12,401309901,True,0,0
+AP poll,2021,12,AP poll 2021 wk12,401282139,False,1,1
+AP poll,2021,12,AP poll 2021 wk12,401287946,False,1,1
+AP poll,2021,13,AP poll 2021 wk13,401282151,False,1,0
+AP poll,2021,13,AP poll 2021 wk13,401310753,False,1,0
+AP poll,2021,13,AP poll 2021 wk13,401282761,False,1,1
+AP poll,2021,13,AP poll 2021 wk13,401282145,False,1,0
+AP poll,2021,13,AP poll 2021 wk13,401301051,False,1,1
+AP poll,2021,13,AP poll 2021 wk13,401309906,False,1,1
+AP poll,2021,13,AP poll 2021 wk13,401282699,False,1,1
+AP poll,2021,13,AP poll 2021 wk13,401282781,True,0,0
+AP poll,2021,13,AP poll 2021 wk13,401282700,False,1,1
+AP poll,2021,13,AP poll 2021 wk13,401287948,False,1,1
+AP poll,2021,13,AP poll 2021 wk13,401282148,False,1,1
+AP poll,2021,13,AP poll 2021 wk13,401301052,False,1,1
+AP poll,2021,13,AP poll 2021 wk13,401282273,False,0,0
+AP poll,2021,13,AP poll 2021 wk13,401309908,False,1,1
+AP poll,2021,13,AP poll 2021 wk13,401282146,False,1,1
+AP poll,2021,13,AP poll 2021 wk13,401282785,False,1,0
+AP poll,2021,13,AP poll 2021 wk13,401309650,False,1,1
+AP poll,2021,13,AP poll 2021 wk13,401282794,False,0,0
+AP poll,2021,13,AP poll 2021 wk13,401282150,False,0,0
+AP poll,2021,13,AP poll 2021 wk13,401287951,True,1,0
+AP poll,2021,13,AP poll 2021 wk13,401282702,False,1,1
+AP poll,2021,13,AP poll 2021 wk13,401282711,False,1,1
+AP poll,2021,13,AP poll 2021 wk13,401309910,False,1,1
+AP poll,2021,14,AP poll 2021 wk14,401331159,True,0,1
+AP poll,2021,14,AP poll 2021 wk14,401287953,True,0,0
+AP poll,2021,14,AP poll 2021 wk14,401310676,False,0,0
+AP poll,2021,14,AP poll 2021 wk14,401331161,False,1,1
+AP poll,2021,14,AP poll 2021 wk14,401282154,True,0,0
+AP poll,2021,14,AP poll 2021 wk14,401331162,True,1,1
+AP poll,2021,14,AP poll 2021 wk14,401331447,True,1,1
+AP poll,2021,14,AP poll 2021 wk14,401331163,True,1,1
+AP poll,2022,1,AP poll 2022 wk1,401416569,False,1,1
+AP poll,2022,1,AP poll 2022 wk1,401411092,False,1,1
+AP poll,2022,1,AP poll 2022 wk1,401416591,False,1,1
+AP poll,2022,1,AP poll 2022 wk1,401411096,False,1,1
+AP poll,2022,1,AP poll 2022 wk1,401405067,False,1,1
+AP poll,2022,1,AP poll 2022 wk1,401426542,False,1,1
+AP poll,2022,1,AP poll 2022 wk1,401403855,True,1,0
+AP poll,2022,1,AP poll 2022 wk1,401426541,False,1,1
+AP poll,2022,1,AP poll 2022 wk1,401403858,True,1,1
+AP poll,2022,1,AP poll 2022 wk1,401415612,False,1,1
+AP poll,2022,1,AP poll 2022 wk1,401403860,False,1,1
+AP poll,2022,1,AP poll 2022 wk1,401426540,False,1,1
+AP poll,2022,1,AP poll 2022 wk1,401403859,False,1,1
+AP poll,2022,1,AP poll 2022 wk1,401403857,False,0,0
+AP poll,2022,1,AP poll 2022 wk1,401403854,False,1,1
+AP poll,2022,1,AP poll 2022 wk1,401404124,True,1,1
+AP poll,2022,1,AP poll 2022 wk1,401411101,False,1,1
+AP poll,2022,2,AP poll 2022 wk2,401403868,False,1,1
+AP poll,2022,2,AP poll 2022 wk2,401405079,False,1,1
+AP poll,2022,2,AP poll 2022 wk2,401403879,False,1,1
+AP poll,2022,2,AP poll 2022 wk2,401411105,False,1,1
+AP poll,2022,2,AP poll 2022 wk2,401403869,False,1,0
+AP poll,2022,2,AP poll 2022 wk2,401404125,False,0,0
+AP poll,2022,2,AP poll 2022 wk2,401403878,False,0,0
+AP poll,2022,2,AP poll 2022 wk2,401403984,False,0,0
+AP poll,2022,2,AP poll 2022 wk2,401403877,True,0,0
+AP poll,2022,2,AP poll 2022 wk2,401404063,False,0,0
+AP poll,2022,2,AP poll 2022 wk2,401405078,False,1,1
+AP poll,2022,2,AP poll 2022 wk2,401403871,True,0,1
+AP poll,2022,2,AP poll 2022 wk2,401404066,False,1,1
+AP poll,2022,2,AP poll 2022 wk2,401403980,False,1,1
+AP poll,2022,2,AP poll 2022 wk2,401403975,False,1,1
+AP poll,2022,2,AP poll 2022 wk2,401405077,False,1,1
+AP poll,2022,2,AP poll 2022 wk2,401404062,True,0,0
+AP poll,2022,3,AP poll 2022 wk3,401403888,False,1,1
+AP poll,2022,3,AP poll 2022 wk3,401404070,False,1,1
+AP poll,2022,3,AP poll 2022 wk3,401404071,False,1,1
+AP poll,2022,3,AP poll 2022 wk3,401404149,False,1,1
+AP poll,2022,3,AP poll 2022 wk3,401403882,False,1,1
+AP poll,2022,3,AP poll 2022 wk3,401403989,True,0,1
+AP poll,2022,3,AP poll 2022 wk3,401403886,False,1,1
+AP poll,2022,3,AP poll 2022 wk3,401403880,False,1,1
+AP poll,2022,3,AP poll 2022 wk3,401404159,False,1,1
+AP poll,2022,3,AP poll 2022 wk3,401404072,False,1,1
+AP poll,2022,3,AP poll 2022 wk3,401405088,False,1,1
+AP poll,2022,3,AP poll 2022 wk3,401403889,False,1,1
+AP poll,2022,3,AP poll 2022 wk3,401403883,False,1,1
+AP poll,2022,3,AP poll 2022 wk3,401403994,False,0,0
+AP poll,2022,3,AP poll 2022 wk3,401411115,False,1,1
+AP poll,2022,3,AP poll 2022 wk3,401426556,False,1,1
+AP poll,2022,3,AP poll 2022 wk3,401426562,False,1,1
+AP poll,2022,3,AP poll 2022 wk3,401403890,True,0,1
+AP poll,2022,3,AP poll 2022 wk3,401403993,False,1,1
+AP poll,2022,3,AP poll 2022 wk3,401403992,False,1,0
+AP poll,2022,4,AP poll 2022 wk4,401405097,False,1,1
+AP poll,2022,4,AP poll 2022 wk4,401405098,False,1,1
+AP poll,2022,4,AP poll 2022 wk4,401411123,True,1,1
+AP poll,2022,4,AP poll 2022 wk4,401404080,False,1,1
+AP poll,2022,4,AP poll 2022 wk4,401403895,False,1,1
+AP poll,2022,4,AP poll 2022 wk4,401404082,False,0,0
+AP poll,2022,4,AP poll 2022 wk4,401403901,True,1,1
+AP poll,2022,4,AP poll 2022 wk4,401426568,False,0,0
+AP poll,2022,4,AP poll 2022 wk4,401403999,False,1,1
+AP poll,2022,4,AP poll 2022 wk4,401403898,False,1,1
+AP poll,2022,4,AP poll 2022 wk4,401403893,True,0,1
+AP poll,2022,4,AP poll 2022 wk4,401403896,False,1,1
+AP poll,2022,4,AP poll 2022 wk4,401404150,False,1,1
+AP poll,2022,4,AP poll 2022 wk4,401403892,False,1,1
+AP poll,2022,4,AP poll 2022 wk4,401405095,False,1,1
+AP poll,2022,4,AP poll 2022 wk4,401404081,False,0,0
+AP poll,2022,4,AP poll 2022 wk4,401404000,False,1,0
+AP poll,2022,4,AP poll 2022 wk4,401415223,False,1,1
+AP poll,2022,4,AP poll 2022 wk4,401404001,False,1,1
+AP poll,2022,4,AP poll 2022 wk4,401403997,False,1,1
+AP poll,2022,5,AP poll 2022 wk5,401415226,False,1,1
+AP poll,2022,5,AP poll 2022 wk5,401404007,False,0,1
+AP poll,2022,5,AP poll 2022 wk5,401404085,False,1,1
+AP poll,2022,5,AP poll 2022 wk5,401405100,False,1,1
+AP poll,2022,5,AP poll 2022 wk5,401405101,False,0,0
+AP poll,2022,5,AP poll 2022 wk5,401403905,True,0,0
+AP poll,2022,5,AP poll 2022 wk5,401404086,False,0,0
+AP poll,2022,5,AP poll 2022 wk5,401404006,False,1,1
+AP poll,2022,5,AP poll 2022 wk5,401404083,True,1,1
+AP poll,2022,5,AP poll 2022 wk5,401405105,False,1,1
+AP poll,2022,5,AP poll 2022 wk5,401405104,False,1,1
+AP poll,2022,5,AP poll 2022 wk5,401411127,True,1,1
+AP poll,2022,5,AP poll 2022 wk5,401403902,True,1,1
+AP poll,2022,5,AP poll 2022 wk5,401403906,False,0,1
+AP poll,2022,5,AP poll 2022 wk5,401411125,True,1,1
+AP poll,2022,5,AP poll 2022 wk5,401403907,False,1,1
+AP poll,2022,5,AP poll 2022 wk5,401411129,False,0,0
+AP poll,2022,5,AP poll 2022 wk5,401404003,False,1,1
+AP poll,2022,5,AP poll 2022 wk5,401404005,False,1,1
+AP poll,2022,6,AP poll 2022 wk6,401404089,True,1,1
+AP poll,2022,6,AP poll 2022 wk6,401405108,False,1,1
+AP poll,2022,6,AP poll 2022 wk6,401403913,True,1,0
+AP poll,2022,6,AP poll 2022 wk6,401403914,False,1,1
+AP poll,2022,6,AP poll 2022 wk6,401415633,False,1,1
+AP poll,2022,6,AP poll 2022 wk6,401404011,True,0,0
+AP poll,2022,6,AP poll 2022 wk6,401403911,False,1,1
+AP poll,2022,6,AP poll 2022 wk6,401404091,False,1,1
+AP poll,2022,6,AP poll 2022 wk6,401403915,False,1,1
+AP poll,2022,6,AP poll 2022 wk6,401405110,False,1,1
+AP poll,2022,6,AP poll 2022 wk6,401404009,False,0,0
+AP poll,2022,6,AP poll 2022 wk6,401404138,False,1,1
+AP poll,2022,6,AP poll 2022 wk6,401404012,False,1,0
+AP poll,2022,6,AP poll 2022 wk6,401404088,False,1,1
+AP poll,2022,6,AP poll 2022 wk6,401411131,False,1,1
+AP poll,2022,6,AP poll 2022 wk6,401404127,False,0,1
+AP poll,2022,6,AP poll 2022 wk6,401403912,False,0,0
+AP poll,2022,6,AP poll 2022 wk6,401411134,False,1,1
+AP poll,2022,6,AP poll 2022 wk6,401403909,False,1,1
+AP poll,2022,6,AP poll 2022 wk6,401404008,False,1,1
+AP poll,2022,7,AP poll 2022 wk7,401404093,False,1,1
+AP poll,2022,7,AP poll 2022 wk7,401405112,False,1,0
+AP poll,2022,7,AP poll 2022 wk7,401403920,False,1,1
+AP poll,2022,7,AP poll 2022 wk7,401405115,True,1,1
+AP poll,2022,7,AP poll 2022 wk7,401404094,False,0,1
+AP poll,2022,7,AP poll 2022 wk7,401403921,True,0,0
+AP poll,2022,7,AP poll 2022 wk7,401403918,False,1,1
+AP poll,2022,7,AP poll 2022 wk7,401411139,True,0,0
+AP poll,2022,7,AP poll 2022 wk7,401404095,True,0,0
+AP poll,2022,7,AP poll 2022 wk7,401426349,False,0,0
+AP poll,2022,7,AP poll 2022 wk7,401411138,False,1,1
+AP poll,2022,7,AP poll 2022 wk7,401403919,True,0,0
+AP poll,2022,7,AP poll 2022 wk7,401404017,True,0,1
+AP poll,2022,8,AP poll 2022 wk8,401411142,True,1,1
+AP poll,2022,8,AP poll 2022 wk8,401405119,False,1,1
+AP poll,2022,8,AP poll 2022 wk8,401415641,False,1,1
+AP poll,2022,8,AP poll 2022 wk8,401404098,True,1,1
+AP poll,2022,8,AP poll 2022 wk8,401404021,True,0,1
+AP poll,2022,8,AP poll 2022 wk8,401411145,False,1,1
+AP poll,2022,8,AP poll 2022 wk8,401415639,False,1,0
+AP poll,2022,8,AP poll 2022 wk8,401403923,False,0,0
+AP poll,2022,8,AP poll 2022 wk8,401403922,True,1,1
+AP poll,2022,8,AP poll 2022 wk8,401405120,False,1,1
+AP poll,2022,8,AP poll 2022 wk8,401404097,True,1,1
+AP poll,2022,9,AP poll 2022 wk9,401411146,False,1,1
+AP poll,2022,9,AP poll 2022 wk9,401404026,False,1,1
+AP poll,2022,9,AP poll 2022 wk9,401404129,False,0,1
+AP poll,2022,9,AP poll 2022 wk9,401404103,False,1,1
+AP poll,2022,9,AP poll 2022 wk9,401405126,True,1,1
+AP poll,2022,9,AP poll 2022 wk9,401405124,False,1,1
+AP poll,2022,9,AP poll 2022 wk9,401403928,False,1,1
+AP poll,2022,9,AP poll 2022 wk9,401404102,True,0,0
+AP poll,2022,9,AP poll 2022 wk9,401411148,False,0,0
+AP poll,2022,9,AP poll 2022 wk9,401415644,False,0,0
+AP poll,2022,9,AP poll 2022 wk9,401404024,False,1,1
+AP poll,2022,9,AP poll 2022 wk9,401403929,False,0,0
+AP poll,2022,9,AP poll 2022 wk9,401404022,False,1,1
+AP poll,2022,9,AP poll 2022 wk9,401403930,True,1,1
+AP poll,2022,9,AP poll 2022 wk9,401403931,False,1,1
+AP poll,2022,9,AP poll 2022 wk9,401405125,False,1,1
+AP poll,2022,9,AP poll 2022 wk9,401411149,False,1,0
+AP poll,2022,9,AP poll 2022 wk9,401404025,False,1,1
+AP poll,2022,10,AP poll 2022 wk10,401404031,False,0,0
+AP poll,2022,10,AP poll 2022 wk10,401411156,False,1,1
+AP poll,2022,10,AP poll 2022 wk10,401405129,False,1,1
+AP poll,2022,10,AP poll 2022 wk10,401415649,False,1,1
+AP poll,2022,10,AP poll 2022 wk10,401404108,False,1,1
+AP poll,2022,10,AP poll 2022 wk10,401403933,True,1,1
+AP poll,2022,10,AP poll 2022 wk10,401405127,False,0,0
+AP poll,2022,10,AP poll 2022 wk10,401411155,False,0,1
+AP poll,2022,10,AP poll 2022 wk10,401405132,False,1,1
+AP poll,2022,10,AP poll 2022 wk10,401404030,False,1,1
+AP poll,2022,10,AP poll 2022 wk10,401404106,False,0,0
+AP poll,2022,10,AP poll 2022 wk10,401415651,False,1,1
+AP poll,2022,10,AP poll 2022 wk10,401403932,False,1,0
+AP poll,2022,10,AP poll 2022 wk10,401403934,True,0,0
+AP poll,2022,10,AP poll 2022 wk10,401404107,False,0,1
+AP poll,2022,10,AP poll 2022 wk10,401404130,False,0,0
+AP poll,2022,10,AP poll 2022 wk10,401404027,False,1,1
+AP poll,2022,10,AP poll 2022 wk10,401405133,False,1,1
+AP poll,2022,10,AP poll 2022 wk10,401411154,True,0,0
+AP poll,2022,10,AP poll 2022 wk10,401404029,False,1,1
+AP poll,2022,10,AP poll 2022 wk10,401404028,False,1,1
+AP poll,2022,11,AP poll 2022 wk11,401404033,False,1,1
+AP poll,2022,11,AP poll 2022 wk11,401403939,False,1,1
+AP poll,2022,11,AP poll 2022 wk11,401404131,False,1,1
+AP poll,2022,11,AP poll 2022 wk11,401405139,False,1,1
+AP poll,2022,11,AP poll 2022 wk11,401404156,False,0,0
+AP poll,2022,11,AP poll 2022 wk11,401403945,False,1,1
+AP poll,2022,11,AP poll 2022 wk11,401405134,False,0,0
+AP poll,2022,11,AP poll 2022 wk11,401403943,True,1,1
+AP poll,2022,11,AP poll 2022 wk11,401415657,True,0,1
+AP poll,2022,11,AP poll 2022 wk11,401411161,False,0,0
+AP poll,2022,11,AP poll 2022 wk11,401405137,False,1,1
+AP poll,2022,11,AP poll 2022 wk11,401411158,False,1,1
+AP poll,2022,11,AP poll 2022 wk11,401405140,False,1,1
+AP poll,2022,11,AP poll 2022 wk11,401404109,False,1,0
+AP poll,2022,11,AP poll 2022 wk11,401404037,True,0,0
+AP poll,2022,11,AP poll 2022 wk11,401403944,False,1,1
+AP poll,2022,11,AP poll 2022 wk11,401411164,False,1,0
+AP poll,2022,11,AP poll 2022 wk11,401404113,True,1,1
+AP poll,2022,11,AP poll 2022 wk11,401411162,False,1,1
+AP poll,2022,11,AP poll 2022 wk11,401404038,False,1,1
+AP poll,2022,11,AP poll 2022 wk11,401404034,False,0,0
+AP poll,2022,12,AP poll 2022 wk12,401415658,False,1,0
+AP poll,2022,12,AP poll 2022 wk12,401415661,False,0,0
+AP poll,2022,12,AP poll 2022 wk12,401404114,False,1,1
+AP poll,2022,12,AP poll 2022 wk12,401405145,False,1,1
+AP poll,2022,12,AP poll 2022 wk12,401411166,False,1,1
+AP poll,2022,12,AP poll 2022 wk12,401404117,False,1,1
+AP poll,2022,12,AP poll 2022 wk12,401404040,False,1,1
+AP poll,2022,12,AP poll 2022 wk12,401404132,False,1,1
+AP poll,2022,12,AP poll 2022 wk12,401403949,False,1,1
+AP poll,2022,12,AP poll 2022 wk12,401405144,False,1,1
+AP poll,2022,12,AP poll 2022 wk12,401405147,False,1,1
+AP poll,2022,12,AP poll 2022 wk12,401411165,False,1,1
+AP poll,2022,12,AP poll 2022 wk12,401415663,False,1,1
+AP poll,2022,12,AP poll 2022 wk12,401411168,False,0,0
+AP poll,2022,12,AP poll 2022 wk12,401403953,False,0,0
+AP poll,2022,12,AP poll 2022 wk12,401403947,False,0,0
+AP poll,2022,12,AP poll 2022 wk12,401404118,False,0,0
+AP poll,2022,12,AP poll 2022 wk12,401404044,True,1,0
+AP poll,2022,12,AP poll 2022 wk12,401404042,False,1,1
+AP poll,2022,12,AP poll 2022 wk12,401426612,False,1,1
+AP poll,2022,12,AP poll 2022 wk12,401404043,True,0,0
+AP poll,2022,13,AP poll 2022 wk13,401403956,False,0,0
+AP poll,2022,13,AP poll 2022 wk13,401415665,True,1,0
+AP poll,2022,13,AP poll 2022 wk13,401404119,False,1,1
+AP poll,2022,13,AP poll 2022 wk13,401411172,False,0,0
+AP poll,2022,13,AP poll 2022 wk13,401404046,False,1,1
+AP poll,2022,13,AP poll 2022 wk13,401403958,False,1,1
+AP poll,2022,13,AP poll 2022 wk13,401403959,False,1,1
+AP poll,2022,13,AP poll 2022 wk13,401426383,False,0,1
+AP poll,2022,13,AP poll 2022 wk13,401403962,False,0,0
+AP poll,2022,13,AP poll 2022 wk13,401405153,True,0,0
+AP poll,2022,13,AP poll 2022 wk13,401403957,False,1,1
+AP poll,2022,13,AP poll 2022 wk13,401404047,True,0,0
+AP poll,2022,13,AP poll 2022 wk13,401405154,False,1,1
+AP poll,2022,13,AP poll 2022 wk13,401404120,False,1,1
+AP poll,2022,13,AP poll 2022 wk13,401404048,False,1,1
+AP poll,2022,13,AP poll 2022 wk13,401415667,False,1,1
+AP poll,2022,13,AP poll 2022 wk13,401403963,False,0,0
+AP poll,2022,13,AP poll 2022 wk13,401404133,True,1,0
+AP poll,2022,13,AP poll 2022 wk13,401403964,False,1,1
+AP poll,2022,13,AP poll 2022 wk13,401404121,False,1,1
+AP poll,2022,13,AP poll 2022 wk13,401404051,False,1,1
+AP poll,2022,14,AP poll 2022 wk14,401437032,False,1,1
+AP poll,2022,14,AP poll 2022 wk14,401437035,True,0,1
+AP poll,2022,14,AP poll 2022 wk14,401437030,True,0,0
+AP poll,2022,14,AP poll 2022 wk14,401437008,True,1,0
+AP poll,2022,14,AP poll 2022 wk14,401437036,True,1,1
+AP poll,2022,14,AP poll 2022 wk14,401437009,True,1,1
+AP poll,2022,14,AP poll 2022 wk14,401437031,False,1,1
+AP poll,2023,1,AP poll 2023 wk1,401525434,False,1,1
+AP poll,2023,1,AP poll 2023 wk1,401523986,False,1,1
+AP poll,2023,1,AP poll 2023 wk1,401520176,False,1,1
+AP poll,2023,1,AP poll 2023 wk1,401525822,False,1,1
+AP poll,2023,1,AP poll 2023 wk1,401520179,False,1,1
+AP poll,2023,1,AP poll 2023 wk1,401520162,False,1,1
+AP poll,2023,1,AP poll 2023 wk1,401520157,False,1,1
+AP poll,2023,1,AP poll 2023 wk1,401523994,False,0,0
+AP poll,2023,1,AP poll 2023 wk1,401520180,False,1,1
+AP poll,2023,1,AP poll 2023 wk1,401523997,False,1,1
+AP poll,2023,1,AP poll 2023 wk1,401520156,False,1,1
+AP poll,2023,1,AP poll 2023 wk1,401525824,False,1,1
+AP poll,2023,1,AP poll 2023 wk1,401523996,False,1,1
+AP poll,2023,1,AP poll 2023 wk1,401520173,False,1,1
+AP poll,2023,1,AP poll 2023 wk1,401520167,False,1,0
+AP poll,2023,1,AP poll 2023 wk1,401520149,False,1,1
+AP poll,2023,1,AP poll 2023 wk1,401520169,False,1,1
+AP poll,2023,1,AP poll 2023 wk1,401531347,False,1,1
+AP poll,2023,1,AP poll 2023 wk1,401532573,False,1,1
+AP poll,2023,1,AP poll 2023 wk1,401520182,True,0,0
+AP poll,2023,1,AP poll 2023 wk1,401525468,False,0,0
+AP poll,2023,2,AP poll 2023 wk2,401525829,False,1,1
+AP poll,2023,2,AP poll 2023 wk2,401525436,False,1,1
+AP poll,2023,2,AP poll 2023 wk2,401523999,False,1,1
+AP poll,2023,2,AP poll 2023 wk2,401520191,False,1,1
+AP poll,2023,2,AP poll 2023 wk2,401520188,False,1,0
+AP poll,2023,2,AP poll 2023 wk2,401520214,True,1,1
+AP poll,2023,2,AP poll 2023 wk2,401520201,False,0,0
+AP poll,2023,2,AP poll 2023 wk2,401520202,False,1,1
+AP poll,2023,2,AP poll 2023 wk2,401524004,False,1,1
+AP poll,2023,2,AP poll 2023 wk2,401525495,False,1,1
+AP poll,2023,2,AP poll 2023 wk2,401525830,False,1,1
+AP poll,2023,2,AP poll 2023 wk2,401524002,False,1,1
+AP poll,2023,2,AP poll 2023 wk2,401520183,True,0,0
+AP poll,2023,2,AP poll 2023 wk2,401520217,False,0,0
+AP poll,2023,2,AP poll 2023 wk2,401525493,False,1,1
+AP poll,2023,2,AP poll 2023 wk2,401524003,False,1,1
+AP poll,2023,3,AP poll 2023 wk3,401520235,False,1,1
+AP poll,2023,3,AP poll 2023 wk3,401525500,False,1,1
+AP poll,2023,3,AP poll 2023 wk3,401520236,False,0,0
+AP poll,2023,3,AP poll 2023 wk3,401520226,False,1,1
+AP poll,2023,3,AP poll 2023 wk3,401525437,False,1,1
+AP poll,2023,3,AP poll 2023 wk3,401520244,False,1,1
+AP poll,2023,3,AP poll 2023 wk3,401524009,False,1,1
+AP poll,2023,3,AP poll 2023 wk3,401525842,False,1,1
+AP poll,2023,3,AP poll 2023 wk3,401520223,False,1,1
+AP poll,2023,3,AP poll 2023 wk3,401520239,False,1,0
+AP poll,2023,3,AP poll 2023 wk3,401520227,False,1,1
+AP poll,2023,3,AP poll 2023 wk3,401520225,False,1,1
+AP poll,2023,3,AP poll 2023 wk3,401520240,False,1,1
+AP poll,2023,3,AP poll 2023 wk3,401520233,False,1,1
+AP poll,2023,3,AP poll 2023 wk3,401520224,False,0,0
+AP poll,2023,3,AP poll 2023 wk3,401520232,False,1,1
+AP poll,2023,3,AP poll 2023 wk3,401520241,False,1,1
+AP poll,2023,3,AP poll 2023 wk3,401524008,False,1,1
+AP poll,2023,3,AP poll 2023 wk3,401525840,False,1,1
+AP poll,2023,3,AP poll 2023 wk3,401524007,False,1,1
+AP poll,2023,4,AP poll 2023 wk4,401525845,False,1,1
+AP poll,2023,4,AP poll 2023 wk4,401520260,False,1,1
+AP poll,2023,4,AP poll 2023 wk4,401525507,False,1,0
+AP poll,2023,4,AP poll 2023 wk4,401524017,True,1,1
+AP poll,2023,4,AP poll 2023 wk4,401524015,True,1,1
+AP poll,2023,4,AP poll 2023 wk4,401525509,False,1,1
+AP poll,2023,4,AP poll 2023 wk4,401520250,True,1,1
+AP poll,2023,4,AP poll 2023 wk4,401520272,False,1,1
+AP poll,2023,4,AP poll 2023 wk4,401520269,False,1,1
+AP poll,2023,4,AP poll 2023 wk4,401524019,True,0,0
+AP poll,2023,4,AP poll 2023 wk4,401520251,False,1,1
+AP poll,2023,4,AP poll 2023 wk4,401520258,False,1,1
+AP poll,2023,4,AP poll 2023 wk4,401520252,False,1,1
+AP poll,2023,4,AP poll 2023 wk4,401525844,False,1,1
+AP poll,2023,4,AP poll 2023 wk4,401520265,True,1,1
+AP poll,2023,4,AP poll 2023 wk4,401521330,True,1,1
+AP poll,2023,4,AP poll 2023 wk4,401525510,False,1,1
+AP poll,2023,4,AP poll 2023 wk4,401524014,False,1,1
+AP poll,2023,4,AP poll 2023 wk4,401524018,False,1,1
+AP poll,2023,5,AP poll 2023 wk5,401524020,True,0,0
+AP poll,2023,5,AP poll 2023 wk5,401524023,False,1,1
+AP poll,2023,5,AP poll 2023 wk5,401520287,False,1,1
+AP poll,2023,5,AP poll 2023 wk5,401520282,False,0,0
+AP poll,2023,5,AP poll 2023 wk5,401520280,False,1,1
+AP poll,2023,5,AP poll 2023 wk5,401525854,True,1,1
+AP poll,2023,5,AP poll 2023 wk5,401520286,False,1,1
+AP poll,2023,5,AP poll 2023 wk5,401520293,False,1,1
+AP poll,2023,5,AP poll 2023 wk5,401520288,True,0,0
+AP poll,2023,5,AP poll 2023 wk5,401524024,False,1,1
+AP poll,2023,5,AP poll 2023 wk5,401525852,False,1,1
+AP poll,2023,5,AP poll 2023 wk5,401520291,False,1,1
+AP poll,2023,5,AP poll 2023 wk5,401525438,True,1,1
+AP poll,2023,5,AP poll 2023 wk5,401520285,False,1,1
+AP poll,2023,5,AP poll 2023 wk5,401524021,False,1,1
+AP poll,2023,5,AP poll 2023 wk5,401532587,False,1,1
+AP poll,2023,6,AP poll 2023 wk6,401520305,True,0,1
+AP poll,2023,6,AP poll 2023 wk6,401525861,True,0,0
+AP poll,2023,6,AP poll 2023 wk6,401520307,False,1,1
+AP poll,2023,6,AP poll 2023 wk6,401524028,False,0,1
+AP poll,2023,6,AP poll 2023 wk6,401525518,False,1,1
+AP poll,2023,6,AP poll 2023 wk6,401520310,False,1,1
+AP poll,2023,6,AP poll 2023 wk6,401525520,False,1,1
+AP poll,2023,6,AP poll 2023 wk6,401520300,True,1,1
+AP poll,2023,6,AP poll 2023 wk6,401520303,False,1,1
+AP poll,2023,6,AP poll 2023 wk6,401520308,False,1,1
+AP poll,2023,6,AP poll 2023 wk6,401525439,True,0,0
+AP poll,2023,6,AP poll 2023 wk6,401525519,False,0,0
+AP poll,2023,6,AP poll 2023 wk6,401532591,False,0,0
+AP poll,2023,6,AP poll 2023 wk6,401524027,False,1,1
+AP poll,2023,6,AP poll 2023 wk6,401524025,False,1,1
+AP poll,2023,7,AP poll 2023 wk7,401520316,False,1,1
+AP poll,2023,7,AP poll 2023 wk7,401520327,False,1,1
+AP poll,2023,7,AP poll 2023 wk7,401520321,False,1,1
+AP poll,2023,7,AP poll 2023 wk7,401525524,False,1,1
+AP poll,2023,7,AP poll 2023 wk7,401520323,False,1,1
+AP poll,2023,7,AP poll 2023 wk7,401524033,False,1,1
+AP poll,2023,7,AP poll 2023 wk7,401524034,True,1,1
+AP poll,2023,7,AP poll 2023 wk7,401520322,False,1,1
+AP poll,2023,7,AP poll 2023 wk7,401525864,False,0,1
+AP poll,2023,7,AP poll 2023 wk7,401520326,False,1,1
+AP poll,2023,7,AP poll 2023 wk7,401525525,False,0,0
+AP poll,2023,7,AP poll 2023 wk7,401524030,False,0,0
+AP poll,2023,7,AP poll 2023 wk7,401520319,False,1,1
+AP poll,2023,7,AP poll 2023 wk7,401525526,True,1,1
+AP poll,2023,7,AP poll 2023 wk7,401520318,False,0,0
+AP poll,2023,7,AP poll 2023 wk7,401524031,True,0,1
+AP poll,2023,7,AP poll 2023 wk7,401524032,True,1,1
+AP poll,2023,7,AP poll 2023 wk7,401525523,False,1,0
+AP poll,2023,8,AP poll 2023 wk8,401520343,True,1,1
+AP poll,2023,8,AP poll 2023 wk8,401531434,False,1,1
+AP poll,2023,8,AP poll 2023 wk8,401525871,False,1,1
+AP poll,2023,8,AP poll 2023 wk8,401531372,False,1,1
+AP poll,2023,8,AP poll 2023 wk8,401524035,False,1,1
+AP poll,2023,8,AP poll 2023 wk8,401520341,False,1,1
+AP poll,2023,8,AP poll 2023 wk8,401520333,True,1,1
+AP poll,2023,8,AP poll 2023 wk8,401520338,False,0,0
+AP poll,2023,8,AP poll 2023 wk8,401525869,False,1,1
+AP poll,2023,8,AP poll 2023 wk8,401525531,False,0,0
+AP poll,2023,8,AP poll 2023 wk8,401520335,False,1,1
+AP poll,2023,8,AP poll 2023 wk8,401520339,False,1,1
+AP poll,2023,8,AP poll 2023 wk8,401520340,False,1,1
+AP poll,2023,8,AP poll 2023 wk8,401525530,True,1,1
+AP poll,2023,8,AP poll 2023 wk8,401524037,True,1,1
+AP poll,2023,8,AP poll 2023 wk8,401524036,False,1,1
+AP poll,2023,8,AP poll 2023 wk8,401524038,False,1,1
+AP poll,2023,9,AP poll 2023 wk9,401520358,False,1,1
+AP poll,2023,9,AP poll 2023 wk9,401525536,False,1,1
+AP poll,2023,9,AP poll 2023 wk9,401525874,False,0,0
+AP poll,2023,9,AP poll 2023 wk9,401525877,False,1,1
+AP poll,2023,9,AP poll 2023 wk9,401524044,True,1,0
+AP poll,2023,9,AP poll 2023 wk9,401525440,False,1,1
+AP poll,2023,9,AP poll 2023 wk9,401525535,True,1,1
+AP poll,2023,9,AP poll 2023 wk9,401520352,False,1,1
+AP poll,2023,9,AP poll 2023 wk9,401524041,False,1,1
+AP poll,2023,9,AP poll 2023 wk9,401531373,False,1,1
+AP poll,2023,9,AP poll 2023 wk9,401520353,False,1,1
+AP poll,2023,9,AP poll 2023 wk9,401524042,False,1,1
+AP poll,2023,9,AP poll 2023 wk9,401532603,False,1,1
+AP poll,2023,9,AP poll 2023 wk9,401524043,False,1,1
+AP poll,2023,9,AP poll 2023 wk9,401520357,False,1,1
+AP poll,2023,9,AP poll 2023 wk9,401520360,False,1,1
+AP poll,2023,9,AP poll 2023 wk9,401525537,False,0,0
+AP poll,2023,9,AP poll 2023 wk9,401531900,False,1,1
+AP poll,2023,9,AP poll 2023 wk9,401524039,False,0,0
+AP poll,2023,10,AP poll 2023 wk10,401525884,True,1,1
+AP poll,2023,10,AP poll 2023 wk10,401520377,False,1,1
+AP poll,2023,10,AP poll 2023 wk10,401525441,False,0,0
+AP poll,2023,10,AP poll 2023 wk10,401520374,False,1,1
+AP poll,2023,10,AP poll 2023 wk10,401520375,False,1,1
+AP poll,2023,10,AP poll 2023 wk10,401524049,False,1,1
+AP poll,2023,10,AP poll 2023 wk10,401520361,False,0,0
+AP poll,2023,10,AP poll 2023 wk10,401520367,False,1,1
+AP poll,2023,10,AP poll 2023 wk10,401525541,False,1,1
+AP poll,2023,10,AP poll 2023 wk10,401531374,False,1,1
+AP poll,2023,10,AP poll 2023 wk10,401525543,False,1,1
+AP poll,2023,10,AP poll 2023 wk10,401520364,True,1,1
+AP poll,2023,10,AP poll 2023 wk10,401525883,False,0,0
+AP poll,2023,10,AP poll 2023 wk10,401531906,False,1,1
+AP poll,2023,10,AP poll 2023 wk10,401524047,False,1,1
+AP poll,2023,10,AP poll 2023 wk10,401525882,False,1,0
+AP poll,2023,10,AP poll 2023 wk10,401520368,False,1,1
+AP poll,2023,10,AP poll 2023 wk10,401524048,True,1,1
+AP poll,2023,10,AP poll 2023 wk10,401520362,True,1,1
+AP poll,2023,10,AP poll 2023 wk10,401524046,False,1,1
+AP poll,2023,10,AP poll 2023 wk10,401524045,False,0,0
+AP poll,2023,11,AP poll 2023 wk11,401525546,False,1,1
+AP poll,2023,11,AP poll 2023 wk11,401520386,False,1,1
+AP poll,2023,11,AP poll 2023 wk11,401531344,False,1,1
+AP poll,2023,11,AP poll 2023 wk11,401525888,False,0,0
+AP poll,2023,11,AP poll 2023 wk11,401520394,True,1,1
+AP poll,2023,11,AP poll 2023 wk11,401520388,False,1,1
+AP poll,2023,11,AP poll 2023 wk11,401520385,False,1,1
+AP poll,2023,11,AP poll 2023 wk11,401524052,False,1,1
+AP poll,2023,11,AP poll 2023 wk11,401525550,False,1,1
+AP poll,2023,11,AP poll 2023 wk11,401520391,True,0,0
+AP poll,2023,11,AP poll 2023 wk11,401524056,True,1,1
+AP poll,2023,11,AP poll 2023 wk11,401525892,False,0,0
+AP poll,2023,11,AP poll 2023 wk11,401524054,False,1,1
+AP poll,2023,11,AP poll 2023 wk11,401525890,False,1,1
+AP poll,2023,11,AP poll 2023 wk11,401520382,True,1,1
+AP poll,2023,11,AP poll 2023 wk11,401520389,False,1,1
+AP poll,2023,11,AP poll 2023 wk11,401525891,False,1,1
+AP poll,2023,11,AP poll 2023 wk11,401520393,False,1,1
+AP poll,2023,11,AP poll 2023 wk11,401525549,False,1,1
+AP poll,2023,11,AP poll 2023 wk11,401524053,False,1,1
+AP poll,2023,12,AP poll 2023 wk12,401520410,False,1,1
+AP poll,2023,12,AP poll 2023 wk12,401525893,False,1,1
+AP poll,2023,12,AP poll 2023 wk12,401525558,False,1,1
+AP poll,2023,12,AP poll 2023 wk12,401531375,False,1,1
+AP poll,2023,12,AP poll 2023 wk12,401520417,False,1,1
+AP poll,2023,12,AP poll 2023 wk12,401520416,False,1,1
+AP poll,2023,12,AP poll 2023 wk12,401520408,False,1,1
+AP poll,2023,12,AP poll 2023 wk12,401531918,False,0,0
+AP poll,2023,12,AP poll 2023 wk12,401524058,True,0,0
+AP poll,2023,12,AP poll 2023 wk12,401520419,True,1,1
+AP poll,2023,12,AP poll 2023 wk12,401525442,False,1,1
+AP poll,2023,12,AP poll 2023 wk12,401525554,False,0,1
+AP poll,2023,12,AP poll 2023 wk12,401525894,False,1,1
+AP poll,2023,12,AP poll 2023 wk12,401520415,False,1,1
+AP poll,2023,12,AP poll 2023 wk12,401524059,False,1,1
+AP poll,2023,12,AP poll 2023 wk12,401525896,False,1,1
+AP poll,2023,12,AP poll 2023 wk12,401520413,False,1,1
+AP poll,2023,12,AP poll 2023 wk12,401524060,True,1,1
+AP poll,2023,12,AP poll 2023 wk12,401525895,False,1,1
+AP poll,2023,12,AP poll 2023 wk12,401520409,False,1,1
+AP poll,2023,13,AP poll 2023 wk13,401520424,False,1,1
+AP poll,2023,13,AP poll 2023 wk13,401532451,False,1,1
+AP poll,2023,13,AP poll 2023 wk13,401525900,False,1,1
+AP poll,2023,13,AP poll 2023 wk13,401520425,False,1,1
+AP poll,2023,13,AP poll 2023 wk13,401531376,False,1,1
+AP poll,2023,13,AP poll 2023 wk13,401520426,False,1,1
+AP poll,2023,13,AP poll 2023 wk13,401525901,False,1,1
+AP poll,2023,13,AP poll 2023 wk13,401520435,False,1,1
+AP poll,2023,13,AP poll 2023 wk13,401524063,True,1,1
+AP poll,2023,13,AP poll 2023 wk13,401520432,False,0,0
+AP poll,2023,13,AP poll 2023 wk13,401520433,False,1,1
+AP poll,2023,13,AP poll 2023 wk13,401520434,True,0,1
+AP poll,2023,13,AP poll 2023 wk13,401524064,False,1,1
+AP poll,2023,13,AP poll 2023 wk13,401520427,False,1,1
+AP poll,2023,13,AP poll 2023 wk13,401520442,False,1,1
+AP poll,2023,13,AP poll 2023 wk13,401525905,False,1,1
+AP poll,2023,13,AP poll 2023 wk13,401520444,False,1,1
+AP poll,2023,13,AP poll 2023 wk13,401531923,False,1,1
+AP poll,2023,13,AP poll 2023 wk13,401524068,False,1,1
+AP poll,2023,13,AP poll 2023 wk13,401524065,False,1,1
+AP poll,2023,13,AP poll 2023 wk13,401520429,False,1,1
+AP poll,2023,13,AP poll 2023 wk13,401520430,False,1,1
+AP poll,2023,13,AP poll 2023 wk13,401525904,False,0,0
+AP poll,2023,14,AP poll 2023 wk14,401539476,False,1,1
+AP poll,2023,14,AP poll 2023 wk14,401539475,True,1,0
+AP poll,2023,14,AP poll 2023 wk14,401539481,False,0,0
+AP poll,2023,14,AP poll 2023 wk14,401539479,True,1,1
+AP poll,2023,14,AP poll 2023 wk14,401539477,True,0,1
+AP poll,2023,14,AP poll 2023 wk14,401539483,True,0,0
+AP poll,2023,14,AP poll 2023 wk14,401539480,True,1,1
+AP poll,2023,14,AP poll 2023 wk14,401539478,True,1,1
+AP poll,2024,1,AP poll 2024 wk1,401635525,False,0,0
+AP poll,2024,1,AP poll 2024 wk1,401628328,False,1,1
+AP poll,2024,1,AP poll 2024 wk1,401628457,False,1,1
+AP poll,2024,1,AP poll 2024 wk1,401628323,True,1,1
+AP poll,2024,1,AP poll 2024 wk1,401628322,False,1,0
+AP poll,2024,1,AP poll 2024 wk1,401628455,False,1,1
+AP poll,2024,1,AP poll 2024 wk1,401628331,False,1,1
+AP poll,2024,1,AP poll 2024 wk1,401628319,False,1,1
+AP poll,2024,1,AP poll 2024 wk1,401628332,True,1,1
+AP poll,2024,1,AP poll 2024 wk1,401628452,False,1,1
+AP poll,2024,1,AP poll 2024 wk1,401636608,False,1,1
+AP poll,2024,1,AP poll 2024 wk1,401628334,True,0,0
+AP poll,2024,1,AP poll 2024 wk1,401634306,False,0,0
+AP poll,2024,2,AP poll 2024 wk2,401636616,False,1,1
+AP poll,2024,2,AP poll 2024 wk2,401628470,False,1,1
+AP poll,2024,2,AP poll 2024 wk2,401635534,False,0,0
+AP poll,2024,2,AP poll 2024 wk2,401628347,True,1,0
+AP poll,2024,2,AP poll 2024 wk2,401628336,False,1,1
+AP poll,2024,2,AP poll 2024 wk2,401636618,False,1,1
+AP poll,2024,2,AP poll 2024 wk2,401628977,False,0,0
+AP poll,2024,2,AP poll 2024 wk2,401635535,False,1,1
+AP poll,2024,2,AP poll 2024 wk2,401628464,False,0,0
+AP poll,2024,2,AP poll 2024 wk2,401628342,False,1,1
+AP poll,2024,2,AP poll 2024 wk2,401628344,False,1,1
+AP poll,2024,2,AP poll 2024 wk2,401628335,False,1,1
+AP poll,2024,2,AP poll 2024 wk2,401628462,False,0,0
+AP poll,2024,2,AP poll 2024 wk2,401628346,True,1,1
+AP poll,2024,2,AP poll 2024 wk2,401628468,False,1,1
+AP poll,2024,2,AP poll 2024 wk2,401628345,False,1,1
+AP poll,2024,2,AP poll 2024 wk2,401635532,False,1,1
+AP poll,2024,2,AP poll 2024 wk2,401628469,False,1,1
+AP poll,2024,2,AP poll 2024 wk2,401628472,False,1,1
+AP poll,2024,3,AP poll 2024 wk3,401636864,True,1,1
+AP poll,2024,3,AP poll 2024 wk3,401628350,False,1,1
+AP poll,2024,3,AP poll 2024 wk3,401628479,False,1,1
+AP poll,2024,3,AP poll 2024 wk3,401636869,False,1,1
+AP poll,2024,3,AP poll 2024 wk3,401628359,False,1,1
+AP poll,2024,3,AP poll 2024 wk3,401628357,True,1,1
+AP poll,2024,3,AP poll 2024 wk3,401628358,False,1,1
+AP poll,2024,3,AP poll 2024 wk3,401628978,False,1,1
+AP poll,2024,3,AP poll 2024 wk3,401635544,False,1,1
+AP poll,2024,3,AP poll 2024 wk3,401628483,False,1,1
+AP poll,2024,3,AP poll 2024 wk3,401636870,False,1,1
+AP poll,2024,3,AP poll 2024 wk3,401628355,False,1,1
+AP poll,2024,3,AP poll 2024 wk3,401628361,False,1,1
+AP poll,2024,3,AP poll 2024 wk3,401628354,False,1,1
+AP poll,2024,3,AP poll 2024 wk3,401628360,False,1,1
+AP poll,2024,4,AP poll 2024 wk4,401628485,True,0,1
+AP poll,2024,4,AP poll 2024 wk4,401628492,False,1,1
+AP poll,2024,4,AP poll 2024 wk4,401635552,False,1,1
+AP poll,2024,4,AP poll 2024 wk4,401636875,False,1,1
+AP poll,2024,4,AP poll 2024 wk4,401635554,False,1,1
+AP poll,2024,4,AP poll 2024 wk4,401628365,False,1,1
+AP poll,2024,4,AP poll 2024 wk4,401628489,True,0,1
+AP poll,2024,4,AP poll 2024 wk4,401628493,False,1,1
+AP poll,2024,4,AP poll 2024 wk4,401644736,False,0,0
+AP poll,2024,4,AP poll 2024 wk4,401628979,False,1,1
+AP poll,2024,4,AP poll 2024 wk4,401636876,True,1,1
+AP poll,2024,4,AP poll 2024 wk4,401628368,False,1,1
+AP poll,2024,4,AP poll 2024 wk4,401635555,False,1,1
+AP poll,2024,4,AP poll 2024 wk4,401628369,True,1,1
+AP poll,2024,4,AP poll 2024 wk4,401628372,False,1,1
+AP poll,2024,4,AP poll 2024 wk4,401628366,False,1,1
+AP poll,2024,4,AP poll 2024 wk4,401628371,False,1,1
+AP poll,2024,4,AP poll 2024 wk4,401636872,False,0,0
+AP poll,2024,5,AP poll 2024 wk5,401634767,False,1,1
+AP poll,2024,5,AP poll 2024 wk5,401628497,False,1,1
+AP poll,2024,5,AP poll 2024 wk5,401636883,True,0,1
+AP poll,2024,5,AP poll 2024 wk5,401636880,False,1,1
+AP poll,2024,5,AP poll 2024 wk5,401628377,False,0,0
+AP poll,2024,5,AP poll 2024 wk5,401628502,False,1,1
+AP poll,2024,5,AP poll 2024 wk5,401628375,False,1,1
+AP poll,2024,5,AP poll 2024 wk5,401628373,False,1,1
+AP poll,2024,5,AP poll 2024 wk5,401628980,True,0,1
+AP poll,2024,5,AP poll 2024 wk5,401628378,False,1,1
+AP poll,2024,5,AP poll 2024 wk5,401636881,False,1,1
+AP poll,2024,5,AP poll 2024 wk5,401635561,False,1,1
+AP poll,2024,5,AP poll 2024 wk5,401628374,True,0,1
+AP poll,2024,5,AP poll 2024 wk5,401628495,True,1,1
+AP poll,2024,5,AP poll 2024 wk5,401628498,False,1,1
+AP poll,2024,5,AP poll 2024 wk5,401628376,False,1,1
+AP poll,2024,5,AP poll 2024 wk5,401643719,False,1,1
+AP poll,2024,5,AP poll 2024 wk5,401636886,False,0,0
+AP poll,2024,5,AP poll 2024 wk5,401628500,False,1,1
+AP poll,2024,6,AP poll 2024 wk6,401634779,False,0,0
+AP poll,2024,6,AP poll 2024 wk6,401628506,False,1,1
+AP poll,2024,6,AP poll 2024 wk6,401628383,True,0,0
+AP poll,2024,6,AP poll 2024 wk6,401635571,False,0,0
+AP poll,2024,6,AP poll 2024 wk6,401628510,False,1,1
+AP poll,2024,6,AP poll 2024 wk6,401628381,False,1,1
+AP poll,2024,6,AP poll 2024 wk6,401628503,False,1,1
+AP poll,2024,6,AP poll 2024 wk6,401628504,False,1,1
+AP poll,2024,6,AP poll 2024 wk6,401628382,False,1,1
+AP poll,2024,6,AP poll 2024 wk6,401628384,False,0,0
+AP poll,2024,6,AP poll 2024 wk6,401643723,False,1,1
+AP poll,2024,6,AP poll 2024 wk6,401635569,False,1,1
+AP poll,2024,6,AP poll 2024 wk6,401636889,False,1,1
+AP poll,2024,6,AP poll 2024 wk6,401628379,False,0,0
+AP poll,2024,6,AP poll 2024 wk6,401628505,False,0,0
+AP poll,2024,6,AP poll 2024 wk6,401628507,False,0,0
+AP poll,2024,6,AP poll 2024 wk6,401635568,False,1,1
+AP poll,2024,7,AP poll 2024 wk7,401636892,False,0,0
+AP poll,2024,7,AP poll 2024 wk7,401628389,False,1,1
+AP poll,2024,7,AP poll 2024 wk7,401628385,False,1,1
+AP poll,2024,7,AP poll 2024 wk7,401635576,False,1,1
+AP poll,2024,7,AP poll 2024 wk7,401628511,False,1,1
+AP poll,2024,7,AP poll 2024 wk7,401628390,True,1,1
+AP poll,2024,7,AP poll 2024 wk7,401628981,False,1,1
+AP poll,2024,7,AP poll 2024 wk7,401635575,False,1,1
+AP poll,2024,7,AP poll 2024 wk7,401628516,False,1,1
+AP poll,2024,7,AP poll 2024 wk7,401636893,False,1,0
+AP poll,2024,7,AP poll 2024 wk7,401628386,False,1,1
+AP poll,2024,7,AP poll 2024 wk7,401628391,False,1,1
+AP poll,2024,7,AP poll 2024 wk7,401628388,True,0,0
+AP poll,2024,7,AP poll 2024 wk7,401628515,True,0,0
+AP poll,2024,7,AP poll 2024 wk7,401636896,False,1,1
+AP poll,2024,7,AP poll 2024 wk7,401636894,False,1,1
+AP poll,2024,7,AP poll 2024 wk7,401643728,False,1,1
+AP poll,2024,8,AP poll 2024 wk8,401628523,False,1,1
+AP poll,2024,8,AP poll 2024 wk8,401636898,False,1,1
+AP poll,2024,8,AP poll 2024 wk8,401645346,False,1,1
+AP poll,2024,8,AP poll 2024 wk8,401635589,False,1,1
+AP poll,2024,8,AP poll 2024 wk8,401635588,False,1,1
+AP poll,2024,8,AP poll 2024 wk8,401628395,False,1,1
+AP poll,2024,8,AP poll 2024 wk8,401628519,False,1,1
+AP poll,2024,8,AP poll 2024 wk8,401628518,True,1,0
+AP poll,2024,8,AP poll 2024 wk8,401628982,False,1,1
+AP poll,2024,8,AP poll 2024 wk8,401628397,True,0,0
+AP poll,2024,8,AP poll 2024 wk8,401645347,False,1,1
+AP poll,2024,8,AP poll 2024 wk8,401628394,False,1,1
+AP poll,2024,8,AP poll 2024 wk8,401628392,False,1,1
+AP poll,2024,8,AP poll 2024 wk8,401636900,False,1,1
+AP poll,2024,8,AP poll 2024 wk8,401628398,True,0,1
+AP poll,2024,8,AP poll 2024 wk8,401636904,False,1,1
+AP poll,2024,8,AP poll 2024 wk8,401635590,False,1,1
+AP poll,2024,9,AP poll 2024 wk9,401634770,False,1,1
+AP poll,2024,9,AP poll 2024 wk9,401643740,False,1,1
+AP poll,2024,9,AP poll 2024 wk9,401628402,False,1,1
+AP poll,2024,9,AP poll 2024 wk9,401628530,False,1,1
+AP poll,2024,9,AP poll 2024 wk9,401628983,True,1,1
+AP poll,2024,9,AP poll 2024 wk9,401628526,False,1,0
+AP poll,2024,9,AP poll 2024 wk9,401628400,True,1,1
+AP poll,2024,9,AP poll 2024 wk9,401628525,True,1,1
+AP poll,2024,9,AP poll 2024 wk9,401636911,False,1,1
+AP poll,2024,9,AP poll 2024 wk9,401628405,True,1,1
+AP poll,2024,9,AP poll 2024 wk9,401635596,False,1,1
+AP poll,2024,9,AP poll 2024 wk9,401628531,False,1,1
+AP poll,2024,9,AP poll 2024 wk9,401628404,True,0,0
+AP poll,2024,9,AP poll 2024 wk9,401636909,False,1,1
+AP poll,2024,9,AP poll 2024 wk9,401635595,False,1,1
+AP poll,2024,10,AP poll 2024 wk10,401643747,False,1,1
+AP poll,2024,10,AP poll 2024 wk10,401628533,False,0,1
+AP poll,2024,10,AP poll 2024 wk10,401628539,True,0,1
+AP poll,2024,10,AP poll 2024 wk10,401643746,False,1,1
+AP poll,2024,10,AP poll 2024 wk10,401628406,False,1,1
+AP poll,2024,10,AP poll 2024 wk10,401635601,False,1,1
+AP poll,2024,10,AP poll 2024 wk10,401636913,False,0,0
+AP poll,2024,10,AP poll 2024 wk10,401628536,False,1,1
+AP poll,2024,10,AP poll 2024 wk10,401628534,False,1,1
+AP poll,2024,10,AP poll 2024 wk10,401628408,False,1,1
+AP poll,2024,10,AP poll 2024 wk10,401636914,False,0,0
+AP poll,2024,10,AP poll 2024 wk10,401628411,False,0,0
+AP poll,2024,10,AP poll 2024 wk10,401635600,False,0,0
+AP poll,2024,10,AP poll 2024 wk10,401628412,False,1,1
+AP poll,2024,10,AP poll 2024 wk10,401635627,True,0,1
+AP poll,2024,11,AP poll 2024 wk11,401635609,False,0,0
+AP poll,2024,11,AP poll 2024 wk11,401628545,False,1,1
+AP poll,2024,11,AP poll 2024 wk11,401628417,False,1,1
+AP poll,2024,11,AP poll 2024 wk11,401629045,False,1,1
+AP poll,2024,11,AP poll 2024 wk11,401628414,True,0,0
+AP poll,2024,11,AP poll 2024 wk11,401635607,False,1,1
+AP poll,2024,11,AP poll 2024 wk11,401636919,False,0,0
+AP poll,2024,11,AP poll 2024 wk11,401628541,False,1,0
+AP poll,2024,11,AP poll 2024 wk11,401636921,False,1,0
+AP poll,2024,11,AP poll 2024 wk11,401628418,False,0,1
+AP poll,2024,11,AP poll 2024 wk11,401628416,False,1,1
+AP poll,2024,11,AP poll 2024 wk11,401628543,False,1,1
+AP poll,2024,11,AP poll 2024 wk11,401628413,True,1,1
+AP poll,2024,11,AP poll 2024 wk11,401628984,False,1,1
+AP poll,2024,11,AP poll 2024 wk11,401628546,False,1,1
+AP poll,2024,11,AP poll 2024 wk11,401635610,False,0,0
+AP poll,2024,11,AP poll 2024 wk11,401643752,False,1,1
+AP poll,2024,11,AP poll 2024 wk11,401636922,False,1,1
+AP poll,2024,11,AP poll 2024 wk11,401643756,False,1,1
+AP poll,2024,12,AP poll 2024 wk12,401635582,False,1,1
+AP poll,2024,12,AP poll 2024 wk12,401628419,False,1,1
+AP poll,2024,12,AP poll 2024 wk12,401628550,False,1,1
+AP poll,2024,12,AP poll 2024 wk12,401636925,False,1,1
+AP poll,2024,12,AP poll 2024 wk12,401645370,False,1,1
+AP poll,2024,12,AP poll 2024 wk12,401628420,False,0,0
+AP poll,2024,12,AP poll 2024 wk12,401628985,False,1,1
+AP poll,2024,12,AP poll 2024 wk12,401635517,False,0,0
+AP poll,2024,12,AP poll 2024 wk12,401628552,False,1,1
+AP poll,2024,12,AP poll 2024 wk12,401635580,False,1,1
+AP poll,2024,12,AP poll 2024 wk12,401628423,True,1,0
+AP poll,2024,12,AP poll 2024 wk12,401636927,False,0,0
+AP poll,2024,12,AP poll 2024 wk12,401643758,False,1,1
+AP poll,2024,12,AP poll 2024 wk12,401628421,True,0,1
+AP poll,2024,12,AP poll 2024 wk12,401628551,False,1,1
+AP poll,2024,12,AP poll 2024 wk12,401628424,False,1,1
+AP poll,2024,12,AP poll 2024 wk12,401643761,False,0,0
+AP poll,2024,12,AP poll 2024 wk12,401636924,False,0,0
+AP poll,2024,13,AP poll 2024 wk13,401643767,False,1,1
+AP poll,2024,13,AP poll 2024 wk13,401628429,False,0,0
+AP poll,2024,13,AP poll 2024 wk13,401628554,False,1,1
+AP poll,2024,13,AP poll 2024 wk13,401628555,True,1,1
+AP poll,2024,13,AP poll 2024 wk13,401635618,False,1,1
+AP poll,2024,13,AP poll 2024 wk13,401635619,False,1,1
+AP poll,2024,13,AP poll 2024 wk13,401628430,False,1,1
+AP poll,2024,13,AP poll 2024 wk13,401628435,False,1,1
+AP poll,2024,13,AP poll 2024 wk13,401628559,False,1,1
+AP poll,2024,13,AP poll 2024 wk13,401636930,True,0,0
+AP poll,2024,13,AP poll 2024 wk13,401636932,False,0,0
+AP poll,2024,13,AP poll 2024 wk13,401628436,False,1,1
+AP poll,2024,13,AP poll 2024 wk13,401628572,False,0,0
+AP poll,2024,13,AP poll 2024 wk13,401640959,True,1,1
+AP poll,2024,13,AP poll 2024 wk13,401643764,False,1,1
+AP poll,2024,13,AP poll 2024 wk13,401636936,False,1,1
+AP poll,2024,13,AP poll 2024 wk13,401628433,False,0,0
+AP poll,2024,13,AP poll 2024 wk13,401628428,False,0,0
+AP poll,2024,14,AP poll 2024 wk14,401645376,False,0,0
+AP poll,2024,14,AP poll 2024 wk14,401643769,False,1,1
+AP poll,2024,14,AP poll 2024 wk14,401636938,False,1,1
+AP poll,2024,14,AP poll 2024 wk14,401628442,False,1,1
+AP poll,2024,14,AP poll 2024 wk14,401628439,False,1,1
+AP poll,2024,14,AP poll 2024 wk14,401628444,True,0,0
+AP poll,2024,14,AP poll 2024 wk14,401628446,False,1,1
+AP poll,2024,14,AP poll 2024 wk14,401645378,False,1,1
+AP poll,2024,14,AP poll 2024 wk14,401628566,False,0,0
+AP poll,2024,14,AP poll 2024 wk14,401628563,False,1,1
+AP poll,2024,14,AP poll 2024 wk14,401636940,False,1,1
+AP poll,2024,14,AP poll 2024 wk14,401628571,False,1,1
+AP poll,2024,14,AP poll 2024 wk14,401635621,False,1,1
+AP poll,2024,14,AP poll 2024 wk14,401628565,False,1,1
+AP poll,2024,14,AP poll 2024 wk14,401628443,False,1,1
+AP poll,2024,14,AP poll 2024 wk14,401628437,False,1,1
+AP poll,2024,14,AP poll 2024 wk14,401635623,False,0,0
+AP poll,2024,14,AP poll 2024 wk14,401628564,False,1,1
+AP poll,2024,14,AP poll 2024 wk14,401628445,True,1,1
+AP poll,2024,14,AP poll 2024 wk14,401636944,False,1,0
+AP poll,2024,14,AP poll 2024 wk14,401628569,False,1,1
+AP poll,2024,14,AP poll 2024 wk14,401643772,False,1,1
+AP poll,2024,14,AP poll 2024 wk14,401636942,False,1,1
+AP poll,2024,15,AP poll 2024 wk15,401673468,True,1,1
+AP poll,2024,15,AP poll 2024 wk15,401673462,False,1,0
+AP poll,2024,15,AP poll 2024 wk15,401673465,True,1,1
+AP poll,2024,15,AP poll 2024 wk15,401673469,True,0,1
+AP poll,2024,15,AP poll 2024 wk15,401673464,True,1,1
+AP poll,2024,15,AP poll 2024 wk15,401673463,True,0,1
+AP poll,2024,16,AP poll 2024 wk16,401645383,False,0,0
+AP poll,2025,1,AP poll 2025 wk1,401756846,True,0,0
+AP poll,2025,1,AP poll 2025 wk1,401762522,False,0,0
+AP poll,2025,1,AP poll 2025 wk1,401752676,False,1,1
+AP poll,2025,1,AP poll 2025 wk1,401752677,True,0,1
+AP poll,2025,1,AP poll 2025 wk1,401752806,False,1,1
+AP poll,2025,1,AP poll 2025 wk1,401752807,False,1,1
+AP poll,2025,1,AP poll 2025 wk1,401752669,False,1,1
+AP poll,2025,1,AP poll 2025 wk1,401752665,False,0,0
+AP poll,2025,1,AP poll 2025 wk1,401752678,False,1,1
+AP poll,2025,1,AP poll 2025 wk1,401752671,True,0,0
+AP poll,2025,1,AP poll 2025 wk1,401752808,False,1,1
+AP poll,2025,1,AP poll 2025 wk1,401752672,False,1,1
+AP poll,2025,1,AP poll 2025 wk1,401752680,False,1,1
+AP poll,2025,1,AP poll 2025 wk1,401754522,True,0,0
+AP poll,2025,2,AP poll 2025 wk2,401756885,False,1,1
+AP poll,2025,2,AP poll 2025 wk2,401754525,False,0,0
+AP poll,2025,2,AP poll 2025 wk2,401752812,False,1,1
+AP poll,2025,2,AP poll 2025 wk2,401752825,False,1,0
+AP poll,2025,2,AP poll 2025 wk2,401752811,False,1,1
+AP poll,2025,2,AP poll 2025 wk2,401752822,False,1,1
+AP poll,2025,2,AP poll 2025 wk2,401752693,False,1,1
+AP poll,2025,2,AP poll 2025 wk2,401752694,False,1,1
+AP poll,2025,2,AP poll 2025 wk2,401754637,False,1,1
+AP poll,2025,2,AP poll 2025 wk2,401752686,False,1,1
+AP poll,2025,2,AP poll 2025 wk2,401752824,False,1,1
+AP poll,2025,2,AP poll 2025 wk2,401752684,False,0,0
+AP poll,2025,2,AP poll 2025 wk2,401752688,False,0,0
+AP poll,2025,2,AP poll 2025 wk2,401752690,True,0,0
+AP poll,2025,2,AP poll 2025 wk2,401752687,False,1,1
+AP poll,2025,2,AP poll 2025 wk2,401752681,False,1,1
+AP poll,2025,3,AP poll 2025 wk3,401752696,False,1,1
+AP poll,2025,3,AP poll 2025 wk3,401752839,False,1,1
+AP poll,2025,3,AP poll 2025 wk3,401752703,False,1,1
+AP poll,2025,3,AP poll 2025 wk3,401754623,False,0,0
+AP poll,2025,3,AP poll 2025 wk3,401752831,False,1,1
+AP poll,2025,3,AP poll 2025 wk3,401752697,False,1,1
+AP poll,2025,3,AP poll 2025 wk3,401752702,False,1,1
+AP poll,2025,3,AP poll 2025 wk3,401752705,True,1,1
+AP poll,2025,3,AP poll 2025 wk3,401752938,False,1,1
+AP poll,2025,3,AP poll 2025 wk3,401756890,False,1,1
+AP poll,2025,3,AP poll 2025 wk3,401752706,False,1,1
+AP poll,2025,3,AP poll 2025 wk3,401754535,True,1,1
+AP poll,2025,3,AP poll 2025 wk3,401752700,False,1,1
+AP poll,2025,3,AP poll 2025 wk3,401752829,False,1,1
+AP poll,2025,3,AP poll 2025 wk3,401752827,False,1,1
+AP poll,2025,3,AP poll 2025 wk3,401752699,False,1,1
+AP poll,2025,3,AP poll 2025 wk3,401752707,True,0,0
+AP poll,2025,3,AP poll 2025 wk3,401752704,False,0,0
+AP poll,2025,3,AP poll 2025 wk3,401756895,False,1,1
+AP poll,2025,4,AP poll 2025 wk4,401756901,True,0,1
+AP poll,2025,4,AP poll 2025 wk4,401752715,False,1,1
+AP poll,2025,4,AP poll 2025 wk4,401752841,False,1,1
+AP poll,2025,4,AP poll 2025 wk4,401752848,False,1,1
+AP poll,2025,4,AP poll 2025 wk4,401752846,False,1,1
+AP poll,2025,4,AP poll 2025 wk4,401754541,False,1,1
+AP poll,2025,4,AP poll 2025 wk4,401752711,False,1,1
+AP poll,2025,4,AP poll 2025 wk4,401752714,True,1,1
+AP poll,2025,4,AP poll 2025 wk4,401754542,False,1,1
+AP poll,2025,4,AP poll 2025 wk4,401752713,False,1,1
+AP poll,2025,4,AP poll 2025 wk4,401752709,False,1,1
+AP poll,2025,4,AP poll 2025 wk4,401752716,False,1,1
+AP poll,2025,4,AP poll 2025 wk4,401752843,True,0,1
+AP poll,2025,4,AP poll 2025 wk4,401752723,False,1,1
+AP poll,2025,4,AP poll 2025 wk4,401752847,False,1,1
+AP poll,2025,5,AP poll 2025 wk5,401754543,False,0,0
+AP poll,2025,5,AP poll 2025 wk5,401756902,False,0,0
+AP poll,2025,5,AP poll 2025 wk5,401752850,True,0,0
+AP poll,2025,5,AP poll 2025 wk5,401752717,False,1,1
+AP poll,2025,5,AP poll 2025 wk5,401754546,False,1,1
+AP poll,2025,5,AP poll 2025 wk5,401752725,False,1,1
+AP poll,2025,5,AP poll 2025 wk5,401752852,False,1,1
+AP poll,2025,5,AP poll 2025 wk5,401752724,False,1,1
+AP poll,2025,5,AP poll 2025 wk5,401752719,True,0,1
+AP poll,2025,5,AP poll 2025 wk5,401752853,False,1,1
+AP poll,2025,5,AP poll 2025 wk5,401752720,False,1,1
+AP poll,2025,5,AP poll 2025 wk5,401756904,False,1,1
+AP poll,2025,5,AP poll 2025 wk5,401752854,True,0,1
+AP poll,2025,5,AP poll 2025 wk5,401752718,True,0,0
+AP poll,2025,5,AP poll 2025 wk5,401752721,False,1,1
+AP poll,2025,5,AP poll 2025 wk5,401756903,False,1,1
+AP poll,2025,6,AP poll 2025 wk6,401756909,False,1,1
+AP poll,2025,6,AP poll 2025 wk6,401752861,False,1,1
+AP poll,2025,6,AP poll 2025 wk6,401752856,False,1,1
+AP poll,2025,6,AP poll 2025 wk6,401756912,False,0,0
+AP poll,2025,6,AP poll 2025 wk6,401752728,False,1,1
+AP poll,2025,6,AP poll 2025 wk6,401757165,False,1,1
+AP poll,2025,6,AP poll 2025 wk6,401752855,False,0,0
+AP poll,2025,6,AP poll 2025 wk6,401754554,False,1,0
+AP poll,2025,6,AP poll 2025 wk6,401752726,True,1,1
+AP poll,2025,6,AP poll 2025 wk6,401752727,False,0,0
+AP poll,2025,6,AP poll 2025 wk6,401752729,False,1,1
+AP poll,2025,6,AP poll 2025 wk6,401756913,False,1,1
+AP poll,2025,6,AP poll 2025 wk6,401754553,True,1,1
+AP poll,2025,6,AP poll 2025 wk6,401752859,False,1,1
+AP poll,2025,6,AP poll 2025 wk6,401752730,False,1,1
+AP poll,2025,7,AP poll 2025 wk7,401762481,False,1,0
+AP poll,2025,7,AP poll 2025 wk7,401752734,True,1,1
+AP poll,2025,7,AP poll 2025 wk7,401752865,True,1,1
+AP poll,2025,7,AP poll 2025 wk7,401754559,False,0,0
+AP poll,2025,7,AP poll 2025 wk7,401752733,False,1,1
+AP poll,2025,7,AP poll 2025 wk7,401752870,True,0,0
+AP poll,2025,7,AP poll 2025 wk7,401754562,False,1,1
+AP poll,2025,7,AP poll 2025 wk7,401754560,False,1,1
+AP poll,2025,7,AP poll 2025 wk7,401756918,False,0,0
+AP poll,2025,7,AP poll 2025 wk7,401752736,False,0,1
+AP poll,2025,7,AP poll 2025 wk7,401752735,False,1,1
+AP poll,2025,7,AP poll 2025 wk7,401752737,False,1,1
+AP poll,2025,7,AP poll 2025 wk7,401756921,False,1,1
+AP poll,2025,7,AP poll 2025 wk7,401752731,False,1,1
+AP poll,2025,7,AP poll 2025 wk7,401752868,False,0,0
+AP poll,2025,7,AP poll 2025 wk7,401752732,False,1,1
+AP poll,2025,7,AP poll 2025 wk7,401756916,False,1,1
+AP poll,2025,7,AP poll 2025 wk7,401756922,False,0,0
+AP poll,2025,8,AP poll 2025 wk8,401754564,False,0,0
+AP poll,2025,8,AP poll 2025 wk8,401752872,False,0,0
+AP poll,2025,8,AP poll 2025 wk8,401754566,False,1,1
+AP poll,2025,8,AP poll 2025 wk8,401752745,True,0,0
+AP poll,2025,8,AP poll 2025 wk8,401752744,False,1,1
+AP poll,2025,8,AP poll 2025 wk8,401752877,False,1,1
+AP poll,2025,8,AP poll 2025 wk8,401752742,True,0,1
+AP poll,2025,8,AP poll 2025 wk8,401752878,False,1,1
+AP poll,2025,8,AP poll 2025 wk8,401752739,False,1,1
+AP poll,2025,8,AP poll 2025 wk8,401762487,False,0,0
+AP poll,2025,8,AP poll 2025 wk8,401756923,False,0,0
+AP poll,2025,8,AP poll 2025 wk8,401752876,False,1,1
+AP poll,2025,8,AP poll 2025 wk8,401752951,False,1,1
+AP poll,2025,8,AP poll 2025 wk8,401752743,False,1,1
+AP poll,2025,8,AP poll 2025 wk8,401752738,True,1,1
+AP poll,2025,8,AP poll 2025 wk8,401752871,True,1,1
+AP poll,2025,8,AP poll 2025 wk8,401762490,False,1,1
+AP poll,2025,8,AP poll 2025 wk8,401752740,False,1,1
+AP poll,2025,8,AP poll 2025 wk8,401756924,True,1,1
+AP poll,2025,8,AP poll 2025 wk8,401756926,False,1,1
+AP poll,2025,9,AP poll 2025 wk9,401754573,False,1,1
+AP poll,2025,9,AP poll 2025 wk9,401762494,False,0,1
+AP poll,2025,9,AP poll 2025 wk9,401752885,False,1,1
+AP poll,2025,9,AP poll 2025 wk9,401754571,False,1,1
+AP poll,2025,9,AP poll 2025 wk9,401752750,True,1,1
+AP poll,2025,9,AP poll 2025 wk9,401752752,True,1,0
+AP poll,2025,9,AP poll 2025 wk9,401752751,False,1,1
+AP poll,2025,9,AP poll 2025 wk9,401756931,False,1,1
+AP poll,2025,9,AP poll 2025 wk9,401752880,False,0,1
+AP poll,2025,9,AP poll 2025 wk9,401756933,False,1,1
+AP poll,2025,9,AP poll 2025 wk9,401756930,False,1,0
+AP poll,2025,9,AP poll 2025 wk9,401752749,False,1,1
+AP poll,2025,9,AP poll 2025 wk9,401752886,False,1,1
+AP poll,2025,9,AP poll 2025 wk9,401754572,False,1,1
+AP poll,2025,9,AP poll 2025 wk9,401752748,True,1,1
+AP poll,2025,9,AP poll 2025 wk9,401754570,False,1,1
+AP poll,2025,9,AP poll 2025 wk9,401752881,False,1,1
+AP poll,2025,9,AP poll 2025 wk9,401752747,False,1,1
+AP poll,2025,9,AP poll 2025 wk9,401756929,False,0,0
+AP poll,2025,10,AP poll 2025 wk10,401762497,False,1,1
+AP poll,2025,10,AP poll 2025 wk10,401752758,True,0,1
+AP poll,2025,10,AP poll 2025 wk10,401752889,False,1,1
+AP poll,2025,10,AP poll 2025 wk10,401754581,False,0,0
+AP poll,2025,10,AP poll 2025 wk10,401756938,False,0,0
+AP poll,2025,10,AP poll 2025 wk10,401754580,False,1,1
+AP poll,2025,10,AP poll 2025 wk10,401752887,False,1,1
+AP poll,2025,10,AP poll 2025 wk10,401756941,False,1,1
+AP poll,2025,10,AP poll 2025 wk10,401752755,False,1,1
+AP poll,2025,10,AP poll 2025 wk10,401754583,False,1,1
+AP poll,2025,10,AP poll 2025 wk10,401754576,False,1,1
+AP poll,2025,10,AP poll 2025 wk10,401752890,False,1,1
+AP poll,2025,10,AP poll 2025 wk10,401752756,False,1,1
+AP poll,2025,10,AP poll 2025 wk10,401752892,False,1,1
+AP poll,2025,10,AP poll 2025 wk10,401752757,True,0,0
+AP poll,2025,10,AP poll 2025 wk10,401754579,False,0,0
+AP poll,2025,10,AP poll 2025 wk10,401756942,True,0,1
+AP poll,2025,11,AP poll 2025 wk11,401762501,False,0,0
+AP poll,2025,11,AP poll 2025 wk11,401752896,False,1,1
+AP poll,2025,11,AP poll 2025 wk11,401752893,False,1,1
+AP poll,2025,11,AP poll 2025 wk11,401756945,True,0,1
+AP poll,2025,11,AP poll 2025 wk11,401752762,False,1,1
+AP poll,2025,11,AP poll 2025 wk11,401752897,False,1,1
+AP poll,2025,11,AP poll 2025 wk11,401752763,True,1,1
+AP poll,2025,11,AP poll 2025 wk11,401752898,False,1,1
+AP poll,2025,11,AP poll 2025 wk11,401754587,False,1,1
+AP poll,2025,11,AP poll 2025 wk11,401752764,False,1,1
+AP poll,2025,11,AP poll 2025 wk11,401752899,False,0,0
+AP poll,2025,11,AP poll 2025 wk11,401754585,False,0,0
+AP poll,2025,11,AP poll 2025 wk11,401754589,False,0,0
+AP poll,2025,11,AP poll 2025 wk11,401757166,False,1,1
+AP poll,2025,11,AP poll 2025 wk11,401752759,False,1,1
+AP poll,2025,12,AP poll 2025 wk12,401754591,False,0,1
+AP poll,2025,12,AP poll 2025 wk12,401752904,False,1,1
+AP poll,2025,12,AP poll 2025 wk12,401754597,True,1,1
+AP poll,2025,12,AP poll 2025 wk12,401752901,False,1,1
+AP poll,2025,12,AP poll 2025 wk12,401752905,False,1,1
+AP poll,2025,12,AP poll 2025 wk12,401756951,False,0,0
+AP poll,2025,12,AP poll 2025 wk12,401752772,False,1,1
+AP poll,2025,12,AP poll 2025 wk12,401762510,False,0,1
+AP poll,2025,12,AP poll 2025 wk12,401752907,False,1,1
+AP poll,2025,12,AP poll 2025 wk12,401752765,True,0,0
+AP poll,2025,12,AP poll 2025 wk12,401754595,False,1,1
+AP poll,2025,12,AP poll 2025 wk12,401761652,False,1,1
+AP poll,2025,12,AP poll 2025 wk12,401754592,False,1,1
+AP poll,2025,12,AP poll 2025 wk12,401754593,False,1,0
+AP poll,2025,12,AP poll 2025 wk12,401756953,False,1,1
+AP poll,2025,12,AP poll 2025 wk12,401752771,False,1,1
+AP poll,2025,12,AP poll 2025 wk12,401752769,False,1,1
+AP poll,2025,12,AP poll 2025 wk12,401756949,False,1,1
+AP poll,2025,12,AP poll 2025 wk12,401752766,True,1,1
+AP poll,2025,12,AP poll 2025 wk12,401752900,False,1,1
+AP poll,2025,12,AP poll 2025 wk12,401756950,False,1,1
+AP poll,2025,13,AP poll 2025 wk13,401752912,False,1,1
+AP poll,2025,13,AP poll 2025 wk13,401752778,True,1,1
+AP poll,2025,13,AP poll 2025 wk13,401754603,False,1,1
+AP poll,2025,13,AP poll 2025 wk13,401752776,False,1,1
+AP poll,2025,13,AP poll 2025 wk13,401752954,False,1,1
+AP poll,2025,13,AP poll 2025 wk13,401752911,True,1,1
+AP poll,2025,13,AP poll 2025 wk13,401752780,False,1,1
+AP poll,2025,13,AP poll 2025 wk13,401754604,False,1,1
+AP poll,2025,13,AP poll 2025 wk13,401752782,False,1,1
+AP poll,2025,13,AP poll 2025 wk13,401762515,False,1,1
+AP poll,2025,13,AP poll 2025 wk13,401756957,False,0,1
+AP poll,2025,13,AP poll 2025 wk13,401756960,False,1,1
+AP poll,2025,13,AP poll 2025 wk13,401752914,False,1,1
+AP poll,2025,13,AP poll 2025 wk13,401754601,False,0,0
+AP poll,2025,13,AP poll 2025 wk13,401752775,False,1,1
+AP poll,2025,13,AP poll 2025 wk13,401762514,False,1,1
+AP poll,2025,13,AP poll 2025 wk13,401756955,False,1,1
+AP poll,2025,14,AP poll 2025 wk14,401752788,False,1,1
+AP poll,2025,14,AP poll 2025 wk14,401756964,False,1,1
+AP poll,2025,14,AP poll 2025 wk14,401752786,True,1,1
+AP poll,2025,14,AP poll 2025 wk14,401762442,False,1,1
+AP poll,2025,14,AP poll 2025 wk14,401752792,True,0,0
+AP poll,2025,14,AP poll 2025 wk14,401752924,False,1,1
+AP poll,2025,14,AP poll 2025 wk14,401754611,True,1,1
+AP poll,2025,14,AP poll 2025 wk14,401752921,True,1,1
+AP poll,2025,14,AP poll 2025 wk14,401756968,False,1,1
+AP poll,2025,14,AP poll 2025 wk14,401756963,False,1,1
+AP poll,2025,14,AP poll 2025 wk14,401752791,True,1,0
+AP poll,2025,14,AP poll 2025 wk14,401752789,False,1,1
+AP poll,2025,14,AP poll 2025 wk14,401752917,False,1,1
+AP poll,2025,14,AP poll 2025 wk14,401761662,False,1,1
+AP poll,2025,14,AP poll 2025 wk14,401754613,False,1,1
+AP poll,2025,14,AP poll 2025 wk14,401752919,False,1,1
+AP poll,2025,14,AP poll 2025 wk14,401752784,False,1,1
+AP poll,2025,14,AP poll 2025 wk14,401762518,False,1,1
+AP poll,2025,14,AP poll 2025 wk14,401754609,False,0,0
+AP poll,2025,14,AP poll 2025 wk14,401754614,False,1,1
+AP poll,2025,15,AP poll 2025 wk15,401777352,False,1,1
+AP poll,2025,15,AP poll 2025 wk15,401777324,True,0,1
+AP poll,2025,15,AP poll 2025 wk15,401777327,True,1,1
+AP poll,2025,15,AP poll 2025 wk15,401777351,True,1,1
+AP poll,2025,15,AP poll 2025 wk15,401777353,True,0,0
+AP poll,2025,15,AP poll 2025 wk15,401777328,False,0,1
+AP poll,2025,16,AP poll 2025 wk16,401762521,False,1,1
+Committee,2016,10,Committee 2016 wk10,400869321,False,1,1
+Committee,2016,10,Committee 2016 wk10,400869593,False,1,1
+Committee,2016,10,Committee 2016 wk10,400869150,False,1,0
+Committee,2016,10,Committee 2016 wk10,400869236,False,1,1
+Committee,2016,10,Committee 2016 wk10,400869042,False,1,1
+Committee,2016,10,Committee 2016 wk10,400869476,False,1,1
+Committee,2016,10,Committee 2016 wk10,400869046,False,0,0
+Committee,2016,10,Committee 2016 wk10,400869687,False,1,1
+Committee,2016,10,Committee 2016 wk10,400869480,False,1,1
+Committee,2016,10,Committee 2016 wk10,400869610,False,1,1
+Committee,2016,10,Committee 2016 wk10,400868882,False,0,0
+Committee,2016,10,Committee 2016 wk10,400869477,False,1,1
+Committee,2016,10,Committee 2016 wk10,400869685,False,1,1
+Committee,2016,10,Committee 2016 wk10,400869041,False,0,0
+Committee,2016,10,Committee 2016 wk10,400869478,False,1,1
+Committee,2016,10,Committee 2016 wk10,400869151,False,1,1
+Committee,2016,10,Committee 2016 wk10,400869479,False,1,1
+Committee,2016,10,Committee 2016 wk10,400869602,False,1,1
+Committee,2016,10,Committee 2016 wk10,400869688,False,1,0
+Committee,2016,10,Committee 2016 wk10,400869647,True,1,1
+Committee,2016,10,Committee 2016 wk10,400869044,True,1,1
+Committee,2016,10,Committee 2016 wk10,400869154,False,1,1
+Committee,2016,11,Committee 2016 wk11,400869326,False,1,1
+Committee,2016,11,Committee 2016 wk11,400869483,False,0,0
+Committee,2016,11,Committee 2016 wk11,400869155,False,1,1
+Committee,2016,11,Committee 2016 wk11,400869484,False,1,1
+Committee,2016,11,Committee 2016 wk11,400869631,False,1,1
+Committee,2016,11,Committee 2016 wk11,400868883,False,1,1
+Committee,2016,11,Committee 2016 wk11,400869049,False,1,1
+Committee,2016,11,Committee 2016 wk11,400869689,False,1,1
+Committee,2016,11,Committee 2016 wk11,400869052,False,0,0
+Committee,2016,11,Committee 2016 wk11,400869693,False,1,1
+Committee,2016,11,Committee 2016 wk11,400869486,False,0,0
+Committee,2016,11,Committee 2016 wk11,400869622,False,1,1
+Committee,2016,11,Committee 2016 wk11,400869485,False,0,0
+Committee,2016,11,Committee 2016 wk11,400869648,False,1,1
+Committee,2016,11,Committee 2016 wk11,400869242,False,1,1
+Committee,2016,11,Committee 2016 wk11,400869487,False,1,1
+Committee,2016,11,Committee 2016 wk11,400869050,True,1,1
+Committee,2016,11,Committee 2016 wk11,400869691,False,1,0
+Committee,2016,11,Committee 2016 wk11,400869157,True,0,0
+Committee,2016,11,Committee 2016 wk11,400869055,False,0,1
+Committee,2016,11,Committee 2016 wk11,400869690,False,0,0
+Committee,2016,11,Committee 2016 wk11,400869156,False,1,1
+Committee,2016,11,Committee 2016 wk11,400869160,False,1,1
+Committee,2016,12,Committee 2016 wk12,400869562,False,0,0
+Committee,2016,12,Committee 2016 wk12,400869246,False,1,1
+Committee,2016,12,Committee 2016 wk12,400869065,False,1,1
+Committee,2016,12,Committee 2016 wk12,400869697,False,1,1
+Committee,2016,12,Committee 2016 wk12,400869623,False,1,1
+Committee,2016,12,Committee 2016 wk12,400869649,False,1,1
+Committee,2016,12,Committee 2016 wk12,400869698,False,1,1
+Committee,2016,12,Committee 2016 wk12,400922862,True,0,0
+Committee,2016,12,Committee 2016 wk12,400869165,False,0,0
+Committee,2016,12,Committee 2016 wk12,400869695,False,1,1
+Committee,2016,12,Committee 2016 wk12,400869334,False,1,1
+Committee,2016,12,Committee 2016 wk12,400869493,False,1,1
+Committee,2016,12,Committee 2016 wk12,400869064,False,1,1
+Committee,2016,12,Committee 2016 wk12,400869166,False,1,1
+Committee,2016,12,Committee 2016 wk12,400869491,False,1,1
+Committee,2016,12,Committee 2016 wk12,400869162,False,1,1
+Committee,2016,12,Committee 2016 wk12,400869641,False,1,1
+Committee,2016,12,Committee 2016 wk12,400869617,True,1,1
+Committee,2016,12,Committee 2016 wk12,400869163,False,1,1
+Committee,2016,13,Committee 2016 wk13,400869568,False,0,0
+Committee,2016,13,Committee 2016 wk13,400869699,False,0,0
+Committee,2016,13,Committee 2016 wk13,400869252,False,0,0
+Committee,2016,13,Committee 2016 wk13,400869168,True,1,1
+Committee,2016,13,Committee 2016 wk13,400869340,False,1,1
+Committee,2016,13,Committee 2016 wk13,400869071,False,0,0
+Committee,2016,13,Committee 2016 wk13,400869650,True,1,1
+Committee,2016,13,Committee 2016 wk13,400868956,False,1,1
+Committee,2016,13,Committee 2016 wk13,400869702,False,1,1
+Committee,2016,13,Committee 2016 wk13,400869703,False,1,1
+Committee,2016,13,Committee 2016 wk13,400869596,False,1,1
+Committee,2016,13,Committee 2016 wk13,400869572,False,1,1
+Committee,2016,13,Committee 2016 wk13,400869068,True,1,1
+Committee,2016,13,Committee 2016 wk13,400869170,True,1,1
+Committee,2016,13,Committee 2016 wk13,400869074,False,1,1
+Committee,2016,13,Committee 2016 wk13,400869075,False,0,0
+Committee,2016,13,Committee 2016 wk13,400869172,False,1,1
+Committee,2016,13,Committee 2016 wk13,400869069,True,1,1
+Committee,2016,14,Committee 2016 wk14,400926941,False,1,1
+Committee,2016,14,Committee 2016 wk14,400926942,True,1,1
+Committee,2016,14,Committee 2016 wk14,400926947,False,0,0
+Committee,2016,14,Committee 2016 wk14,400869618,True,1,1
+Committee,2016,14,Committee 2016 wk14,400868886,False,1,1
+Committee,2016,14,Committee 2016 wk14,400926943,True,1,1
+Committee,2016,14,Committee 2016 wk14,400926944,True,1,1
+Committee,2016,14,Committee 2016 wk14,400926946,True,0,0
+Committee,2017,10,Committee 2017 wk10,400941835,False,1,1
+Committee,2017,10,Committee 2017 wk10,400933908,False,1,1
+Committee,2017,10,Committee 2017 wk10,400935396,False,1,1
+Committee,2017,10,Committee 2017 wk10,400933911,False,1,1
+Committee,2017,10,Committee 2017 wk10,400935399,True,0,0
+Committee,2017,10,Committee 2017 wk10,400934580,False,1,1
+Committee,2017,10,Committee 2017 wk10,400935397,False,0,0
+Committee,2017,10,Committee 2017 wk10,400935315,True,0,0
+Committee,2017,10,Committee 2017 wk10,400937510,True,1,1
+Committee,2017,10,Committee 2017 wk10,400933906,False,1,1
+Committee,2017,10,Committee 2017 wk10,400934542,False,0,1
+Committee,2017,10,Committee 2017 wk10,400934544,True,1,1
+Committee,2017,10,Committee 2017 wk10,400941836,False,1,1
+Committee,2017,10,Committee 2017 wk10,400934545,False,1,1
+Committee,2017,10,Committee 2017 wk10,400933904,True,1,1
+Committee,2017,10,Committee 2017 wk10,400937513,True,1,0
+Committee,2017,10,Committee 2017 wk10,400935313,False,1,1
+Committee,2017,10,Committee 2017 wk10,400935311,True,1,1
+Committee,2017,11,Committee 2017 wk11,400935316,False,0,0
+Committee,2017,11,Committee 2017 wk11,400935407,True,0,1
+Committee,2017,11,Committee 2017 wk11,400937515,False,1,1
+Committee,2017,11,Committee 2017 wk11,400933914,False,1,1
+Committee,2017,11,Committee 2017 wk11,400935408,False,1,1
+Committee,2017,11,Committee 2017 wk11,400934548,True,1,1
+Committee,2017,11,Committee 2017 wk11,400941842,False,1,1
+Committee,2017,11,Committee 2017 wk11,400937517,False,0,0
+Committee,2017,11,Committee 2017 wk11,400935409,True,1,1
+Committee,2017,11,Committee 2017 wk11,400937516,False,1,1
+Committee,2017,11,Committee 2017 wk11,400933913,True,0,0
+Committee,2017,11,Committee 2017 wk11,400935319,False,1,1
+Committee,2017,11,Committee 2017 wk11,400935320,False,1,1
+Committee,2017,11,Committee 2017 wk11,400935406,False,1,1
+Committee,2017,11,Committee 2017 wk11,400933916,True,1,1
+Committee,2017,11,Committee 2017 wk11,400934581,True,0,1
+Committee,2017,11,Committee 2017 wk11,400934550,True,1,1
+Committee,2017,12,Committee 2017 wk12,400941847,False,1,1
+Committee,2017,12,Committee 2017 wk12,400935416,True,1,1
+Committee,2017,12,Committee 2017 wk12,400941844,False,1,1
+Committee,2017,12,Committee 2017 wk12,400935413,False,1,1
+Committee,2017,12,Committee 2017 wk12,400937525,False,1,1
+Committee,2017,12,Committee 2017 wk12,400933922,False,1,1
+Committee,2017,12,Committee 2017 wk12,400934555,False,1,1
+Committee,2017,12,Committee 2017 wk12,400933923,False,1,1
+Committee,2017,12,Committee 2017 wk12,400934552,False,0,0
+Committee,2017,12,Committee 2017 wk12,400935414,False,1,1
+Committee,2017,12,Committee 2017 wk12,400934582,False,1,1
+Committee,2017,12,Committee 2017 wk12,400934553,False,1,1
+Committee,2017,12,Committee 2017 wk12,400933925,False,1,1
+Committee,2017,12,Committee 2017 wk12,400935415,False,1,1
+Committee,2017,12,Committee 2017 wk12,400935412,False,1,1
+Committee,2017,12,Committee 2017 wk12,400933928,False,1,1
+Committee,2017,12,Committee 2017 wk12,400937527,False,0,0
+Committee,2017,12,Committee 2017 wk12,400935325,False,1,1
+Committee,2017,12,Committee 2017 wk12,400935323,False,1,1
+Committee,2017,12,Committee 2017 wk12,400945300,False,1,1
+Committee,2017,12,Committee 2017 wk12,400935324,False,1,1
+Committee,2017,13,Committee 2017 wk13,400933930,False,0,0
+Committee,2017,13,Committee 2017 wk13,400934556,False,1,1
+Committee,2017,13,Committee 2017 wk13,400937529,False,0,0
+Committee,2017,13,Committee 2017 wk13,400941849,False,1,0
+Committee,2017,13,Committee 2017 wk13,400937530,False,1,1
+Committee,2017,13,Committee 2017 wk13,400941852,False,1,1
+Committee,2017,13,Committee 2017 wk13,400935420,False,1,1
+Committee,2017,13,Committee 2017 wk13,400934559,False,1,1
+Committee,2017,13,Committee 2017 wk13,400933934,False,1,1
+Committee,2017,13,Committee 2017 wk13,400945307,False,0,0
+Committee,2017,13,Committee 2017 wk13,400935419,False,1,1
+Committee,2017,13,Committee 2017 wk13,400935421,False,1,1
+Committee,2017,13,Committee 2017 wk13,400933932,True,0,0
+Committee,2017,13,Committee 2017 wk13,400934560,False,1,1
+Committee,2017,13,Committee 2017 wk13,400935423,False,1,1
+Committee,2017,13,Committee 2017 wk13,400935418,False,1,1
+Committee,2017,13,Committee 2017 wk13,400933937,True,1,1
+Committee,2017,13,Committee 2017 wk13,400933936,False,1,1
+Committee,2017,13,Committee 2017 wk13,400934583,True,0,0
+Committee,2017,13,Committee 2017 wk13,400935330,True,0,1
+Committee,2017,14,Committee 2017 wk14,400955149,True,1,1
+Committee,2017,14,Committee 2017 wk14,400955151,True,1,1
+Committee,2017,14,Committee 2017 wk14,400955157,True,1,1
+Committee,2017,14,Committee 2017 wk14,400955153,True,0,0
+Committee,2017,14,Committee 2017 wk14,400955154,False,0,1
+Committee,2017,14,Committee 2017 wk14,400955156,True,0,1
+Committee,2017,14,Committee 2017 wk14,400955155,True,1,1
+Committee,2018,10,Committee 2018 wk10,401019517,False,1,1
+Committee,2018,10,Committee 2018 wk10,401013160,False,0,0
+Committee,2018,10,Committee 2018 wk10,401013162,False,1,1
+Committee,2018,10,Committee 2018 wk10,401013166,False,1,1
+Committee,2018,10,Committee 2018 wk10,401013341,False,1,1
+Committee,2018,10,Committee 2018 wk10,401012324,False,0,1
+Committee,2018,10,Committee 2018 wk10,401013045,False,1,1
+Committee,2018,10,Committee 2018 wk10,401013164,False,1,1
+Committee,2018,10,Committee 2018 wk10,401012869,False,0,0
+Committee,2018,10,Committee 2018 wk10,401013188,True,1,0
+Committee,2018,10,Committee 2018 wk10,401012326,True,1,1
+Committee,2018,10,Committee 2018 wk10,401013161,False,1,0
+Committee,2018,10,Committee 2018 wk10,401012894,True,1,1
+Committee,2018,10,Committee 2018 wk10,401012325,False,0,0
+Committee,2018,10,Committee 2018 wk10,401012781,False,0,0
+Committee,2018,10,Committee 2018 wk10,401013345,False,1,1
+Committee,2018,10,Committee 2018 wk10,401012329,False,1,1
+Committee,2018,10,Committee 2018 wk10,401013069,False,1,1
+Committee,2018,10,Committee 2018 wk10,401012327,True,1,1
+Committee,2018,10,Committee 2018 wk10,401022553,False,1,1
+Committee,2018,10,Committee 2018 wk10,401012785,False,1,1
+Committee,2018,11,Committee 2018 wk11,401013167,False,0,0
+Committee,2018,11,Committee 2018 wk11,401013168,False,1,1
+Committee,2018,11,Committee 2018 wk11,401022556,False,0,1
+Committee,2018,11,Committee 2018 wk11,401013077,False,1,1
+Committee,2018,11,Committee 2018 wk11,401012886,True,1,1
+Committee,2018,11,Committee 2018 wk11,401012333,False,1,1
+Committee,2018,11,Committee 2018 wk11,401013351,False,1,0
+Committee,2018,11,Committee 2018 wk11,401019523,False,1,1
+Committee,2018,11,Committee 2018 wk11,401012848,False,1,1
+Committee,2018,11,Committee 2018 wk11,401012331,True,1,1
+Committee,2018,11,Committee 2018 wk11,401012336,False,0,0
+Committee,2018,11,Committee 2018 wk11,401013070,False,1,1
+Committee,2018,11,Committee 2018 wk11,401012788,False,1,1
+Committee,2018,11,Committee 2018 wk11,401013035,False,1,1
+Committee,2018,11,Committee 2018 wk11,401012870,False,0,0
+Committee,2018,11,Committee 2018 wk11,401012334,True,1,1
+Committee,2018,11,Committee 2018 wk11,401013321,False,1,1
+Committee,2018,11,Committee 2018 wk11,401012332,False,1,1
+Committee,2018,11,Committee 2018 wk11,401013171,False,1,1
+Committee,2018,11,Committee 2018 wk11,401013169,True,1,1
+Committee,2018,12,Committee 2018 wk12,401022560,False,1,1
+Committee,2018,12,Committee 2018 wk12,401012344,False,1,1
+Committee,2018,12,Committee 2018 wk12,401012849,False,1,1
+Committee,2018,12,Committee 2018 wk12,401012878,False,1,1
+Committee,2018,12,Committee 2018 wk12,401012342,False,1,1
+Committee,2018,12,Committee 2018 wk12,401013334,False,1,1
+Committee,2018,12,Committee 2018 wk12,401012792,False,1,1
+Committee,2018,12,Committee 2018 wk12,401022561,False,1,1
+Committee,2018,12,Committee 2018 wk12,401013182,True,1,1
+Committee,2018,12,Committee 2018 wk12,401013175,False,0,0
+Committee,2018,12,Committee 2018 wk12,401013327,False,0,0
+Committee,2018,12,Committee 2018 wk12,401012860,False,1,1
+Committee,2018,12,Committee 2018 wk12,401012341,False,1,1
+Committee,2018,12,Committee 2018 wk12,401012794,False,1,1
+Committee,2018,12,Committee 2018 wk12,401013176,False,1,1
+Committee,2018,12,Committee 2018 wk12,401013055,False,1,1
+Committee,2018,12,Committee 2018 wk12,401012343,False,1,1
+Committee,2018,12,Committee 2018 wk12,401019531,True,1,1
+Committee,2018,12,Committee 2018 wk12,401013046,True,1,0
+Committee,2018,12,Committee 2018 wk12,401012795,False,1,1
+Committee,2018,13,Committee 2018 wk13,401012349,False,1,1
+Committee,2018,13,Committee 2018 wk13,401013056,False,1,1
+Committee,2018,13,Committee 2018 wk13,401019535,False,1,1
+Committee,2018,13,Committee 2018 wk13,401013071,True,1,1
+Committee,2018,13,Committee 2018 wk13,401012798,True,0,0
+Committee,2018,13,Committee 2018 wk13,401012895,True,0,0
+Committee,2018,13,Committee 2018 wk13,401013184,False,1,0
+Committee,2018,13,Committee 2018 wk13,401012351,False,1,1
+Committee,2018,13,Committee 2018 wk13,401012352,False,1,1
+Committee,2018,13,Committee 2018 wk13,401012815,False,1,1
+Committee,2018,13,Committee 2018 wk13,401013186,False,0,1
+Committee,2018,13,Committee 2018 wk13,401012879,False,1,1
+Committee,2018,13,Committee 2018 wk13,401012350,False,1,1
+Committee,2018,13,Committee 2018 wk13,401013047,False,1,1
+Committee,2018,13,Committee 2018 wk13,401012353,False,1,1
+Committee,2018,13,Committee 2018 wk13,401012355,False,1,1
+Committee,2018,13,Committee 2018 wk13,401012356,True,0,0
+Committee,2018,13,Committee 2018 wk13,401012800,False,1,1
+Committee,2018,13,Committee 2018 wk13,401012802,False,1,1
+Committee,2018,13,Committee 2018 wk13,401022566,True,0,1
+Committee,2018,14,Committee 2018 wk14,401056704,True,1,1
+Committee,2018,14,Committee 2018 wk14,401056698,True,1,1
+Committee,2018,14,Committee 2018 wk14,401056699,False,1,1
+Committee,2018,14,Committee 2018 wk14,401056705,True,1,1
+Committee,2018,14,Committee 2018 wk14,401056700,True,0,0
+Committee,2018,14,Committee 2018 wk14,401056697,False,1,1
+Committee,2018,14,Committee 2018 wk14,401056702,True,1,1
+Committee,2019,11,Committee 2019 wk11,401110844,False,1,1
+Committee,2019,11,Committee 2019 wk11,401112209,False,1,1
+Committee,2019,11,Committee 2019 wk11,401112081,False,1,1
+Committee,2019,11,Committee 2019 wk11,401117902,False,1,1
+Committee,2019,11,Committee 2019 wk11,401112235,True,0,0
+Committee,2019,11,Committee 2019 wk11,401112111,False,0,1
+Committee,2019,11,Committee 2019 wk11,401117901,False,1,1
+Committee,2019,11,Committee 2019 wk11,401112506,False,0,0
+Committee,2019,11,Committee 2019 wk11,401110842,True,1,0
+Committee,2019,11,Committee 2019 wk11,401112198,True,1,1
+Committee,2019,11,Committee 2019 wk11,401110845,False,1,1
+Committee,2019,11,Committee 2019 wk11,401111654,False,1,1
+Committee,2019,11,Committee 2019 wk11,401112503,False,1,1
+Committee,2019,11,Committee 2019 wk11,401112092,False,1,1
+Committee,2019,11,Committee 2019 wk11,401117541,False,1,1
+Committee,2019,12,Committee 2019 wk12,401110852,False,1,1
+Committee,2019,12,Committee 2019 wk12,401112244,False,1,1
+Committee,2019,12,Committee 2019 wk12,401112105,False,1,1
+Committee,2019,12,Committee 2019 wk12,401112166,False,1,1
+Committee,2019,12,Committee 2019 wk12,401112219,False,1,1
+Committee,2019,12,Committee 2019 wk12,401110851,False,1,1
+Committee,2019,12,Committee 2019 wk12,401114338,True,1,1
+Committee,2019,12,Committee 2019 wk12,401117904,False,1,1
+Committee,2019,12,Committee 2019 wk12,401110849,True,1,1
+Committee,2019,12,Committee 2019 wk12,401112093,False,0,0
+Committee,2019,12,Committee 2019 wk12,401112112,False,0,0
+Committee,2019,12,Committee 2019 wk12,401112255,False,1,1
+Committee,2019,12,Committee 2019 wk12,401112508,False,1,1
+Committee,2019,12,Committee 2019 wk12,401112199,True,0,0
+Committee,2019,12,Committee 2019 wk12,401117903,False,1,1
+Committee,2019,12,Committee 2019 wk12,401110850,False,1,1
+Committee,2019,12,Committee 2019 wk12,401112082,True,1,1
+Committee,2019,12,Committee 2019 wk12,401121968,False,1,1
+Committee,2019,12,Committee 2019 wk12,401114216,False,1,1
+Committee,2019,12,Committee 2019 wk12,401117545,False,1,1
+Committee,2019,12,Committee 2019 wk12,401114172,False,1,1
+Committee,2019,13,Committee 2019 wk13,401112094,False,1,1
+Committee,2019,13,Committee 2019 wk13,401112128,False,1,1
+Committee,2019,13,Committee 2019 wk13,401112236,False,1,1
+Committee,2019,13,Committee 2019 wk13,401112155,False,1,1
+Committee,2019,13,Committee 2019 wk13,401112256,True,1,1
+Committee,2019,13,Committee 2019 wk13,401112514,False,1,1
+Committee,2019,13,Committee 2019 wk13,401121973,False,1,1
+Committee,2019,13,Committee 2019 wk13,401114217,False,1,1
+Committee,2019,13,Committee 2019 wk13,401112083,False,1,1
+Committee,2019,13,Committee 2019 wk13,401112167,False,1,1
+Committee,2019,13,Committee 2019 wk13,401110857,False,1,1
+Committee,2019,13,Committee 2019 wk13,401117911,False,0,0
+Committee,2019,13,Committee 2019 wk13,401112263,False,1,1
+Committee,2019,13,Committee 2019 wk13,401117909,False,1,1
+Committee,2019,13,Committee 2019 wk13,401117907,False,1,1
+Committee,2019,13,Committee 2019 wk13,401110859,False,1,1
+Committee,2019,13,Committee 2019 wk13,401114162,False,0,0
+Committee,2019,13,Committee 2019 wk13,401112120,False,1,1
+Committee,2019,13,Committee 2019 wk13,401114173,False,1,1
+Committee,2019,13,Committee 2019 wk13,401117549,False,1,1
+Committee,2019,15,Committee 2019 wk15,401132973,True,0,0
+Committee,2019,15,Committee 2019 wk15,401132984,False,1,1
+Committee,2019,15,Committee 2019 wk15,401132974,True,1,1
+Committee,2019,15,Committee 2019 wk15,401132976,True,1,1
+Committee,2019,15,Committee 2019 wk15,401132979,False,1,1
+Committee,2019,15,Committee 2019 wk15,401132981,True,1,1
+Committee,2019,15,Committee 2019 wk15,401132975,True,1,1
+Committee,2019,15,Committee 2019 wk15,401132983,True,1,1
+Committee,2019,15,Committee 2019 wk15,401114335,False,1,1
+Committee,2021,10,Committee 2021 wk10,401282682,False,0,0
+Committee,2021,10,Committee 2021 wk10,401282678,False,1,1
+Committee,2021,10,Committee 2021 wk10,401282122,False,1,1
+Committee,2021,10,Committee 2021 wk10,401282799,False,1,1
+Committee,2021,10,Committee 2021 wk10,401282720,False,0,0
+Committee,2021,10,Committee 2021 wk10,401282124,False,1,1
+Committee,2021,10,Committee 2021 wk10,401282710,False,1,1
+Committee,2021,10,Committee 2021 wk10,401282787,False,0,0
+Committee,2021,10,Committee 2021 wk10,401282824,False,1,1
+Committee,2021,10,Committee 2021 wk10,401287937,False,1,1
+Committee,2021,10,Committee 2021 wk10,401282126,True,0,0
+Committee,2021,10,Committee 2021 wk10,401287936,False,0,0
+Committee,2021,10,Committee 2021 wk10,401301037,False,1,1
+Committee,2021,10,Committee 2021 wk10,401282121,False,0,0
+Committee,2021,10,Committee 2021 wk10,401282679,False,1,1
+Committee,2021,10,Committee 2021 wk10,401282120,False,1,1
+Committee,2021,10,Committee 2021 wk10,401310735,False,0,1
+Committee,2021,10,Committee 2021 wk10,401282123,False,0,0
+Committee,2021,10,Committee 2021 wk10,401282757,False,1,1
+Committee,2021,10,Committee 2021 wk10,401282727,False,1,1
+Committee,2021,10,Committee 2021 wk10,401309890,False,1,1
+Committee,2021,10,Committee 2021 wk10,401310739,False,1,1
+Committee,2021,11,Committee 2021 wk11,401282683,False,1,1
+Committee,2021,11,Committee 2021 wk11,401301040,False,1,1
+Committee,2021,11,Committee 2021 wk11,401282780,False,1,1
+Committee,2021,11,Committee 2021 wk11,401282127,False,1,1
+Committee,2021,11,Committee 2021 wk11,401287938,True,0,0
+Committee,2021,11,Committee 2021 wk11,401282128,False,0,0
+Committee,2021,11,Committee 2021 wk11,401282806,False,1,1
+Committee,2021,11,Committee 2021 wk11,401309896,False,1,1
+Committee,2021,11,Committee 2021 wk11,401282762,False,1,1
+Committee,2021,11,Committee 2021 wk11,401282812,True,1,1
+Committee,2021,11,Committee 2021 wk11,401282260,False,1,1
+Committee,2021,11,Committee 2021 wk11,401282133,False,1,1
+Committee,2021,11,Committee 2021 wk11,401282771,False,1,1
+Committee,2021,11,Committee 2021 wk11,401282131,True,0,0
+Committee,2021,11,Committee 2021 wk11,401282690,True,1,0
+Committee,2021,11,Committee 2021 wk11,401282130,False,1,0
+Committee,2021,11,Committee 2021 wk11,401282688,False,1,1
+Committee,2021,11,Committee 2021 wk11,401287940,False,1,1
+Committee,2021,11,Committee 2021 wk11,401310746,False,1,1
+Committee,2021,11,Committee 2021 wk11,401309895,False,1,1
+Committee,2021,12,Committee 2021 wk12,401301045,False,1,1
+Committee,2021,12,Committee 2021 wk12,401310751,False,1,1
+Committee,2021,12,Committee 2021 wk12,401287944,False,1,1
+Committee,2021,12,Committee 2021 wk12,401282786,True,1,1
+Committee,2021,12,Committee 2021 wk12,401282693,False,0,1
+Committee,2021,12,Committee 2021 wk12,401282721,False,1,1
+Committee,2021,12,Committee 2021 wk12,401282697,False,1,1
+Committee,2021,12,Committee 2021 wk12,401282770,False,1,1
+Committee,2021,12,Committee 2021 wk12,401282698,False,1,1
+Committee,2021,12,Committee 2021 wk12,401282267,False,1,0
+Committee,2021,12,Committee 2021 wk12,401301046,False,1,1
+Committee,2021,12,Committee 2021 wk12,401282135,True,1,1
+Committee,2021,12,Committee 2021 wk12,401282803,False,1,1
+Committee,2021,12,Committee 2021 wk12,401282695,False,1,1
+Committee,2021,12,Committee 2021 wk12,401309645,False,1,1
+Committee,2021,12,Committee 2021 wk12,401287943,False,1,1
+Committee,2021,12,Committee 2021 wk12,401309901,True,0,0
+Committee,2021,12,Committee 2021 wk12,401282139,False,1,1
+Committee,2021,12,Committee 2021 wk12,401287946,False,1,1
+Committee,2021,13,Committee 2021 wk13,401282151,False,1,0
+Committee,2021,13,Committee 2021 wk13,401310753,False,1,0
+Committee,2021,13,Committee 2021 wk13,401282761,False,1,1
+Committee,2021,13,Committee 2021 wk13,401282145,False,1,0
+Committee,2021,13,Committee 2021 wk13,401301051,False,1,1
+Committee,2021,13,Committee 2021 wk13,401309906,False,1,1
+Committee,2021,13,Committee 2021 wk13,401282699,False,1,1
+Committee,2021,13,Committee 2021 wk13,401282781,True,0,0
+Committee,2021,13,Committee 2021 wk13,401282700,False,1,1
+Committee,2021,13,Committee 2021 wk13,401287948,False,1,1
+Committee,2021,13,Committee 2021 wk13,401282148,False,1,1
+Committee,2021,13,Committee 2021 wk13,401301052,False,1,1
+Committee,2021,13,Committee 2021 wk13,401282273,False,0,0
+Committee,2021,13,Committee 2021 wk13,401309908,False,1,1
+Committee,2021,13,Committee 2021 wk13,401282146,False,1,1
+Committee,2021,13,Committee 2021 wk13,401282785,False,1,0
+Committee,2021,13,Committee 2021 wk13,401282794,False,0,0
+Committee,2021,13,Committee 2021 wk13,401282150,False,0,0
+Committee,2021,13,Committee 2021 wk13,401287951,True,1,0
+Committee,2021,13,Committee 2021 wk13,401282152,False,1,1
+Committee,2021,13,Committee 2021 wk13,401282702,False,1,1
+Committee,2021,13,Committee 2021 wk13,401282711,False,1,1
+Committee,2021,13,Committee 2021 wk13,401309910,False,1,1
+Committee,2021,14,Committee 2021 wk14,401331159,True,0,1
+Committee,2021,14,Committee 2021 wk14,401287953,True,0,0
+Committee,2021,14,Committee 2021 wk14,401310676,False,0,0
+Committee,2021,14,Committee 2021 wk14,401331161,False,1,1
+Committee,2021,14,Committee 2021 wk14,401282154,True,0,0
+Committee,2021,14,Committee 2021 wk14,401331162,True,1,1
+Committee,2021,14,Committee 2021 wk14,401331447,True,1,1
+Committee,2021,14,Committee 2021 wk14,401331163,True,1,1
+Committee,2022,10,Committee 2022 wk10,401404031,False,0,0
+Committee,2022,10,Committee 2022 wk10,401411156,False,1,1
+Committee,2022,10,Committee 2022 wk10,401405129,False,1,1
+Committee,2022,10,Committee 2022 wk10,401415649,False,1,1
+Committee,2022,10,Committee 2022 wk10,401404108,False,1,1
+Committee,2022,10,Committee 2022 wk10,401403933,True,0,1
+Committee,2022,10,Committee 2022 wk10,401405127,False,0,0
+Committee,2022,10,Committee 2022 wk10,401411155,False,0,1
+Committee,2022,10,Committee 2022 wk10,401405132,False,1,1
+Committee,2022,10,Committee 2022 wk10,401404030,False,1,1
+Committee,2022,10,Committee 2022 wk10,401404106,False,0,0
+Committee,2022,10,Committee 2022 wk10,401415651,False,1,1
+Committee,2022,10,Committee 2022 wk10,401403934,True,0,0
+Committee,2022,10,Committee 2022 wk10,401404107,True,0,1
+Committee,2022,10,Committee 2022 wk10,401404130,False,0,0
+Committee,2022,10,Committee 2022 wk10,401404027,False,1,1
+Committee,2022,10,Committee 2022 wk10,401405133,False,1,1
+Committee,2022,10,Committee 2022 wk10,401411154,True,0,0
+Committee,2022,10,Committee 2022 wk10,401404029,False,1,1
+Committee,2022,10,Committee 2022 wk10,401404028,False,1,1
+Committee,2022,11,Committee 2022 wk11,401404033,False,1,1
+Committee,2022,11,Committee 2022 wk11,401403939,False,1,1
+Committee,2022,11,Committee 2022 wk11,401404131,False,1,1
+Committee,2022,11,Committee 2022 wk11,401405139,False,1,1
+Committee,2022,11,Committee 2022 wk11,401403945,False,1,1
+Committee,2022,11,Committee 2022 wk11,401405134,False,0,0
+Committee,2022,11,Committee 2022 wk11,401403942,False,0,0
+Committee,2022,11,Committee 2022 wk11,401403943,True,1,1
+Committee,2022,11,Committee 2022 wk11,401415657,True,0,1
+Committee,2022,11,Committee 2022 wk11,401411161,False,0,0
+Committee,2022,11,Committee 2022 wk11,401405137,False,1,1
+Committee,2022,11,Committee 2022 wk11,401411158,False,1,1
+Committee,2022,11,Committee 2022 wk11,401405140,False,1,1
+Committee,2022,11,Committee 2022 wk11,401404109,False,1,0
+Committee,2022,11,Committee 2022 wk11,401404037,True,0,0
+Committee,2022,11,Committee 2022 wk11,401403944,False,1,1
+Committee,2022,11,Committee 2022 wk11,401411164,False,1,0
+Committee,2022,11,Committee 2022 wk11,401404113,True,1,1
+Committee,2022,11,Committee 2022 wk11,401411162,False,1,1
+Committee,2022,11,Committee 2022 wk11,401404038,False,1,1
+Committee,2022,11,Committee 2022 wk11,401404034,False,0,0
+Committee,2022,12,Committee 2022 wk12,401415658,False,1,0
+Committee,2022,12,Committee 2022 wk12,401415661,False,0,0
+Committee,2022,12,Committee 2022 wk12,401404114,False,1,1
+Committee,2022,12,Committee 2022 wk12,401405145,False,1,1
+Committee,2022,12,Committee 2022 wk12,401411166,False,1,1
+Committee,2022,12,Committee 2022 wk12,401404117,False,1,1
+Committee,2022,12,Committee 2022 wk12,401404040,False,1,1
+Committee,2022,12,Committee 2022 wk12,401404132,False,1,1
+Committee,2022,12,Committee 2022 wk12,401403949,False,1,1
+Committee,2022,12,Committee 2022 wk12,401411167,False,0,1
+Committee,2022,12,Committee 2022 wk12,401405144,False,1,1
+Committee,2022,12,Committee 2022 wk12,401405147,False,1,1
+Committee,2022,12,Committee 2022 wk12,401411165,False,1,1
+Committee,2022,12,Committee 2022 wk12,401415663,False,1,1
+Committee,2022,12,Committee 2022 wk12,401411168,False,0,0
+Committee,2022,12,Committee 2022 wk12,401403953,False,0,0
+Committee,2022,12,Committee 2022 wk12,401403947,False,0,0
+Committee,2022,12,Committee 2022 wk12,401404118,False,0,0
+Committee,2022,12,Committee 2022 wk12,401404044,True,1,0
+Committee,2022,12,Committee 2022 wk12,401404042,False,1,1
+Committee,2022,12,Committee 2022 wk12,401426612,False,1,1
+Committee,2022,12,Committee 2022 wk12,401404043,True,0,0
+Committee,2022,13,Committee 2022 wk13,401403956,False,0,0
+Committee,2022,13,Committee 2022 wk13,401415665,True,1,0
+Committee,2022,13,Committee 2022 wk13,401404119,False,1,1
+Committee,2022,13,Committee 2022 wk13,401411172,False,0,0
+Committee,2022,13,Committee 2022 wk13,401404046,False,1,1
+Committee,2022,13,Committee 2022 wk13,401403958,False,1,1
+Committee,2022,13,Committee 2022 wk13,401403959,False,1,1
+Committee,2022,13,Committee 2022 wk13,401403962,False,0,0
+Committee,2022,13,Committee 2022 wk13,401405153,True,0,0
+Committee,2022,13,Committee 2022 wk13,401403960,False,0,0
+Committee,2022,13,Committee 2022 wk13,401403957,False,1,1
+Committee,2022,13,Committee 2022 wk13,401404047,True,0,0
+Committee,2022,13,Committee 2022 wk13,401405154,False,1,1
+Committee,2022,13,Committee 2022 wk13,401404120,False,1,1
+Committee,2022,13,Committee 2022 wk13,401404048,False,1,1
+Committee,2022,13,Committee 2022 wk13,401415667,False,1,1
+Committee,2022,13,Committee 2022 wk13,401403963,False,0,0
+Committee,2022,13,Committee 2022 wk13,401404133,True,1,0
+Committee,2022,13,Committee 2022 wk13,401403964,False,1,1
+Committee,2022,13,Committee 2022 wk13,401404121,False,1,1
+Committee,2022,13,Committee 2022 wk13,401404051,False,1,1
+Committee,2022,14,Committee 2022 wk14,401437035,True,0,1
+Committee,2022,14,Committee 2022 wk14,401437030,True,0,0
+Committee,2022,14,Committee 2022 wk14,401437008,True,1,0
+Committee,2022,14,Committee 2022 wk14,401437036,True,1,1
+Committee,2022,14,Committee 2022 wk14,401437009,True,1,1
+Committee,2022,14,Committee 2022 wk14,401437031,False,1,1
+Committee,2023,10,Committee 2023 wk10,401525884,True,1,1
+Committee,2023,10,Committee 2023 wk10,401520377,False,1,1
+Committee,2023,10,Committee 2023 wk10,401525441,False,0,0
+Committee,2023,10,Committee 2023 wk10,401520374,False,1,1
+Committee,2023,10,Committee 2023 wk10,401520375,False,1,1
+Committee,2023,10,Committee 2023 wk10,401524049,False,1,1
+Committee,2023,10,Committee 2023 wk10,401520361,False,0,0
+Committee,2023,10,Committee 2023 wk10,401520367,False,1,1
+Committee,2023,10,Committee 2023 wk10,401525541,False,1,1
+Committee,2023,10,Committee 2023 wk10,401531374,False,1,1
+Committee,2023,10,Committee 2023 wk10,401525543,False,1,1
+Committee,2023,10,Committee 2023 wk10,401520364,True,1,1
+Committee,2023,10,Committee 2023 wk10,401525883,True,0,0
+Committee,2023,10,Committee 2023 wk10,401524047,False,1,1
+Committee,2023,10,Committee 2023 wk10,401525882,False,1,0
+Committee,2023,10,Committee 2023 wk10,401520368,False,1,1
+Committee,2023,10,Committee 2023 wk10,401524048,True,1,1
+Committee,2023,10,Committee 2023 wk10,401520362,True,1,1
+Committee,2023,10,Committee 2023 wk10,401524046,False,1,1
+Committee,2023,10,Committee 2023 wk10,401524045,False,0,0
+Committee,2023,11,Committee 2023 wk11,401525546,False,1,1
+Committee,2023,11,Committee 2023 wk11,401520386,False,1,1
+Committee,2023,11,Committee 2023 wk11,401531344,False,1,1
+Committee,2023,11,Committee 2023 wk11,401525888,False,0,0
+Committee,2023,11,Committee 2023 wk11,401520394,True,1,1
+Committee,2023,11,Committee 2023 wk11,401524052,False,1,1
+Committee,2023,11,Committee 2023 wk11,401525889,False,1,1
+Committee,2023,11,Committee 2023 wk11,401525550,False,1,1
+Committee,2023,11,Committee 2023 wk11,401520391,True,0,0
+Committee,2023,11,Committee 2023 wk11,401520384,False,1,1
+Committee,2023,11,Committee 2023 wk11,401524056,True,1,1
+Committee,2023,11,Committee 2023 wk11,401525892,False,0,0
+Committee,2023,11,Committee 2023 wk11,401524054,False,1,1
+Committee,2023,11,Committee 2023 wk11,401525890,False,1,1
+Committee,2023,11,Committee 2023 wk11,401520382,True,1,1
+Committee,2023,11,Committee 2023 wk11,401520389,False,1,1
+Committee,2023,11,Committee 2023 wk11,401525891,False,1,1
+Committee,2023,11,Committee 2023 wk11,401520393,False,1,1
+Committee,2023,11,Committee 2023 wk11,401525549,False,1,1
+Committee,2023,11,Committee 2023 wk11,401524053,False,1,1
+Committee,2023,12,Committee 2023 wk12,401520410,False,1,1
+Committee,2023,12,Committee 2023 wk12,401525893,False,1,1
+Committee,2023,12,Committee 2023 wk12,401525558,False,1,1
+Committee,2023,12,Committee 2023 wk12,401531375,False,1,1
+Committee,2023,12,Committee 2023 wk12,401520417,False,1,1
+Committee,2023,12,Committee 2023 wk12,401520416,False,1,1
+Committee,2023,12,Committee 2023 wk12,401524058,True,1,0
+Committee,2023,12,Committee 2023 wk12,401520419,True,1,1
+Committee,2023,12,Committee 2023 wk12,401525442,False,1,1
+Committee,2023,12,Committee 2023 wk12,401520406,False,1,1
+Committee,2023,12,Committee 2023 wk12,401525554,False,0,1
+Committee,2023,12,Committee 2023 wk12,401525894,False,1,1
+Committee,2023,12,Committee 2023 wk12,401520415,False,1,1
+Committee,2023,12,Committee 2023 wk12,401524059,False,1,1
+Committee,2023,12,Committee 2023 wk12,401525896,True,1,1
+Committee,2023,12,Committee 2023 wk12,401520413,False,1,1
+Committee,2023,12,Committee 2023 wk12,401524060,True,1,1
+Committee,2023,12,Committee 2023 wk12,401525895,False,1,1
+Committee,2023,12,Committee 2023 wk12,401520409,False,1,1
+Committee,2023,13,Committee 2023 wk13,401520424,False,1,1
+Committee,2023,13,Committee 2023 wk13,401525900,False,1,1
+Committee,2023,13,Committee 2023 wk13,401520425,False,1,1
+Committee,2023,13,Committee 2023 wk13,401531376,False,1,1
+Committee,2023,13,Committee 2023 wk13,401520426,False,1,1
+Committee,2023,13,Committee 2023 wk13,401525901,False,1,1
+Committee,2023,13,Committee 2023 wk13,401520435,False,1,1
+Committee,2023,13,Committee 2023 wk13,401524063,True,1,1
+Committee,2023,13,Committee 2023 wk13,401520432,False,0,0
+Committee,2023,13,Committee 2023 wk13,401520433,False,1,1
+Committee,2023,13,Committee 2023 wk13,401520434,True,0,1
+Committee,2023,13,Committee 2023 wk13,401524064,False,1,1
+Committee,2023,13,Committee 2023 wk13,401520427,False,1,1
+Committee,2023,13,Committee 2023 wk13,401520442,False,1,1
+Committee,2023,13,Committee 2023 wk13,401525905,False,1,1
+Committee,2023,13,Committee 2023 wk13,401520444,False,1,1
+Committee,2023,13,Committee 2023 wk13,401524068,False,1,1
+Committee,2023,13,Committee 2023 wk13,401524065,False,1,1
+Committee,2023,13,Committee 2023 wk13,401520429,False,1,1
+Committee,2023,13,Committee 2023 wk13,401520441,False,1,1
+Committee,2023,13,Committee 2023 wk13,401520430,False,1,1
+Committee,2023,13,Committee 2023 wk13,401525904,False,0,0
+Committee,2023,13,Committee 2023 wk13,401525562,False,1,0
+Committee,2023,14,Committee 2023 wk14,401539476,False,1,1
+Committee,2023,14,Committee 2023 wk14,401539475,True,1,0
+Committee,2023,14,Committee 2023 wk14,401539479,True,1,1
+Committee,2023,14,Committee 2023 wk14,401539477,False,0,1
+Committee,2023,14,Committee 2023 wk14,401539483,True,0,0
+Committee,2023,14,Committee 2023 wk14,401539480,True,1,1
+Committee,2023,14,Committee 2023 wk14,401539478,True,1,1
+Committee,2024,11,Committee 2024 wk11,401635609,False,0,0
+Committee,2024,11,Committee 2024 wk11,401628545,False,1,1
+Committee,2024,11,Committee 2024 wk11,401628417,False,1,1
+Committee,2024,11,Committee 2024 wk11,401629045,False,1,1
+Committee,2024,11,Committee 2024 wk11,401628414,True,0,0
+Committee,2024,11,Committee 2024 wk11,401635607,False,1,1
+Committee,2024,11,Committee 2024 wk11,401636919,False,0,0
+Committee,2024,11,Committee 2024 wk11,401628541,False,1,0
+Committee,2024,11,Committee 2024 wk11,401636921,False,1,0
+Committee,2024,11,Committee 2024 wk11,401628416,False,1,1
+Committee,2024,11,Committee 2024 wk11,401628543,False,1,1
+Committee,2024,11,Committee 2024 wk11,401628413,True,1,1
+Committee,2024,11,Committee 2024 wk11,401628984,False,1,1
+Committee,2024,11,Committee 2024 wk11,401628415,False,1,1
+Committee,2024,11,Committee 2024 wk11,401628546,False,1,1
+Committee,2024,11,Committee 2024 wk11,401635610,False,0,0
+Committee,2024,11,Committee 2024 wk11,401643752,False,1,1
+Committee,2024,11,Committee 2024 wk11,401636922,False,1,1
+Committee,2024,11,Committee 2024 wk11,401643756,False,1,1
+Committee,2024,12,Committee 2024 wk12,401635582,False,1,1
+Committee,2024,12,Committee 2024 wk12,401628419,False,1,1
+Committee,2024,12,Committee 2024 wk12,401628550,False,1,1
+Committee,2024,12,Committee 2024 wk12,401636925,False,1,1
+Committee,2024,12,Committee 2024 wk12,401645370,False,1,1
+Committee,2024,12,Committee 2024 wk12,401628420,False,0,0
+Committee,2024,12,Committee 2024 wk12,401628985,False,1,1
+Committee,2024,12,Committee 2024 wk12,401635517,False,0,0
+Committee,2024,12,Committee 2024 wk12,401628552,False,1,1
+Committee,2024,12,Committee 2024 wk12,401635580,False,1,1
+Committee,2024,12,Committee 2024 wk12,401628423,True,1,0
+Committee,2024,12,Committee 2024 wk12,401636927,False,0,0
+Committee,2024,12,Committee 2024 wk12,401643758,False,1,1
+Committee,2024,12,Committee 2024 wk12,401628421,True,0,1
+Committee,2024,12,Committee 2024 wk12,401628551,False,1,1
+Committee,2024,12,Committee 2024 wk12,401628424,False,1,1
+Committee,2024,12,Committee 2024 wk12,401643761,False,0,0
+Committee,2024,12,Committee 2024 wk12,401636924,False,0,0
+Committee,2024,13,Committee 2024 wk13,401643767,False,1,1
+Committee,2024,13,Committee 2024 wk13,401628429,False,0,0
+Committee,2024,13,Committee 2024 wk13,401628554,False,1,1
+Committee,2024,13,Committee 2024 wk13,401628555,True,1,1
+Committee,2024,13,Committee 2024 wk13,401635618,False,1,1
+Committee,2024,13,Committee 2024 wk13,401635619,False,1,1
+Committee,2024,13,Committee 2024 wk13,401628430,False,1,1
+Committee,2024,13,Committee 2024 wk13,401628435,False,1,1
+Committee,2024,13,Committee 2024 wk13,401628559,False,1,1
+Committee,2024,13,Committee 2024 wk13,401636930,True,0,0
+Committee,2024,13,Committee 2024 wk13,401636932,False,0,0
+Committee,2024,13,Committee 2024 wk13,401628436,False,1,1
+Committee,2024,13,Committee 2024 wk13,401628432,False,1,1
+Committee,2024,13,Committee 2024 wk13,401640959,True,1,1
+Committee,2024,13,Committee 2024 wk13,401643764,False,1,1
+Committee,2024,13,Committee 2024 wk13,401636936,False,1,1
+Committee,2024,13,Committee 2024 wk13,401628433,False,0,0
+Committee,2024,13,Committee 2024 wk13,401628428,False,0,0
+Committee,2024,14,Committee 2024 wk14,401645376,False,0,0
+Committee,2024,14,Committee 2024 wk14,401643769,False,1,1
+Committee,2024,14,Committee 2024 wk14,401636938,False,1,1
+Committee,2024,14,Committee 2024 wk14,401628442,False,1,1
+Committee,2024,14,Committee 2024 wk14,401628439,False,1,1
+Committee,2024,14,Committee 2024 wk14,401628444,True,0,0
+Committee,2024,14,Committee 2024 wk14,401628446,False,1,1
+Committee,2024,14,Committee 2024 wk14,401628566,False,0,0
+Committee,2024,14,Committee 2024 wk14,401628563,False,1,1
+Committee,2024,14,Committee 2024 wk14,401636940,False,1,1
+Committee,2024,14,Committee 2024 wk14,401628571,False,1,1
+Committee,2024,14,Committee 2024 wk14,401635621,False,1,1
+Committee,2024,14,Committee 2024 wk14,401628565,False,1,1
+Committee,2024,14,Committee 2024 wk14,401628443,False,1,1
+Committee,2024,14,Committee 2024 wk14,401628437,False,1,1
+Committee,2024,14,Committee 2024 wk14,401635623,False,0,0
+Committee,2024,14,Committee 2024 wk14,401628564,False,1,1
+Committee,2024,14,Committee 2024 wk14,401628445,True,1,1
+Committee,2024,14,Committee 2024 wk14,401636944,True,1,0
+Committee,2024,14,Committee 2024 wk14,401628569,False,1,1
+Committee,2024,14,Committee 2024 wk14,401643772,False,1,1
+Committee,2024,14,Committee 2024 wk14,401636942,False,1,1
+Committee,2024,15,Committee 2024 wk15,401673468,True,1,1
+Committee,2024,15,Committee 2024 wk15,401673462,False,1,0
+Committee,2024,15,Committee 2024 wk15,401673465,True,1,1
+Committee,2024,15,Committee 2024 wk15,401673469,True,0,1
+Committee,2024,15,Committee 2024 wk15,401673464,True,1,1
+Committee,2024,15,Committee 2024 wk15,401673463,True,0,1
+Committee,2025,11,Committee 2025 wk11,401752896,False,1,1
+Committee,2025,11,Committee 2025 wk11,401752893,False,1,1
+Committee,2025,11,Committee 2025 wk11,401756945,True,0,1
+Committee,2025,11,Committee 2025 wk11,401752762,False,1,1
+Committee,2025,11,Committee 2025 wk11,401752897,False,1,1
+Committee,2025,11,Committee 2025 wk11,401752763,True,1,1
+Committee,2025,11,Committee 2025 wk11,401752898,True,1,1
+Committee,2025,11,Committee 2025 wk11,401754587,False,1,1
+Committee,2025,11,Committee 2025 wk11,401752764,False,1,1
+Committee,2025,11,Committee 2025 wk11,401752899,False,0,0
+Committee,2025,11,Committee 2025 wk11,401754585,False,0,0
+Committee,2025,11,Committee 2025 wk11,401754589,False,0,0
+Committee,2025,11,Committee 2025 wk11,401757166,False,1,1
+Committee,2025,11,Committee 2025 wk11,401752759,False,1,1
+Committee,2025,12,Committee 2025 wk12,401754591,False,0,1
+Committee,2025,12,Committee 2025 wk12,401752904,False,1,1
+Committee,2025,12,Committee 2025 wk12,401754597,True,1,1
+Committee,2025,12,Committee 2025 wk12,401752901,False,1,1
+Committee,2025,12,Committee 2025 wk12,401752905,False,1,1
+Committee,2025,12,Committee 2025 wk12,401756951,False,0,0
+Committee,2025,12,Committee 2025 wk12,401752772,False,1,1
+Committee,2025,12,Committee 2025 wk12,401762510,False,0,1
+Committee,2025,12,Committee 2025 wk12,401752907,True,1,1
+Committee,2025,12,Committee 2025 wk12,401752765,True,0,0
+Committee,2025,12,Committee 2025 wk12,401754595,False,1,1
+Committee,2025,12,Committee 2025 wk12,401754592,False,1,1
+Committee,2025,12,Committee 2025 wk12,401754593,False,1,0
+Committee,2025,12,Committee 2025 wk12,401756953,False,1,1
+Committee,2025,12,Committee 2025 wk12,401752771,False,1,1
+Committee,2025,12,Committee 2025 wk12,401752769,False,1,1
+Committee,2025,12,Committee 2025 wk12,401756949,False,1,1
+Committee,2025,12,Committee 2025 wk12,401752766,True,1,1
+Committee,2025,12,Committee 2025 wk12,401752900,False,1,1
+Committee,2025,12,Committee 2025 wk12,401756950,False,1,1
+Committee,2025,13,Committee 2025 wk13,401752912,False,1,1
+Committee,2025,13,Committee 2025 wk13,401752778,True,1,1
+Committee,2025,13,Committee 2025 wk13,401754603,False,1,1
+Committee,2025,13,Committee 2025 wk13,401752776,False,1,1
+Committee,2025,13,Committee 2025 wk13,401752911,True,1,1
+Committee,2025,13,Committee 2025 wk13,401752780,False,1,1
+Committee,2025,13,Committee 2025 wk13,401754604,False,1,1
+Committee,2025,13,Committee 2025 wk13,401752782,False,1,1
+Committee,2025,13,Committee 2025 wk13,401762515,False,1,1
+Committee,2025,13,Committee 2025 wk13,401756957,False,0,1
+Committee,2025,13,Committee 2025 wk13,401756960,False,1,1
+Committee,2025,13,Committee 2025 wk13,401752914,False,1,1
+Committee,2025,13,Committee 2025 wk13,401754601,False,0,0
+Committee,2025,13,Committee 2025 wk13,401752775,False,1,1
+Committee,2025,13,Committee 2025 wk13,401752915,False,0,0
+Committee,2025,13,Committee 2025 wk13,401756956,False,1,1
+Committee,2025,13,Committee 2025 wk13,401756955,False,1,1
+Committee,2025,14,Committee 2025 wk14,401752788,False,1,1
+Committee,2025,14,Committee 2025 wk14,401756964,False,1,1
+Committee,2025,14,Committee 2025 wk14,401752786,True,1,1
+Committee,2025,14,Committee 2025 wk14,401752792,True,0,0
+Committee,2025,14,Committee 2025 wk14,401752924,False,1,1
+Committee,2025,14,Committee 2025 wk14,401756961,True,0,0
+Committee,2025,14,Committee 2025 wk14,401754611,True,1,1
+Committee,2025,14,Committee 2025 wk14,401752921,True,1,1
+Committee,2025,14,Committee 2025 wk14,401756968,False,1,1
+Committee,2025,14,Committee 2025 wk14,401756963,False,1,1
+Committee,2025,14,Committee 2025 wk14,401752791,True,1,0
+Committee,2025,14,Committee 2025 wk14,401752789,False,1,1
+Committee,2025,14,Committee 2025 wk14,401752917,False,1,1
+Committee,2025,14,Committee 2025 wk14,401754613,False,1,1
+Committee,2025,14,Committee 2025 wk14,401752919,False,1,1
+Committee,2025,14,Committee 2025 wk14,401752784,False,1,1
+Committee,2025,14,Committee 2025 wk14,401762518,False,1,1
+Committee,2025,14,Committee 2025 wk14,401754609,False,0,0
+Committee,2025,14,Committee 2025 wk14,401754614,False,1,1
+Committee,2025,15,Committee 2025 wk15,401777352,False,1,1
+Committee,2025,15,Committee 2025 wk15,401777324,True,1,1
+Committee,2025,15,Committee 2025 wk15,401777327,True,1,1
+Committee,2025,15,Committee 2025 wk15,401777351,True,1,1
+Committee,2025,15,Committee 2025 wk15,401777353,True,0,0
+Committee,2025,15,Committee 2025 wk15,401777328,False,0,1
